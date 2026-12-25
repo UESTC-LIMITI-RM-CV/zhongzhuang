@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>bringup_legacy</name>
+  <version>0.0.0</version>
+  <description>Legacy auto-aim launch kept for rollback and A/B testing.</description>
+  <maintainer email="482479913@qq.com">jun</maintainer>
+  <license>TODO: License declaration</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>bringup</exec_depend>
+  <exec_depend>armor_detector</exec_depend>
+  <exec_depend>armor_tracker</exec_depend>
+  <exec_depend>transform</exec_depend>
+  <exec_depend>aim_solver</exec_depend>
+  <exec_depend>sendmsg</exec_depend>
+  <exec_depend>vision</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

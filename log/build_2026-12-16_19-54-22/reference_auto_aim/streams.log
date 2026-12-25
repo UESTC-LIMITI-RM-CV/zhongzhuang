@@ -1,0 +1,34 @@
+[0.018s] Invoking command in '/home/amov/workspace/verison_better/version2/build/reference_auto_aim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/amov/workspace/verison_better/version2/src/reference_auto_aim -DINFERENCE_BACKEND=ONNX -DUSE_HIKCAM=ON -DONNXRUNTIME_ROOT=/opt/ros/jazzy/opt/onnxruntime_vendor -DCMAKE_INSTALL_PREFIX=/home/amov/workspace/verison_better/version2/install/reference_auto_aim
+[0.052s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.563s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.608s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.622s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.641s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.663s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.754s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.756s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.870s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.971s] -- Found interface: 0.0.0 (/home/amov/workspace/ros2/install/interface/share/interface/cmake)
+[1.198s] -- Configuring done (1.2s)
+[1.264s] -- Generating done (0.0s)
+[1.282s] -- Build files have been written to: /home/amov/workspace/verison_better/version2/build/reference_auto_aim
+[1.312s] Invoked command in '/home/amov/workspace/verison_better/version2/build/reference_auto_aim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/amov/workspace/verison_better/version2/src/reference_auto_aim -DINFERENCE_BACKEND=ONNX -DUSE_HIKCAM=ON -DONNXRUNTIME_ROOT=/opt/ros/jazzy/opt/onnxruntime_vendor -DCMAKE_INSTALL_PREFIX=/home/amov/workspace/verison_better/version2/install/reference_auto_aim
+[1.316s] Invoking command in '/home/amov/workspace/verison_better/version2/build/reference_auto_aim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/amov/workspace/verison_better/version2/build/reference_auto_aim -- -j8 -l8
+[1.445s] [  3%] Built target entrystage
+[1.448s] [ 10%] Built target mathutils
+[1.454s] [ 20%] Built target common
+[1.459s] [ 31%] Built target sensor
+[1.464s] [ 48%] Built target tinympcstatic
+[1.466s] [ 51%] Built target timedserial
+[1.469s] [ 55%] Built target communication
+[1.473s] [ 72%] Built target detect
+[1.505s] [ 79%] Built target angle-report
+[1.519s] [ 93%] Built target predict
+[1.520s] [ 93%] Built target planner
+[1.579s] [ 96%] Linking CXX executable reference-aim
+[1.654s] /usr/bin/ld: cannot find -lMvCameraControl: No such file or directory
+[1.808s] collect2: error: ld returned 1 exit status
+[1.812s] gmake[2]: *** [CMakeFiles/reference-aim.dir/build.make:213: reference-aim] Error 1
+[1.813s] gmake[1]: *** [CMakeFiles/Makefile2:326: CMakeFiles/reference-aim.dir/all] Error 2
+[1.814s] gmake: *** [Makefile:146: all] Error 2
+[1.825s] Invoked command in '/home/amov/workspace/verison_better/version2/build/reference_auto_aim' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/amov/workspace/verison_better/version2/build/reference_auto_aim -- -j8 -l8

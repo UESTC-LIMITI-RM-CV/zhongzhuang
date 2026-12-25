@@ -1,0 +1,33 @@
+# 规范化内参存档，运行时不读取本文件。
+# 当前主链路实际生效文件：src/shtech_core/config/camera.yml。
+# 旧链路兼容副本：src/bringup/config/calib.yaml 的 pnp_solver.camera_info。
+#
+# 2026-12-24 重标：ROS camera_calibration 输出，8x6 内部角点，91 张 1440x1080 图。
+# 源包：test/calibration/2026-12-24_hik_8x6/calibrationdata.tar.gz
+# 源包 SHA-256：d3c30818895857014cb96bf8b5a130d51931cc0b61654964181fd5aa55167d6e
+image_width: 1440
+image_height: 1080
+camera_name: narrow_stereo
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [1800.649923,    0.     ,  705.322719,
+            0.     , 1791.547732,  559.186418,
+            0.     ,    0.     ,    1.     ]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [-0.083569, 0.115459, 0.001663, -0.000974, 0.000000]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1., 0., 0.,
+         0., 1., 0.,
+         0., 0., 1.]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [1780.323364,    0.     ,  703.733282,    0.     ,
+            0.     , 1777.590942,  559.723357,    0.     ,
+            0.     ,    0.     ,    1.     ,    0.     ]

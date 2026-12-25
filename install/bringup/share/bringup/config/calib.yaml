@@ -1,0 +1,310 @@
+# =============================================================================
+# 标定参数总表 —— 全工程唯一数据源
+#
+# 谁在读：
+#   bringup/launch/full_system.launch.py 把本文件同时喂给
+#   publish_tf / get_global_angle / pnp_solver / armor_detector /
+#   aim_command / fire_control。
+#
+# 怎么生效：
+#   ROS 2 参数文件按「节点名」分段，只把段落名与节点 name 完全一致的那一段
+#   注入该节点。改 launch 里的 name 时，这里的分段名要同步改。
+#   参数只在节点启动时读一次，改完必须重启 launch（ros2 param set 不会
+#   重新发布静态 TF）；编辑 src 下的本文件后要先 colcon build 装到 share，
+#   或用 --symlink-install 让源码改动直接生效。
+#
+# 单位：长度 m，角度 rad。
+# =============================================================================
+
+
+# =============================================================================
+# 外参标定状态总表（2026-12-05 整理，改值后同步更新本块）
+#
+# 2026-12-09 单 Yaw 云台机械外参：固定底座 -> Yaw -> Pitch -> 相机/枪管。
+#   - 相机和枪管刚性安装在同一 Pitch 刚体上，一起旋转。
+#   - 当前 bringup -> shtech_core 主链路只使用 camera.yml 中的相机-枪口外参。
+#   - 下方 publish_tf / aim_command 段供旧 bringup_legacy 链路回滚使用。
+#
+# 坐标约定：x 前 / y 左 / z 上，长度 m；Yaw 左转为正，Elevation 抬头为正。
+#
+# 2026-12-09 实测（原点 = 枪口中心）：
+#   相机光心相对枪口        后 0.14538    左 0          上 0.09650
+#   Pitch 轴心相对枪口      后 0.25083    左 0          上 0
+#   Yaw 轴心相对 Pitch 轴心 后 0          左 0          下 0.15004
+#   相机安装角              roll/pitch/yaw_offset = 0
+#   odom 原点按定义取 Yaw 轴心 => odom_to_yaw_* = 0
+#
+# 换算值（供旧 publish_tf / aim_command）：
+#   Pitch 轴心 -> 枪口  x = +0.25083
+#   Pitch 轴心 -> 相机  x = +0.10545, z = +0.09650
+#   Yaw 轴心 -> Pitch   x = 0, y = 0, z = +0.15004
+#
+# 标定顺序建议：
+#   1. 当前机械尺寸已由卷尺/结构尺寸确认，仍待远目标多姿态复核。
+#   2. 验证：静止目标 + 手动慢转云台，/tracker/target 的 odom 位置应基本不动。
+#      若画圆 => 外参 / 轴间距 / 符号还没闭合
+# =============================================================================
+
+
+# -----------------------------------------------------------------------------
+# TF 链（由 publish_tf.cpp 发布）：
+#   单 yaw（默认，dual_yaw_enabled=false）：
+#     odom -> gimbal_yaw -> gimbal_pitch -> camera_optical_frame
+#   双 yaw（预埋，dual_yaw_enabled=true）：
+#     odom -> gimbal_big_yaw -> gimbal_small_yaw -> gimbal_pitch
+#          -> camera_optical_frame
+# -----------------------------------------------------------------------------
+publish_tf:
+  ros__parameters:
+    # 输入话题：get_globalAngle 转发出来的合成云台角
+    input_topic: /gimbal/global_angle
+
+    # 坐标系名。camera_frame 必须与下面 armor_detector.frame_id、
+    # choose_Armor.camera_frame 三处一致，否则 armor_tracker 查不到 TF，
+    # 会把整帧数据直接丢掉。
+    # odom_frame 必须与 launch 参数 target_frame（armor_tracker 用）一致。
+    odom_frame: odom
+    yaw_frame: gimbal_yaw              # 单 yaw 链用
+    big_yaw_frame: gimbal_big_yaw      # 双 yaw 链用
+    small_yaw_frame: gimbal_small_yaw  # 双 yaw 链用
+    pitch_frame: gimbal_pitch
+    camera_frame: camera_optical_frame
+
+    # ---- 外参平移：相机光心相对 gimbal_pitch 原点的位置 ----
+    # 原点是云台 yaw 轴与 pitch 轴的交点（代码里 odom->yaw->pitch 平移都为 0），
+    # 轴系：x 向前、y 向左、z 向上。
+    # 换相机 / 换支架 / 动过云台结构必须重新量这三个值。
+    # 旧 bringup_legacy 使用：相机相对 pitch 轴心。
+    # 由 pitch->muzzle (0.25083, 0, 0) 与 muzzle->camera (-0.14538, 0, 0.09650)
+    # 换算得到 (0.10545, 0, 0.09650)。
+    camera_x: 0.10545
+    camera_y: 0.0
+    camera_z: 0.09650
+
+    # 旧车值，仅作回滚参考：
+    # camera_x: 0.07123
+    # camera_y: 0.0
+    # camera_z: 0.18188
+
+    # ---- 外参旋转：相机相对「理想安装」的姿态偏差 ----
+    # 理想安装 = 光轴平行云台 x 轴、无滚转，
+    # 即 相机(x右,y下,z前) 与 云台(x前,y左,z上) 严格对应（代码里已做该轴系映射）。
+    # 这里填的是叠加在理想安装之上的小角度偏差，0 表示完全对齐；
+    # 旋转按云台轴解释：x=前(滚转) / y=左(俯仰) / z=上(偏航)，右手定则。
+    # ⚠ 三项目前都未标定，0 = 假设完全对齐；相机装歪时目标在 odom 里会随
+    #   云台角度轻微画圈，就是这个没标。
+    camera_roll_offset: 0.0
+    camera_pitch_offset: 0.0
+    camera_yaw_offset: 0.0
+
+    # ---- 轴间平移（双 yaw 结构）----
+    # 单位 m；x 前 / y 左 / z 上；各自以上一级轴心为起点。
+    # 单 yaw 模式下两段会合并到 gimbal_yaw -> gimbal_pitch 上（属于近似，
+    # 小 yaw ±20° 时位置误差约 4 cm）。
+    # 单 Yaw 结构不使用大/小 Yaw 分段，全部置零。
+    big_yaw_to_small_x: 0.0
+    big_yaw_to_small_y: 0.0
+    big_yaw_to_small_z: 0.0
+
+    # Yaw 轴心 -> Pitch 轴心。现场给的是 Yaw 相对 Pitch 为 z=-0.15004，
+    # 本字段是 Parent(Yaw) -> Child(Pitch)，因此 z 取反为 +0.15004。
+    small_yaw_to_pitch_x: 0.0
+    small_yaw_to_pitch_y: 0.0
+    small_yaw_to_pitch_z: 0.15004
+
+    # odom 原点 -> 大 yaw 轴心。按定义令 odom 原点 = 大 yaw 轴心，保持 0。
+    odom_to_yaw_x: 0.0
+    odom_to_yaw_y: 0.0
+    odom_to_yaw_z: 0.0
+
+    # ---- 双 yaw 精确链（默认关闭）----
+    # 打开前置条件：必须存在一条小 yaw 角度话题（std_msgs/msg/Float64，
+    # 弧度、左转为正、与 msg.yaw 用同一个 yaw_sign）。
+    # 当前下位机没有上报小 yaw，保持 false；强行打开会一直超时并按 0 处理。
+    dual_yaw_enabled: false
+    small_yaw_topic: /gimbal/small_yaw
+    small_yaw_timeout: 0.5
+
+    # ---- msg.pitch 的角度语义 ----
+    # true  = msg.pitch 是「抬头为正的 elevation」，TF 里写成 Ry(-elevation)
+    # false = msg.pitch 是 ROS RPY 的 pitch（低头为正），TF 里写成 Ry(+pitch)
+    # 2026-12-05 现场确认：手动抬头时 /gimbal/global_angle.pitch 变大（变正），
+    # 说明 msg.pitch 是「抬头为正的 elevation」=> 保持 true。
+    # 复查方法：抬头到 10°~20°，若发现 pitch 变小则改成 false；
+    # 再用「目标上移时云台应抬头」复核，若上下镜像先改这里。
+    pitch_is_elevation: true
+
+    # 云台角符号。正常保持 +1.0；通信包已经给出标准字段顺序。
+    # 方向不对优先在 get_global_angle 段修正，不要在多处重复取反。
+    yaw_sign: 1.0
+    pitch_sign: 1.0
+
+
+# -----------------------------------------------------------------------------
+# 内参 + PnP
+# -----------------------------------------------------------------------------
+pnp_solver:
+  ros__parameters:
+    # 当前 reference_auto_aim 主链路每次启动都从本段读取并转换 K/D。
+    # 当前值来自 2026-12-24 的 8x6、0.025 m 棋盘格重标。
+    # 相机内参：针孔模型 + plumb_bob 畸变 (k1, k2, p1, p2, k3)。
+    # 必须与采集分辨率（camera.width x camera.height）一一对应，
+    # 换分辨率要按比例重算 fx/fy/cx/cy。
+    camera_info:
+      k: [1800.649923, 0.0, 705.322719,
+          0.0, 1791.547732, 559.186418,
+          0.0, 0.0, 1.0]
+      d: [-0.083569, 0.115459, 0.001663, -0.000974, 0.0]
+
+    # 上面 k 全为 0 时才会退化成订阅这个话题。本工程没有节点发布 /camera_info，
+    # 所以实际生效的只有上面的 k/d。
+    camera_info_topic: /camera_info
+
+    # 输出坐标系：
+    #   camera       —— 相机光学系（armor_tracker 依赖它，正常不要改）
+    #   gimbal_pitch —— 云台俯仰系（rviz / 调试用）
+    #   odom         —— 世界系（rviz / 调试用）
+    # 改成后两者时不要同时喂给 tracker，否则会和 tracker 的 TF 叠加两次。
+    output_frame: camera
+
+    # 装甲板物理尺寸，直接决定 PnP 的尺度：
+    # 宽 2 mm 的误差 ≈ 1.5% 的距离误差，和 fx 的误差是耦合的。
+    armor:
+      # Reference shtech_auto_aim CoordTransformer dimensions.
+      small_width: 0.135
+      large_width: 0.228
+      height: 0.056
+
+
+# -----------------------------------------------------------------------------
+# 相机 frame 名（armor_detector 只从本文件读这一项，其余在 detector.yaml）
+# -----------------------------------------------------------------------------
+armor_detector:
+  ros__parameters:
+    frame_id: camera_optical_frame
+
+
+# -----------------------------------------------------------------------------
+# 装甲板跟踪参数（双模型 + 量测噪声 + 迭代 EKF）
+#
+# 说明：
+#   enable_dual_model = true 时，低速平移目标用「装甲板模型」（只跟踪当前这块板），
+#   高速旋转目标切到「整车模型」（11 维 EKF）。切换带滞回和确认帧数。
+#   把它设成 false 就完全回到原来只有整车 EKF 的行为，可作为回滚开关。
+# -----------------------------------------------------------------------------
+armor_tracker:
+  ros__parameters:
+    target_frame: odom
+
+    # ---- 匹配与状态机 ----
+    tracker.max_match_distance: 0.25     # m
+    tracker.max_match_yaw_diff: 1.2      # rad
+    tracker.max_linear_speed: 8.0        # m/s
+    tracker.max_yaw_speed: 37.6991118    # rad/s (12*pi)
+    tracker.min_radius: 0.12             # m
+    tracker.max_radius: 0.40             # m
+    tracker.tracking_thres: 5            # DETECTING -> TRACKING 连续匹配帧数
+    tracker.lost_time_thres: 0.3         # s，丢目标多久判 LOST
+    tracker.max_prediction_dt: 0.10      # s，单帧 dt 上限（防掉帧时 Q 爆掉）
+    tracker.reset_after_gap: 0.30        # s，帧间隔超过它直接重建目标
+    tracker.init_radius: 0.20            # m，初始化时的假定旋转半径
+
+    # ---- 双模型 ----
+    tracker.enable_dual_model: true
+    tracker.armor_model_threshold: 0.7       # rad/s，低于它只更新装甲板模型
+    tracker.vehicle_model_threshold: 2.7     # rad/s，高于它只更新整车模型
+    tracker.armor_jump_threshold: 0.25       # m，一步预测残差超过它判为换板
+    tracker.armor_jump_yaw_threshold: 0.6    # rad，换板时 yaw 至少差这么多（约 34°）
+    # 装甲板模型的匹配门限。必须比 armor_jump_threshold 大：换板时新板位置差
+    # 0.3~0.4 m、yaw 差 90°，这里要照常接受观测，再交给换板检测重设滤波器，
+    # 否则换板会被误判成丢目标。
+    tracker.armor_model_match_distance: 2.0  # m
+
+    # ---- 装甲板模型噪声 ----
+    # 和整车 EKF 的 p_coord=100 不是一个量级：这里 q 更小，速度靠多帧慢慢收敛
+    tracker.armor_model_q_position: 5.0
+    tracker.armor_model_q_yaw: 1.5
+    tracker.armor_model_r_position: 0.0003   # 位置观测噪声方差 m^2
+    tracker.armor_model_r_yaw: 0.003         # yaw 观测噪声方差 rad^2
+
+    # ---- 整车 EKF 量测噪声（极坐标物理模型）----
+    tracker.use_physical_measurement_noise: true
+    tracker.azimuth_std_deg: 3.6         # 方位角标准差（度）
+    tracker.elevation_std_deg: 3.6       # 俯仰角标准差（度）
+    tracker.distance_std_ratio: 0.20     # 测距相对误差（1 sigma / 距离）
+    tracker.target_yaw_std_deg: 20.0     # 装甲板朝向标准差（度）
+
+    # ---- 迭代 EKF ----
+    # 1 = 普通 EKF（默认，保持原行为）；想试迭代线性化改成 3~5
+    tracker.iekf_iterations: 1
+    tracker.iekf_stop_threshold: 0.0001
+
+
+# -----------------------------------------------------------------------------
+# 选板节点用的相机系名（与 publish_tf.camera_frame 保持一致）
+# -----------------------------------------------------------------------------
+choose_Armor:
+  ros__parameters:
+    camera_frame: camera_optical_frame
+    # 单板测试：锁定第一次有效选中的 armor_index，同一目标期间不换板。
+    # 目标丢失、robot id 或 armors_num 改变后自动重新选择。
+    lock_selected_armor: true
+
+
+# -----------------------------------------------------------------------------
+# ROS2 通信包反馈 -> 内部统一云台角
+# -----------------------------------------------------------------------------
+get_global_angle:
+  ros__parameters:
+    input_topic: /gimbal_feedback
+    # GimbalFeedback.x/y/z = roll/pitch/yaw。
+    # 对外统一为 yaw 左转为正、pitch 抬头为正。
+    yaw_sign: 1.0
+    pitch_sign: -1.0
+
+
+# -----------------------------------------------------------------------------
+# 枪口偏移：相对 gimbal_pitch 原点（与相机外参同一基准点），x前 y左 z上
+# -----------------------------------------------------------------------------
+aim_command:
+  ros__parameters:
+    gimbal_pitch_frame: gimbal_pitch
+    # 2026-12-09 单 Yaw 云台实测：枪口在 Pitch 轴心前方 0.25083m。
+    muzzle_x: 0.25083
+    muzzle_y: 0.0
+    muzzle_z: 0.0
+
+    # 旧车值，仅作回滚参考：
+    # muzzle_x: 0.2448
+    # muzzle_y: 0.0
+    # muzzle_z: 0.11635
+
+
+# -----------------------------------------------------------------------------
+# 开火判定用的云台角符号
+# -----------------------------------------------------------------------------
+fire_control:
+  ros__parameters:
+    gimbal_yaw_sign: 1.0
+    gimbal_pitch_sign: 1.0
+
+
+# =============================================================================
+# 改完之后：
+#   ./start_aim.sh
+#
+# 等价手动命令：
+#   source /opt/ros/jazzy/setup.bash
+#   source /home/amov/workspace/ros2/install/setup.bash
+#   source install/setup.bash
+#   ros2 launch bringup full_system.launch.py
+#
+# 当前主链路直接读取 shtech_core/config/camera.yml 的 T_c2i：
+#      期望值 = (-0.14538, 0.0, +0.09650) m（枪口 -> 相机）
+#
+# 旧 bringup_legacy TF 验证：
+#   ros2 run tf2_ros tf2_echo gimbal_pitch camera_optical_frame
+#      期望平移 ≈ (0.10545, 0.0, 0.09650)
+#   ros2 run tf2_ros tf2_echo odom gimbal_pitch
+#      期望平移 ≈ (0.0, 0.0, 0.15004)（云台 yaw/elev 归零时）
+# =============================================================================

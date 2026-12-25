@@ -1,0 +1,19 @@
+[0mIn this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/armor_detector` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.[0m
+/home/amov/workspace/verison_better/version2/src/rm_auto_aim/armor_detector/src/pnp_solver_node.cpp: In member function ‘void rm_auto_aim::PnpSolverNode::loadCameraInfoFromParams()’:
+/home/amov/workspace/verison_better/version2/src/rm_auto_aim/armor_detector/src/pnp_solver_node.cpp:106:50: warning: ‘cv::MatCommaInitializer_<_Tp> cv::operator<<(const Mat_<_Tp>&, T2) [with _Tp = double; T2 = double]’ is deprecated [-Wdeprecated-declarations]
+  106 |   camera_matrix_ = (cv::Mat_<double>(3, 3) << k[0], k[1], k[2], k[3], k[4], k[5], k[6], k[7], k[8]);
+      |                                                  ^
+In file included from /home/amov/.local/opencv-4.14/include/opencv4/opencv2/core/mat.hpp:3869,
+                 from /home/amov/.local/opencv-4.14/include/opencv4/opencv2/core.hpp:58,
+                 from /home/amov/workspace/verison_better/version2/src/rm_auto_aim/armor_detector/include/armor_detector/pnp_solver_node.hpp:38,
+                 from /home/amov/workspace/verison_better/version2/src/rm_auto_aim/armor_detector/src/pnp_solver_node.cpp:5:
+/home/amov/.local/opencv-4.14/include/opencv4/opencv2/core/mat.inl.hpp:3015:27: note: declared here
+ 3015 | MatCommaInitializer_<_Tp> operator << (const Mat_<_Tp>& m, T2 val)
+      |                           ^~~~~~~~
+/home/amov/workspace/verison_better/version2/src/rm_auto_aim/armor_detector/src/pnp_solver_node.cpp: In member function ‘void rm_auto_aim::PnpSolverNode::cameraInfoCallback(sensor_msgs::msg::CameraInfo_<std::allocator<void> >::ConstSharedPtr)’:
+/home/amov/workspace/verison_better/version2/src/rm_auto_aim/armor_detector/src/pnp_solver_node.cpp:120:56: warning: ‘cv::MatCommaInitializer_<_Tp> cv::operator<<(const Mat_<_Tp>&, T2) [with _Tp = double; T2 = double]’ is deprecated [-Wdeprecated-declarations]
+  120 |   camera_matrix_ = (cv::Mat_<double>(3, 3) << info->k[0], info->k[1], info->k[2], info->k[3],
+      |                                                        ^
+/home/amov/.local/opencv-4.14/include/opencv4/opencv2/core/mat.inl.hpp:3015:27: note: declared here
+ 3015 | MatCommaInitializer_<_Tp> operator << (const Mat_<_Tp>& m, T2 val)
+      |                           ^~~~~~~~

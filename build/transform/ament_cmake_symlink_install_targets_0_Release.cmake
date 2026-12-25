@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/amov/workspace/verison_better/version2/build/transform/get_globalAngle" "/home/amov/workspace/verison_better/version2/build/transform/publish_tf" "/home/amov/workspace/verison_better/version2/build/transform/imu_angle_bridge" "TARGETS" "get_globalAngle" "publish_tf" "imu_angle_bridge" "DESTINATION" "lib/transform")

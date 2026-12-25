@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/amov/workspace/verison_better/version2/build/vision/aim_debug_view" "/home/amov/workspace/verison_better/version2/build/vision/armor_debug_view" "TARGETS" "aim_debug_view" "armor_debug_view" "DESTINATION" "lib/vision")

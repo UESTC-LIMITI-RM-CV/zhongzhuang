@@ -1,0 +1,52 @@
+%YAML:1.0
+---
+# 新哨兵相机：MV-CS016-10UC V5.0；内参标定日期：2026-12-09。
+# 内参来源：/tmp/calibrationdata.tar.gz 内的 ost.yaml。
+# 标定包 SHA-256：1788adce87d4df0efe9d73a3a6268f01d3d232d0b47349f2c31c5f4ace651974
+# 采集记录：1440x1080、48 张 left-*.png；标定包未提供 RMS。
+# 详细记录：calibration/2026-12-09_hik_camera_intrinsics.md。
+# 状态：内参已更新；相机到枪口外参已于 2026-12-09 按单 Yaw 云台实测更新。
+# 机械外参记录：calibration/2026-12-09_single_yaw_gimbal_extrinsics.md。
+# 本FLU分支vision.cfg选择本文件；安装尺寸仅作本地保密记录。
+coordinate_convention: gun_flu
+image_width: 1440
+image_height: 1080
+distortion_model: plumb_bob
+
+# 内参：用于未去畸变原图，D顺序为k1,k2,p1,p2,k3。
+K: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 1815.19337, 0.0, 716.68526,
+           0.0, 1806.37719, 560.88376,
+           0.0, 0.0, 1.0 ]
+D: !!opencv-matrix
+   rows: 1
+   cols: 5
+   dt: d
+   data: [ -0.094709, 0.190161, 0.001065, -0.001865, 0.0 ]
+
+# 安装外参候选：C为相机右/下/前；G为枪口前/左/上（右手系），原点为枪口中心M。
+# 沿用R_c2i/T_c2i字段名，当前实际表示C到G：p_G = R_c2i * p_C + T_c2i。
+# 这与旧代码局部i系的含义不同，本FLU分支配套使用；不能只复制本文件到旧算法。
+# 假设相机光轴与枪管平行、图像右/下对应枪体右/下；旋转尚未计入实测安装误差。
+# IMU位于枪口下方且刚性连接，电控称姿态对齐；G原点不是实体IMU位置。
+R_c2i: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 0.0, 0.0, 1.0,
+          -1.0, 0.0, 0.0,
+           0.0, -1.0, 0.0 ]
+
+# T单位m：从枪口M指向相机参考点P，按G的前/左/上轴表达。
+# 2026-12-09 实测：相机光心在M后145.38mm、左右居中、上方96.50mm。
+T_c2i: !!opencv-matrix
+   rows: 3
+   cols: 1
+   dt: d
+   data: [ -0.14538, 0.0, 0.09650 ]
+
+# 电控暂定左X/前Y/上Z（左手）；普通位置/方向分量v_E=[y_G,x_G,z_G]。
+# 此换序不是安装旋转，不能直接用于四元数/欧拉角/角速度；姿态字段已按 ROS2 GimbalFeedback 定义确认。

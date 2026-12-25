@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/amov/workspace/verison_better/version2/build/sendmsg/sendmsg" "/home/amov/workspace/verison_better/version2/build/sendmsg/imu_euler_solver" "TARGETS" "sendmsg" "imu_euler_solver" "DESTINATION" "lib/sendmsg")

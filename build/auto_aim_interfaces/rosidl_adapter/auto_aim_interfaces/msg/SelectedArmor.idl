@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from auto_aim_interfaces/msg/SelectedArmor.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+#include "std_msgs/msg/Header.idl"
+
+module auto_aim_interfaces {
+  module msg {
+    struct SelectedArmor {
+      std_msgs::msg::Header header;
+
+      boolean valid;
+
+      string target_id;
+
+      int32 armor_index;
+
+      int32 armors_num;
+
+      geometry_msgs::msg::Pose pose;
+
+      double predicted_yaw;
+
+      double priority;
+    };
+  };
+};
