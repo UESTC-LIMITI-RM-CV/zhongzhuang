@@ -1,0 +1,177 @@
+[0.033s] Invoking command in '/home/amov/workspace/verison_better/version2/build/reference_auto_aim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/amov/workspace/verison_better/version2/build/reference_auto_aim -- -j8 -l8
+[0.212s] [ 10%] Built target common
+[0.227s] [ 24%] Built target entrystage
+[0.228s] [ 20%] Built target sensor
+[0.228s] [ 27%] Built target timedserial
+[0.242s] [ 44%] Built target tinympcstatic
+[0.243s] [ 48%] Building CXX object src/communication/CMakeFiles/communication.dir/ros2/ros_topic_driver.cpp.o
+[0.246s] [ 55%] Built target mathutils
+[0.266s] [ 72%] Built target detect
+[0.287s] [ 79%] Built target angle-report
+[0.338s] [ 86%] Built target planner
+[0.338s] [ 93%] Built target predict
+[6.273s] In file included from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[6.274s]                  from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/timedserial/serial_interface.hpp:8,
+[6.274s]                  from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/communication/ros2/ros_topic_driver.hpp:4,
+[6.275s]                  from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/communication/ros2/ros_topic_driver.cpp:1:
+[6.275s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[6.275s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[6.275s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[6.275s]       |                                                     ^~
+[6.276s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[6.276s]    84 |     class BasicTask;
+[6.276s]       |           ^~~~~~~~~
+[6.276s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[6.276s]   115 |                 if (!employee->isalive())
+[6.277s]       |                              ^~
+[6.277s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[6.277s]    84 |     class BasicTask;
+[6.277s]       |           ^~~~~~~~~
+[6.277s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[6.277s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[6.278s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[6.278s]       |                                                                             ^~
+[6.278s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[6.278s]    84 |     class BasicTask;
+[6.278s]       |           ^~~~~~~~~
+[6.279s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[6.279s]   150 |                 if (!employee->isalive())
+[6.279s]       |                              ^~
+[6.279s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[6.279s]    84 |     class BasicTask;
+[6.279s]       |           ^~~~~~~~~
+[6.280s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[6.280s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[6.280s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[6.280s]       |                                                                             ^~
+[6.281s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[6.281s]    84 |     class BasicTask;
+[6.281s]       |           ^~~~~~~~~
+[6.281s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[6.281s]   188 |                 if (!employee->isalive())
+[6.281s]       |                              ^~
+[6.282s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[6.282s]    84 |     class BasicTask;
+[6.282s]       |           ^~~~~~~~~
+[6.282s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[6.282s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[6.283s]   250 |                 while (!data_ready && employee->isalive())
+[6.283s]       |                                               ^~
+[6.283s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[6.283s]    84 |     class BasicTask;
+[6.283s]       |           ^~~~~~~~~
+[6.284s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[6.284s]   254 |                 if (!employee->isalive())
+[6.284s]       |                              ^~
+[6.284s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[6.284s]    84 |     class BasicTask;
+[6.285s]       |           ^~~~~~~~~
+[6.285s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[6.285s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[6.285s]   285 |                 while (!ready_to_get && employee->isalive())
+[6.285s]       |                                                 ^~
+[6.285s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[6.286s]    84 |     class BasicTask;
+[6.286s]       |           ^~~~~~~~~
+[6.286s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[6.286s]   289 |                 if (!employee->isalive())
+[6.286s]       |                              ^~
+[6.286s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[6.287s]    84 |     class BasicTask;
+[6.287s]       |           ^~~~~~~~~
+[6.287s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[6.287s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[6.287s]   319 |                 while (!ready_to_get && employee->isalive())
+[6.288s]       |                                                 ^~
+[6.288s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[6.288s]    84 |     class BasicTask;
+[6.288s]       |           ^~~~~~~~~
+[6.289s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[6.289s]   323 |                 if (!employee->isalive())
+[6.290s]       |                              ^~
+[6.290s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[6.290s]    84 |     class BasicTask;
+[6.290s]       |           ^~~~~~~~~
+[6.295s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[6.295s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[6.295s]   388 |         virtual void operator()()
+[6.296s]       |                      ^~~~~~~~
+[6.296s] /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[6.296s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[6.296s]       |              ^~~~~~~~
+[22.245s] [ 93%] Built target communication
+[22.316s] [ 96%] Linking CXX executable reference-aim
+[24.543s] lto-wrapper: warning: using serial compilation of 17 LTRANS jobs
+[24.543s] lto-wrapper: note: see the ‘-flto’ option documentation for more information
+[61.145s] [100%] Built target reference-aim
+[61.172s] Invoked command in '/home/amov/workspace/verison_better/version2/build/reference_auto_aim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/amov/workspace/verison_better/version2/build/reference_auto_aim -- -j8 -l8
+[61.176s] Invoking command in '/home/amov/workspace/verison_better/version2/build/reference_auto_aim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/amov/workspace/verison_better/version2/build/reference_auto_aim
+[61.196s] -- Install configuration: "Release"
+[61.197s] -- Installing: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/lib/reference_auto_aim/reference-aim
+[61.199s] -- Set non-toolchain portion of runtime path of "/home/amov/workspace/verison_better/version2/install/reference_auto_aim/lib/reference_auto_aim/reference-aim" to "/opt/ros/jazzy/opt/onnxruntime_vendor/lib:/opt/MVS/lib/aarch64:/home/amov/.local/opencv-4.14/lib"
+[61.200s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/lib/reference_auto_aim/angle-report
+[61.201s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset
+[61.201s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam
+[61.202s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_hero.yml
+[61.202s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_sentry.yml
+[61.203s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_aerial.yml
+[61.203s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_shaobing.yml
+[61.204s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_infantry4.yml
+[61.204s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_infantry4 (standby).yml
+[61.204s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_balance.yml
+[61.205s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models
+[61.205s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models/SKD250526.onnx
+[61.205s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models/SZU0526_fp32input_512x640_nopre_fixoutput.onnx
+[61.205s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models/SKD250526.axmodel
+[61.206s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam
+[61.206s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik3_16mm_hero.yml
+[61.206s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_12mm.yml
+[61.206s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik2_.yml
+[61.207s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik1_.yml
+[61.207s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_sentry.yml
+[61.207s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hero.yml
+[61.208s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_inf1.yml
+[61.208s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_shu.yml
+[61.208s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_16mm_aerial.yml
+[61.208s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik1_16mm_infantry4.yml
+[61.208s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik3_infantry4.yml
+[61.209s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik6_16mm_sentry.yml
+[61.209s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik4_none.yml
+[61.211s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_shu_20261201.yml
+[61.212s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik7_infantry(standby).yml
+[61.212s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik6_.yml
+[61.213s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik7_16mm_balance.yml
+[61.213s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_inf3.yml
+[61.213s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_inf2.yml
+[61.213s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/config
+[61.214s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/config/ros_params.yaml
+[61.214s] -- Installing: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/config/vision.cfg
+[61.214s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/config/tf.rviz
+[61.214s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch
+[61.214s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/all_debug.vofa.md
+[61.214s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/runtime_config.py
+[61.215s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/panda.launch.py
+[61.215s] -- Installing: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/reference_auto_aim.launch.py
+[61.215s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/single_target_debug.launch.py
+[61.216s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/all_debug.launch.py
+[61.216s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/sentry_feedback.launch.py
+[61.216s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/__pycache__
+[61.216s] -- Installing: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/__pycache__/reference_auto_aim.launch.cpython-312.pyc
+[61.217s] -- Installing: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/__pycache__/runtime_config.cpython-312.pyc
+[61.217s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/auto_aim.launch.py
+[61.218s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/ament_index/resource_index/package_run_dependencies/reference_auto_aim
+[61.218s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/ament_index/resource_index/parent_prefix_path/reference_auto_aim
+[61.218s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/environment/ament_prefix_path.sh
+[61.218s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/environment/ament_prefix_path.dsv
+[61.218s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/environment/path.sh
+[61.219s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/environment/path.dsv
+[61.219s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/local_setup.bash
+[61.219s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/local_setup.sh
+[61.220s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/local_setup.zsh
+[61.220s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/local_setup.dsv
+[61.221s] -- Installing: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/package.dsv
+[61.221s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/ament_index/resource_index/packages/reference_auto_aim
+[61.221s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/cmake/reference_auto_aimConfig.cmake
+[61.221s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/cmake/reference_auto_aimConfig-version.cmake
+[61.222s] -- Up-to-date: /home/amov/workspace/verison_better/version2/install/reference_auto_aim/share/reference_auto_aim/package.xml
+[61.222s] Invoked command in '/home/amov/workspace/verison_better/version2/build/reference_auto_aim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/amov/workspace/verison_better/version2/build/reference_auto_aim

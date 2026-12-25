@@ -1,0 +1,796 @@
+[0.000000] (-) TimerEvent: {}
+[0.000257] (-) JobUnselected: {'identifier': 'aim_solver'}
+[0.000308] (-) JobUnselected: {'identifier': 'armor_detector'}
+[0.000411] (-) JobUnselected: {'identifier': 'armor_tracker'}
+[0.000438] (-) JobUnselected: {'identifier': 'auto_aim_interfaces'}
+[0.000461] (-) JobUnselected: {'identifier': 'bringup_legacy'}
+[0.001164] (-) JobUnselected: {'identifier': 'rm_auto_aim'}
+[0.001192] (-) JobUnselected: {'identifier': 'sendmsg'}
+[0.001212] (-) JobUnselected: {'identifier': 'shtech_core'}
+[0.001231] (-) JobUnselected: {'identifier': 'transform'}
+[0.001249] (-) JobUnselected: {'identifier': 'vision'}
+[0.001273] (reference_auto_aim) JobQueued: {'identifier': 'reference_auto_aim', 'dependencies': OrderedDict()}
+[0.001301] (bringup) JobQueued: {'identifier': 'bringup', 'dependencies': OrderedDict({'reference_auto_aim': '/home/amov/workspace/version_better/version2/install/reference_auto_aim'})}
+[0.001336] (reference_auto_aim) JobStarted: {'identifier': 'reference_auto_aim'}
+[0.017426] (reference_auto_aim) JobProgress: {'identifier': 'reference_auto_aim', 'progress': 'cmake'}
+[0.019080] (reference_auto_aim) JobProgress: {'identifier': 'reference_auto_aim', 'progress': 'build'}
+[0.020292] (reference_auto_aim) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/amov/workspace/version_better/version2/build/reference_auto_aim', '--', '-j8', '-l8'], 'cwd': '/home/amov/workspace/version_better/version2/build/reference_auto_aim', 'env': OrderedDict({'CODEX_TECTONIC_PATH': '/usr/lib/chatgpt/resources/tectonic/tectonic', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE': '1', 'CODEX_CI': '1', 'MVS_PATH': '/opt/MVS/lib/aarch64', 'USER': 'amov', 'LC_TIME': 'zh_CN.UTF-8', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'Codex Desktop', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'CODEX_SHELL': '1', 'XDG_SESSION_TYPE': 'x11', 'ALLUSERSPROFILE': '/opt/MVS/MVFG', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'LOG_FORMAT': 'json', 'SHLVL': '2', 'CODEX_APP_RUNTIME_GIT_PATH': '/home/amov/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/git', 'LD_LIBRARY_PATH': '/home/amov/workspace/ros2/install/interface/lib:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/onnxruntime_vendor/lib:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:', 'HOME': '/home/amov', 'CHROME_DESKTOP': 'chatgpt.desktop', 'GIT_CONFIG_COUNT': '10', 'DISABLE_AUTO_UPDATE': 'true', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/chatgpt.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'LC_MONETARY': 'zh_CN.UTF-8', 'MANAGERPID': '2411', 'CODEX_APP_TOOLS_PIPE_PATH': '/tmp/codex-app-tools-1000/912e0d38-2864-4b34-b8a7-9ae321c11a13.sock', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3207', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', 'CODEX_MCP_NODE_PATH': '/usr/lib/chatgpt/resources/cua_node/bin/node', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '17164', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/amov/workspace/ros2/install', 'CODEX_PERMISSION_PROFILE': ':danger-full-access', 'CODEX_TOOL_CALL_ID': 'call_00_RUBf3Y5iO47YqbzTUWNB6621', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'ZSH_TMUX_AUTOSTARTED': 'true', 'LOGNAME': 'amov', 'JOURNAL_STREAM': '8:36834', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'RUST_LOG': 'warn', 'USERNAME': 'amov', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'MVCAM_SDK_PATH': '/opt/MVS', 'GIT_CONFIG_VALUE_0': '', 'PATH': '/home/amov/.local/bin:/home/amov/.codex/tmp/arg0-linux/codex-arg0tHQhBb:/home/amov/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/amov/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/lib/chatgpt/resources', 'SESSION_MANAGER': 'local/tegra-ubuntu:@/tmp/.ICE-unix/3169,unix/tegra-ubuntu:/tmp/.ICE-unix/3169', 'CODEX_VERSION': '0.176.0-alpha.10', 'CODEX_SESSION_ID': '01a28066-4d5c-7e30-8605-3a4f9ca9220d', 'INVOCATION_ID': 'd627bacc51b9482483d1f45be23d94bb', 'MVCAM_GENICAM_CLPROTOCOL': '/opt/MVS/lib/CLProtocol', 'BROWSER_USE_ACCESS_PIPE_PATH': '/tmp/codex-app-tools-1000/912e0d38-2864-4b34-b8a7-9ae321c11a13.sock', 'GIT_CONFIG_VALUE_1': '!exec /usr/lib/chatgpt/resources/codex git-credential', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GIT_CONFIG_VALUE_2': 'true', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GIT_CONFIG_VALUE_3': 'auto', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'GIT_CONFIG_VALUE_4': 'false', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': '', 'GIT_CONFIG_VALUE_5': '', 'BROWSER_USE_ACCESS_VERIFYING_IDENTITY': 'MCowBQYDK2VwAyEAcFxprYDIx//tlrDrVtbcu18BV0J0V9eEpU5eXIUAyEM=', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/amov/workspace/ros2/install/senddata:/home/amov/workspace/ros2/install/quadruped:/home/amov/workspace/ros2/install/interface:/opt/ros/jazzy', 'GIT_CONFIG_VALUE_6': '!exec /usr/lib/chatgpt/resources/codex git-credential', 'BROWSER_USE_ACCESS_EXECUTOR_ID': '["ff9d59e5-6e6e-4d9a-8873-8bcfd83c8486","native-browser-plugin"]', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'GIT_CONFIG_VALUE_7': 'true', 'QT_ACCESSIBILITY': '1', 'GIT_CONFIG_VALUE_8': 'auto', 'GDMSESSION': 'ubuntu', 'GIT_CONFIG_KEY_0': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.helper', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GIT_CONFIG_VALUE_9': 'false', 'GIT_CONFIG_KEY_1': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.helper', 'CODEX_THREAD_ID': '01a28066-4d5c-7e30-8605-3a4f9ca9220d', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'GIT_CONFIG_KEY_2': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.useHttpPath', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY': 'MCowBQYDK2VwAyEAcFxprYDIx//tlrDrVtbcu18BV0J0V9eEpU5eXIUAyEM=', 'GIT_CONFIG_KEY_3': 'http.https://chatgpt.com/backend-api/codex/sites/git/.proactiveAuth', 'CODEX_APP_RUNTIME_CLI_PATH': '/usr/lib/chatgpt/resources/codex', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'GIT_CONFIG_KEY_4': 'http.https://chatgpt.com/backend-api/codex/sites/git/.followRedirects', 'PWD': '/home/amov/workspace/version_better/version2/build/reference_auto_aim', 'LC_ALL': 'C.UTF-8', 'GIT_CONFIG_KEY_5': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.helper', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'ZSH_TMUX_AUTOSTART': 'false', 'CLUTTER_IM_MODULE': 'fcitx', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'GIT_CONFIG_KEY_6': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.helper', 'PYTHONPATH': '/home/amov/workspace/ros2/install/interface/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'GIT_CONFIG_KEY_7': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.useHttpPath', 'LC_NUMERIC': 'zh_CN.UTF-8', 'MVCAM_SDK_VERSION': '', 'LC_PAPER': 'zh_CN.UTF-8', 'GIT_CONFIG_KEY_8': 'http.https://chatgpt-staging.com/backend-api/codex/sites/git/.proactiveAuth', 'COLCON': '1', 'GIT_CONFIG_KEY_9': 'http.https://chatgpt-staging.com/backend-api/codex/sites/git/.followRedirects', 'CMAKE_PREFIX_PATH': '/home/amov/workspace/ros2/install/senddata:/home/amov/workspace/ros2/install/quadruped:/home/amov/workspace/ros2/install/interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'MVCAM_COMMON_RUNENV': '/opt/MVS/lib'}), 'shell': False}
+[0.099460] (-) TimerEvent: {}
+[0.200101] (reference_auto_aim) StdoutLine: {'line': b'[ 10%] Built target common\n'}
+[0.200559] (-) TimerEvent: {}
+[0.200591] (reference_auto_aim) StdoutLine: {'line': b'[ 31%] Built target sensor\n'}
+[0.200717] (reference_auto_aim) StdoutLine: {'line': b'[ 37%] Built target detect\n'}
+[0.203598] (reference_auto_aim) StdoutLine: {'line': b'[ 44%] Built target mathutils\n'}
+[0.205964] (reference_auto_aim) StdoutLine: {'line': b'[ 48%] Built target entrystage\n'}
+[0.208060] (reference_auto_aim) StdoutLine: {'line': b'[ 68%] Built target tinympcstatic\n'}
+[0.208364] (reference_auto_aim) StdoutLine: {'line': b'[ 68%] Built target timedserial\n'}
+[0.214574] (reference_auto_aim) StdoutLine: {'line': b'[ 72%] Building CXX object src/communication/CMakeFiles/communication.dir/ros2/ros_topic_driver.cpp.o\n'}
+[0.249515] (reference_auto_aim) StdoutLine: {'line': b'[ 79%] Built target angle-report\n'}
+[0.249940] (reference_auto_aim) StdoutLine: {'line': b'[ 86%] Built target planner\n'}
+[0.257518] (reference_auto_aim) StdoutLine: {'line': b'[ 93%] Built target predict\n'}
+[0.300743] (-) TimerEvent: {}
+[0.401040] (-) TimerEvent: {}
+[0.501330] (-) TimerEvent: {}
+[0.601680] (-) TimerEvent: {}
+[0.702078] (-) TimerEvent: {}
+[0.802516] (-) TimerEvent: {}
+[0.903028] (-) TimerEvent: {}
+[1.003451] (-) TimerEvent: {}
+[1.103888] (-) TimerEvent: {}
+[1.204316] (-) TimerEvent: {}
+[1.304677] (-) TimerEvent: {}
+[1.405135] (-) TimerEvent: {}
+[1.505565] (-) TimerEvent: {}
+[1.606034] (-) TimerEvent: {}
+[1.706471] (-) TimerEvent: {}
+[1.806854] (-) TimerEvent: {}
+[1.907223] (-) TimerEvent: {}
+[2.007627] (-) TimerEvent: {}
+[2.108072] (-) TimerEvent: {}
+[2.208480] (-) TimerEvent: {}
+[2.308907] (-) TimerEvent: {}
+[2.409302] (-) TimerEvent: {}
+[2.509694] (-) TimerEvent: {}
+[2.610119] (-) TimerEvent: {}
+[2.710492] (-) TimerEvent: {}
+[2.810834] (-) TimerEvent: {}
+[2.911208] (-) TimerEvent: {}
+[3.011605] (-) TimerEvent: {}
+[3.112052] (-) TimerEvent: {}
+[3.212466] (-) TimerEvent: {}
+[3.312900] (-) TimerEvent: {}
+[3.413325] (-) TimerEvent: {}
+[3.513781] (-) TimerEvent: {}
+[3.614169] (-) TimerEvent: {}
+[3.714587] (-) TimerEvent: {}
+[3.815012] (-) TimerEvent: {}
+[3.915431] (-) TimerEvent: {}
+[4.015844] (-) TimerEvent: {}
+[4.116264] (-) TimerEvent: {}
+[4.216654] (-) TimerEvent: {}
+[4.317078] (-) TimerEvent: {}
+[4.417501] (-) TimerEvent: {}
+[4.517920] (-) TimerEvent: {}
+[4.618350] (-) TimerEvent: {}
+[4.718750] (-) TimerEvent: {}
+[4.819139] (-) TimerEvent: {}
+[4.919556] (-) TimerEvent: {}
+[5.020071] (-) TimerEvent: {}
+[5.120528] (-) TimerEvent: {}
+[5.220981] (-) TimerEvent: {}
+[5.321358] (-) TimerEvent: {}
+[5.421734] (-) TimerEvent: {}
+[5.522204] (-) TimerEvent: {}
+[5.622646] (-) TimerEvent: {}
+[5.628740] (reference_auto_aim) StderrLine: {'line': b'In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,\n'}
+[5.630401] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/timedserial/serial_interface.hpp:8,\n'}
+[5.630585] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/communication/ros2/ros_topic_driver.hpp:4,\n'}
+[5.630721] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/communication/ros2/ros_topic_driver.cpp:1:\n'}
+[5.630855] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[5.631092] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.631356] (reference_auto_aim) StderrLine: {'line': b'  111 |                 while (ptr_queue.empty() && employee->isalive())\n'}
+[5.631610] (reference_auto_aim) StderrLine: {'line': b'      |                                                     ^~\n'}
+[5.631859] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.632170] (reference_auto_aim) StderrLine: {'line': b'   84 |     class BasicTask;\n'}
+[5.632428] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[5.632700] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.632954] (reference_auto_aim) StderrLine: {'line': b'  115 |                 if (!employee->isalive())\n'}
+[5.633198] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[5.633436] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.633680] (reference_auto_aim) StderrLine: {'line': b'   84 |     class BasicTask;\n'}
+[5.633915] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[5.634144] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[5.634368] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.634587] (reference_auto_aim) StderrLine: {'line': b'  146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[5.634852] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[5.635069] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.635289] (reference_auto_aim) StderrLine: {'line': b'   84 |     class BasicTask;\n'}
+[5.635502] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[5.635715] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.635956] (reference_auto_aim) StderrLine: {'line': b'  150 |                 if (!employee->isalive())\n'}
+[5.636195] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[5.636410] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.636630] (reference_auto_aim) StderrLine: {'line': b'   84 |     class BasicTask;\n'}
+[5.636845] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[5.637058] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[5.637329] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.637574] (reference_auto_aim) StderrLine: {'line': b'  184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[5.637807] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[5.638039] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.638275] (reference_auto_aim) StderrLine: {'line': b'   84 |     class BasicTask;\n'}
+[5.638524] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[5.638769] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.638997] (reference_auto_aim) StderrLine: {'line': b'  188 |                 if (!employee->isalive())\n'}
+[5.639220] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[5.639440] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.639725] (reference_auto_aim) StderrLine: {'line': b'   84 |     class BasicTask;\n'}
+[5.639986] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[5.640235] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[5.640472] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.640724] (reference_auto_aim) StderrLine: {'line': b'  250 |                 while (!data_ready && employee->isalive())\n'}
+[5.640953] (reference_auto_aim) StderrLine: {'line': b'      |                                               ^~\n'}
+[5.641181] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.641408] (reference_auto_aim) StderrLine: {'line': b'   84 |     class BasicTask;\n'}
+[5.641632] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[5.641852] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.642075] (reference_auto_aim) StderrLine: {'line': b'  254 |                 if (!employee->isalive())\n'}
+[5.642295] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[5.642518] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.642741] (reference_auto_aim) StderrLine: {'line': b'   84 |     class BasicTask;\n'}
+[5.642960] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[5.643179] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[5.643410] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.643635] (reference_auto_aim) StderrLine: {'line': b'  285 |                 while (!ready_to_get && employee->isalive())\n'}
+[5.643858] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[5.644152] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.644393] (reference_auto_aim) StderrLine: {'line': b'   84 |     class BasicTask;\n'}
+[5.644614] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[5.644832] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.645054] (reference_auto_aim) StderrLine: {'line': b'  289 |                 if (!employee->isalive())\n'}
+[5.645279] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[5.645499] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.645723] (reference_auto_aim) StderrLine: {'line': b'   84 |     class BasicTask;\n'}
+[5.645941] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[5.646159] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[5.646426] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.646680] (reference_auto_aim) StderrLine: {'line': b'  319 |                 while (!ready_to_get && employee->isalive())\n'}
+[5.646909] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[5.647130] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.647355] (reference_auto_aim) StderrLine: {'line': b'   84 |     class BasicTask;\n'}
+[5.647575] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[5.647796] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.648077] (reference_auto_aim) StderrLine: {'line': b'  323 |                 if (!employee->isalive())\n'}
+[5.648318] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[5.648541] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[5.648766] (reference_auto_aim) StderrLine: {'line': b'   84 |     class BasicTask;\n'}
+[5.649017] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[5.650692] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:\n'}
+[5.650957] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: \xe2\x80\x98virtual void pipeline::BasicTask::operator()()\xe2\x80\x99 was hidden [-Woverloaded-virtual=]\n'}
+[5.651197] (reference_auto_aim) StderrLine: {'line': b'  388 |         virtual void operator()()\n'}
+[5.651423] (reference_auto_aim) StderrLine: {'line': b'      |                      ^~~~~~~~\n'}
+[5.651674] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by \xe2\x80\x98pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)\xe2\x80\x99\n'}
+[5.651942] (reference_auto_aim) StderrLine: {'line': b'  607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)\n'}
+[5.652213] (reference_auto_aim) StderrLine: {'line': b'      |              ^~~~~~~~\n'}
+[5.722845] (-) TimerEvent: {}
+[5.823268] (-) TimerEvent: {}
+[5.923683] (-) TimerEvent: {}
+[6.024085] (-) TimerEvent: {}
+[6.124497] (-) TimerEvent: {}
+[6.224914] (-) TimerEvent: {}
+[6.325338] (-) TimerEvent: {}
+[6.425738] (-) TimerEvent: {}
+[6.526121] (-) TimerEvent: {}
+[6.626535] (-) TimerEvent: {}
+[6.726961] (-) TimerEvent: {}
+[6.827384] (-) TimerEvent: {}
+[6.927827] (-) TimerEvent: {}
+[7.028247] (-) TimerEvent: {}
+[7.128631] (-) TimerEvent: {}
+[7.229059] (-) TimerEvent: {}
+[7.329495] (-) TimerEvent: {}
+[7.429939] (-) TimerEvent: {}
+[7.530382] (-) TimerEvent: {}
+[7.630778] (-) TimerEvent: {}
+[7.731156] (-) TimerEvent: {}
+[7.831549] (-) TimerEvent: {}
+[7.931981] (-) TimerEvent: {}
+[8.032404] (-) TimerEvent: {}
+[8.132833] (-) TimerEvent: {}
+[8.233268] (-) TimerEvent: {}
+[8.333656] (-) TimerEvent: {}
+[8.434080] (-) TimerEvent: {}
+[8.534529] (-) TimerEvent: {}
+[8.634964] (-) TimerEvent: {}
+[8.735411] (-) TimerEvent: {}
+[8.835827] (-) TimerEvent: {}
+[8.936187] (-) TimerEvent: {}
+[9.036541] (-) TimerEvent: {}
+[9.136969] (-) TimerEvent: {}
+[9.237396] (-) TimerEvent: {}
+[9.337792] (-) TimerEvent: {}
+[9.438161] (-) TimerEvent: {}
+[9.538589] (-) TimerEvent: {}
+[9.639043] (-) TimerEvent: {}
+[9.739445] (-) TimerEvent: {}
+[9.839814] (-) TimerEvent: {}
+[9.940246] (-) TimerEvent: {}
+[10.040643] (-) TimerEvent: {}
+[10.141079] (-) TimerEvent: {}
+[10.241505] (-) TimerEvent: {}
+[10.341959] (-) TimerEvent: {}
+[10.442361] (-) TimerEvent: {}
+[10.542753] (-) TimerEvent: {}
+[10.643134] (-) TimerEvent: {}
+[10.743514] (-) TimerEvent: {}
+[10.843945] (-) TimerEvent: {}
+[10.944361] (-) TimerEvent: {}
+[11.044771] (-) TimerEvent: {}
+[11.145123] (-) TimerEvent: {}
+[11.245487] (-) TimerEvent: {}
+[11.345912] (-) TimerEvent: {}
+[11.446363] (-) TimerEvent: {}
+[11.546787] (-) TimerEvent: {}
+[11.647183] (-) TimerEvent: {}
+[11.747603] (-) TimerEvent: {}
+[11.848033] (-) TimerEvent: {}
+[11.948413] (-) TimerEvent: {}
+[12.048827] (-) TimerEvent: {}
+[12.149252] (-) TimerEvent: {}
+[12.249637] (-) TimerEvent: {}
+[12.350021] (-) TimerEvent: {}
+[12.450444] (-) TimerEvent: {}
+[12.550860] (-) TimerEvent: {}
+[12.651288] (-) TimerEvent: {}
+[12.751705] (-) TimerEvent: {}
+[12.852057] (-) TimerEvent: {}
+[12.952448] (-) TimerEvent: {}
+[13.052885] (-) TimerEvent: {}
+[13.153317] (-) TimerEvent: {}
+[13.253725] (-) TimerEvent: {}
+[13.354147] (-) TimerEvent: {}
+[13.454549] (-) TimerEvent: {}
+[13.554951] (-) TimerEvent: {}
+[13.655377] (-) TimerEvent: {}
+[13.755799] (-) TimerEvent: {}
+[13.856262] (-) TimerEvent: {}
+[13.956721] (-) TimerEvent: {}
+[14.057152] (-) TimerEvent: {}
+[14.157567] (-) TimerEvent: {}
+[14.257999] (-) TimerEvent: {}
+[14.358443] (-) TimerEvent: {}
+[14.458876] (-) TimerEvent: {}
+[14.559306] (-) TimerEvent: {}
+[14.659732] (-) TimerEvent: {}
+[14.760207] (-) TimerEvent: {}
+[14.860649] (-) TimerEvent: {}
+[14.961081] (-) TimerEvent: {}
+[15.061511] (-) TimerEvent: {}
+[15.161933] (-) TimerEvent: {}
+[15.262352] (-) TimerEvent: {}
+[15.362795] (-) TimerEvent: {}
+[15.463235] (-) TimerEvent: {}
+[15.563697] (-) TimerEvent: {}
+[15.664141] (-) TimerEvent: {}
+[15.764500] (-) TimerEvent: {}
+[15.864887] (-) TimerEvent: {}
+[15.965308] (-) TimerEvent: {}
+[16.065740] (-) TimerEvent: {}
+[16.166177] (-) TimerEvent: {}
+[16.266594] (-) TimerEvent: {}
+[16.367059] (-) TimerEvent: {}
+[16.467435] (-) TimerEvent: {}
+[16.567787] (-) TimerEvent: {}
+[16.668122] (-) TimerEvent: {}
+[16.768514] (-) TimerEvent: {}
+[16.868949] (-) TimerEvent: {}
+[16.969342] (-) TimerEvent: {}
+[17.069764] (-) TimerEvent: {}
+[17.170199] (-) TimerEvent: {}
+[17.270621] (-) TimerEvent: {}
+[17.371068] (-) TimerEvent: {}
+[17.471503] (-) TimerEvent: {}
+[17.571974] (-) TimerEvent: {}
+[17.672382] (-) TimerEvent: {}
+[17.772799] (-) TimerEvent: {}
+[17.873243] (-) TimerEvent: {}
+[17.973657] (-) TimerEvent: {}
+[18.074052] (-) TimerEvent: {}
+[18.174438] (-) TimerEvent: {}
+[18.274862] (-) TimerEvent: {}
+[18.375302] (-) TimerEvent: {}
+[18.475712] (-) TimerEvent: {}
+[18.576167] (-) TimerEvent: {}
+[18.676564] (-) TimerEvent: {}
+[18.776920] (-) TimerEvent: {}
+[18.877328] (-) TimerEvent: {}
+[18.977749] (-) TimerEvent: {}
+[19.078161] (-) TimerEvent: {}
+[19.178577] (-) TimerEvent: {}
+[19.278971] (-) TimerEvent: {}
+[19.379390] (-) TimerEvent: {}
+[19.479808] (-) TimerEvent: {}
+[19.580280] (-) TimerEvent: {}
+[19.680702] (-) TimerEvent: {}
+[19.781092] (-) TimerEvent: {}
+[19.881475] (-) TimerEvent: {}
+[19.981850] (-) TimerEvent: {}
+[20.082264] (-) TimerEvent: {}
+[20.182636] (-) TimerEvent: {}
+[20.262348] (reference_auto_aim) StdoutLine: {'line': b'[ 93%] Built target communication\n'}
+[20.282944] (-) TimerEvent: {}
+[20.341231] (reference_auto_aim) StdoutLine: {'line': b'[ 96%] Linking CXX executable reference-aim\n'}
+[20.383100] (-) TimerEvent: {}
+[20.483519] (-) TimerEvent: {}
+[20.583940] (-) TimerEvent: {}
+[20.684318] (-) TimerEvent: {}
+[20.784720] (-) TimerEvent: {}
+[20.885160] (-) TimerEvent: {}
+[20.985547] (-) TimerEvent: {}
+[21.085920] (-) TimerEvent: {}
+[21.186337] (-) TimerEvent: {}
+[21.286752] (-) TimerEvent: {}
+[21.387135] (-) TimerEvent: {}
+[21.487536] (-) TimerEvent: {}
+[21.587991] (-) TimerEvent: {}
+[21.688390] (-) TimerEvent: {}
+[21.788790] (-) TimerEvent: {}
+[21.889204] (-) TimerEvent: {}
+[21.989617] (-) TimerEvent: {}
+[22.090024] (-) TimerEvent: {}
+[22.190426] (-) TimerEvent: {}
+[22.290828] (-) TimerEvent: {}
+[22.391226] (-) TimerEvent: {}
+[22.407445] (reference_auto_aim) StderrLine: {'line': b'lto-wrapper: warning: using serial compilation of 17 LTRANS jobs\n'}
+[22.408161] (reference_auto_aim) StderrLine: {'line': b'lto-wrapper: note: see the \xe2\x80\x98-flto\xe2\x80\x99 option documentation for more information\n'}
+[22.491411] (-) TimerEvent: {}
+[22.591811] (-) TimerEvent: {}
+[22.692257] (-) TimerEvent: {}
+[22.792675] (-) TimerEvent: {}
+[22.893081] (-) TimerEvent: {}
+[22.996182] (-) TimerEvent: {}
+[23.096582] (-) TimerEvent: {}
+[23.196984] (-) TimerEvent: {}
+[23.297466] (-) TimerEvent: {}
+[23.397894] (-) TimerEvent: {}
+[23.498334] (-) TimerEvent: {}
+[23.598758] (-) TimerEvent: {}
+[23.699177] (-) TimerEvent: {}
+[23.799607] (-) TimerEvent: {}
+[23.900101] (-) TimerEvent: {}
+[24.000488] (-) TimerEvent: {}
+[24.100913] (-) TimerEvent: {}
+[24.201356] (-) TimerEvent: {}
+[24.301797] (-) TimerEvent: {}
+[24.402202] (-) TimerEvent: {}
+[24.502613] (-) TimerEvent: {}
+[24.602996] (-) TimerEvent: {}
+[24.703447] (-) TimerEvent: {}
+[24.803895] (-) TimerEvent: {}
+[24.904369] (-) TimerEvent: {}
+[25.004805] (-) TimerEvent: {}
+[25.105196] (-) TimerEvent: {}
+[25.205580] (-) TimerEvent: {}
+[25.306004] (-) TimerEvent: {}
+[25.406418] (-) TimerEvent: {}
+[25.506842] (-) TimerEvent: {}
+[25.607319] (-) TimerEvent: {}
+[25.707710] (-) TimerEvent: {}
+[25.808101] (-) TimerEvent: {}
+[25.908523] (-) TimerEvent: {}
+[26.008936] (-) TimerEvent: {}
+[26.109337] (-) TimerEvent: {}
+[26.209757] (-) TimerEvent: {}
+[26.310165] (-) TimerEvent: {}
+[26.410549] (-) TimerEvent: {}
+[26.510970] (-) TimerEvent: {}
+[26.611380] (-) TimerEvent: {}
+[26.711802] (-) TimerEvent: {}
+[26.812233] (-) TimerEvent: {}
+[26.912611] (-) TimerEvent: {}
+[27.013017] (-) TimerEvent: {}
+[27.113433] (-) TimerEvent: {}
+[27.213847] (-) TimerEvent: {}
+[27.314271] (-) TimerEvent: {}
+[27.414661] (-) TimerEvent: {}
+[27.515008] (-) TimerEvent: {}
+[27.615377] (-) TimerEvent: {}
+[27.715771] (-) TimerEvent: {}
+[27.816240] (-) TimerEvent: {}
+[27.916659] (-) TimerEvent: {}
+[28.017041] (-) TimerEvent: {}
+[28.117412] (-) TimerEvent: {}
+[28.217771] (-) TimerEvent: {}
+[28.318074] (-) TimerEvent: {}
+[28.418410] (-) TimerEvent: {}
+[28.518817] (-) TimerEvent: {}
+[28.619228] (-) TimerEvent: {}
+[28.719650] (-) TimerEvent: {}
+[28.820101] (-) TimerEvent: {}
+[28.920514] (-) TimerEvent: {}
+[29.020947] (-) TimerEvent: {}
+[29.121352] (-) TimerEvent: {}
+[29.221760] (-) TimerEvent: {}
+[29.322180] (-) TimerEvent: {}
+[29.422598] (-) TimerEvent: {}
+[29.523027] (-) TimerEvent: {}
+[29.623453] (-) TimerEvent: {}
+[29.723846] (-) TimerEvent: {}
+[29.824253] (-) TimerEvent: {}
+[29.924764] (-) TimerEvent: {}
+[30.025240] (-) TimerEvent: {}
+[30.125667] (-) TimerEvent: {}
+[30.226090] (-) TimerEvent: {}
+[30.326480] (-) TimerEvent: {}
+[30.426858] (-) TimerEvent: {}
+[30.527289] (-) TimerEvent: {}
+[30.627711] (-) TimerEvent: {}
+[30.728196] (-) TimerEvent: {}
+[30.828627] (-) TimerEvent: {}
+[30.929047] (-) TimerEvent: {}
+[31.029490] (-) TimerEvent: {}
+[31.129924] (-) TimerEvent: {}
+[31.230354] (-) TimerEvent: {}
+[31.330775] (-) TimerEvent: {}
+[31.431200] (-) TimerEvent: {}
+[31.531622] (-) TimerEvent: {}
+[31.632069] (-) TimerEvent: {}
+[31.732499] (-) TimerEvent: {}
+[31.832923] (-) TimerEvent: {}
+[31.933320] (-) TimerEvent: {}
+[32.033666] (-) TimerEvent: {}
+[32.134042] (-) TimerEvent: {}
+[32.234414] (-) TimerEvent: {}
+[32.334775] (-) TimerEvent: {}
+[32.435110] (-) TimerEvent: {}
+[32.535449] (-) TimerEvent: {}
+[32.635805] (-) TimerEvent: {}
+[32.736172] (-) TimerEvent: {}
+[32.836518] (-) TimerEvent: {}
+[32.936877] (-) TimerEvent: {}
+[33.037234] (-) TimerEvent: {}
+[33.137590] (-) TimerEvent: {}
+[33.237985] (-) TimerEvent: {}
+[33.338345] (-) TimerEvent: {}
+[33.438693] (-) TimerEvent: {}
+[33.539035] (-) TimerEvent: {}
+[33.639425] (-) TimerEvent: {}
+[33.739819] (-) TimerEvent: {}
+[33.840275] (-) TimerEvent: {}
+[33.940666] (-) TimerEvent: {}
+[34.041080] (-) TimerEvent: {}
+[34.141494] (-) TimerEvent: {}
+[34.241924] (-) TimerEvent: {}
+[34.342343] (-) TimerEvent: {}
+[34.442771] (-) TimerEvent: {}
+[34.543200] (-) TimerEvent: {}
+[34.643597] (-) TimerEvent: {}
+[34.744028] (-) TimerEvent: {}
+[34.844375] (-) TimerEvent: {}
+[34.944695] (-) TimerEvent: {}
+[35.045047] (-) TimerEvent: {}
+[35.145408] (-) TimerEvent: {}
+[35.245807] (-) TimerEvent: {}
+[35.346251] (-) TimerEvent: {}
+[35.446675] (-) TimerEvent: {}
+[35.547093] (-) TimerEvent: {}
+[35.647520] (-) TimerEvent: {}
+[35.747961] (-) TimerEvent: {}
+[35.848389] (-) TimerEvent: {}
+[35.948855] (-) TimerEvent: {}
+[36.049288] (-) TimerEvent: {}
+[36.149643] (-) TimerEvent: {}
+[36.250021] (-) TimerEvent: {}
+[36.350424] (-) TimerEvent: {}
+[36.450821] (-) TimerEvent: {}
+[36.551233] (-) TimerEvent: {}
+[36.651653] (-) TimerEvent: {}
+[36.752172] (-) TimerEvent: {}
+[36.852559] (-) TimerEvent: {}
+[36.952987] (-) TimerEvent: {}
+[37.053433] (-) TimerEvent: {}
+[37.153856] (-) TimerEvent: {}
+[37.254279] (-) TimerEvent: {}
+[37.354663] (-) TimerEvent: {}
+[37.454995] (-) TimerEvent: {}
+[37.555350] (-) TimerEvent: {}
+[37.655689] (-) TimerEvent: {}
+[37.756035] (-) TimerEvent: {}
+[37.856381] (-) TimerEvent: {}
+[37.956723] (-) TimerEvent: {}
+[38.057064] (-) TimerEvent: {}
+[38.157420] (-) TimerEvent: {}
+[38.257758] (-) TimerEvent: {}
+[38.358053] (-) TimerEvent: {}
+[38.458381] (-) TimerEvent: {}
+[38.558717] (-) TimerEvent: {}
+[38.659068] (-) TimerEvent: {}
+[38.759412] (-) TimerEvent: {}
+[38.859745] (-) TimerEvent: {}
+[38.960046] (-) TimerEvent: {}
+[39.060403] (-) TimerEvent: {}
+[39.160783] (-) TimerEvent: {}
+[39.261212] (-) TimerEvent: {}
+[39.361653] (-) TimerEvent: {}
+[39.462092] (-) TimerEvent: {}
+[39.562539] (-) TimerEvent: {}
+[39.662960] (-) TimerEvent: {}
+[39.763349] (-) TimerEvent: {}
+[39.863788] (-) TimerEvent: {}
+[39.964269] (-) TimerEvent: {}
+[40.064695] (-) TimerEvent: {}
+[40.165120] (-) TimerEvent: {}
+[40.265540] (-) TimerEvent: {}
+[40.365933] (-) TimerEvent: {}
+[40.466356] (-) TimerEvent: {}
+[40.566784] (-) TimerEvent: {}
+[40.667211] (-) TimerEvent: {}
+[40.767657] (-) TimerEvent: {}
+[40.868100] (-) TimerEvent: {}
+[40.968572] (-) TimerEvent: {}
+[41.069002] (-) TimerEvent: {}
+[41.169432] (-) TimerEvent: {}
+[41.269861] (-) TimerEvent: {}
+[41.370318] (-) TimerEvent: {}
+[41.470734] (-) TimerEvent: {}
+[41.571153] (-) TimerEvent: {}
+[41.671572] (-) TimerEvent: {}
+[41.772050] (-) TimerEvent: {}
+[41.872443] (-) TimerEvent: {}
+[41.972828] (-) TimerEvent: {}
+[42.073237] (-) TimerEvent: {}
+[42.173640] (-) TimerEvent: {}
+[42.274056] (-) TimerEvent: {}
+[42.374474] (-) TimerEvent: {}
+[42.474885] (-) TimerEvent: {}
+[42.575273] (-) TimerEvent: {}
+[42.675651] (-) TimerEvent: {}
+[42.776081] (-) TimerEvent: {}
+[42.876517] (-) TimerEvent: {}
+[42.976952] (-) TimerEvent: {}
+[43.077373] (-) TimerEvent: {}
+[43.177770] (-) TimerEvent: {}
+[43.278182] (-) TimerEvent: {}
+[43.378593] (-) TimerEvent: {}
+[43.478998] (-) TimerEvent: {}
+[43.579524] (-) TimerEvent: {}
+[43.680020] (-) TimerEvent: {}
+[43.780372] (-) TimerEvent: {}
+[43.880689] (-) TimerEvent: {}
+[43.981019] (-) TimerEvent: {}
+[44.081361] (-) TimerEvent: {}
+[44.181709] (-) TimerEvent: {}
+[44.282072] (-) TimerEvent: {}
+[44.382417] (-) TimerEvent: {}
+[44.482782] (-) TimerEvent: {}
+[44.583130] (-) TimerEvent: {}
+[44.683466] (-) TimerEvent: {}
+[44.783786] (-) TimerEvent: {}
+[44.884213] (-) TimerEvent: {}
+[44.984562] (-) TimerEvent: {}
+[45.084907] (-) TimerEvent: {}
+[45.185252] (-) TimerEvent: {}
+[45.285588] (-) TimerEvent: {}
+[45.385926] (-) TimerEvent: {}
+[45.486266] (-) TimerEvent: {}
+[45.586605] (-) TimerEvent: {}
+[45.686937] (-) TimerEvent: {}
+[45.787282] (-) TimerEvent: {}
+[45.887632] (-) TimerEvent: {}
+[45.988055] (-) TimerEvent: {}
+[46.088392] (-) TimerEvent: {}
+[46.188743] (-) TimerEvent: {}
+[46.289072] (-) TimerEvent: {}
+[46.389414] (-) TimerEvent: {}
+[46.489755] (-) TimerEvent: {}
+[46.590098] (-) TimerEvent: {}
+[46.690447] (-) TimerEvent: {}
+[46.790796] (-) TimerEvent: {}
+[46.891154] (-) TimerEvent: {}
+[46.991518] (-) TimerEvent: {}
+[47.092121] (-) TimerEvent: {}
+[47.192641] (-) TimerEvent: {}
+[47.293071] (-) TimerEvent: {}
+[47.393474] (-) TimerEvent: {}
+[47.493912] (-) TimerEvent: {}
+[47.594377] (-) TimerEvent: {}
+[47.694782] (-) TimerEvent: {}
+[47.795143] (-) TimerEvent: {}
+[47.895500] (-) TimerEvent: {}
+[47.995863] (-) TimerEvent: {}
+[48.097264] (-) TimerEvent: {}
+[48.197710] (-) TimerEvent: {}
+[48.298143] (-) TimerEvent: {}
+[48.398571] (-) TimerEvent: {}
+[48.499016] (-) TimerEvent: {}
+[48.599498] (-) TimerEvent: {}
+[48.699980] (-) TimerEvent: {}
+[48.800376] (-) TimerEvent: {}
+[48.900759] (-) TimerEvent: {}
+[49.001110] (-) TimerEvent: {}
+[49.101465] (-) TimerEvent: {}
+[49.201835] (-) TimerEvent: {}
+[49.302201] (-) TimerEvent: {}
+[49.402626] (-) TimerEvent: {}
+[49.503044] (-) TimerEvent: {}
+[49.603444] (-) TimerEvent: {}
+[49.703846] (-) TimerEvent: {}
+[49.804299] (-) TimerEvent: {}
+[49.904699] (-) TimerEvent: {}
+[50.005111] (-) TimerEvent: {}
+[50.105530] (-) TimerEvent: {}
+[50.205931] (-) TimerEvent: {}
+[50.306370] (-) TimerEvent: {}
+[50.406835] (-) TimerEvent: {}
+[50.507274] (-) TimerEvent: {}
+[50.607692] (-) TimerEvent: {}
+[50.708091] (-) TimerEvent: {}
+[50.808482] (-) TimerEvent: {}
+[50.908867] (-) TimerEvent: {}
+[51.009278] (-) TimerEvent: {}
+[51.109663] (-) TimerEvent: {}
+[51.210062] (-) TimerEvent: {}
+[51.310459] (-) TimerEvent: {}
+[51.410841] (-) TimerEvent: {}
+[51.511228] (-) TimerEvent: {}
+[51.611638] (-) TimerEvent: {}
+[51.712152] (-) TimerEvent: {}
+[51.812665] (-) TimerEvent: {}
+[51.913072] (-) TimerEvent: {}
+[52.013456] (-) TimerEvent: {}
+[52.113881] (-) TimerEvent: {}
+[52.214310] (-) TimerEvent: {}
+[52.314757] (-) TimerEvent: {}
+[52.415192] (-) TimerEvent: {}
+[52.515602] (-) TimerEvent: {}
+[52.616017] (-) TimerEvent: {}
+[52.716496] (-) TimerEvent: {}
+[52.816932] (-) TimerEvent: {}
+[52.917362] (-) TimerEvent: {}
+[53.017823] (-) TimerEvent: {}
+[53.118232] (-) TimerEvent: {}
+[53.218644] (-) TimerEvent: {}
+[53.319064] (-) TimerEvent: {}
+[53.419495] (-) TimerEvent: {}
+[53.519891] (-) TimerEvent: {}
+[53.620315] (-) TimerEvent: {}
+[53.720706] (-) TimerEvent: {}
+[53.821074] (-) TimerEvent: {}
+[53.921506] (-) TimerEvent: {}
+[54.021945] (-) TimerEvent: {}
+[54.122373] (-) TimerEvent: {}
+[54.222782] (-) TimerEvent: {}
+[54.323203] (-) TimerEvent: {}
+[54.423631] (-) TimerEvent: {}
+[54.524063] (-) TimerEvent: {}
+[54.624433] (-) TimerEvent: {}
+[54.724835] (-) TimerEvent: {}
+[54.825255] (-) TimerEvent: {}
+[54.925659] (-) TimerEvent: {}
+[55.026079] (-) TimerEvent: {}
+[55.126478] (-) TimerEvent: {}
+[55.226985] (-) TimerEvent: {}
+[55.327504] (-) TimerEvent: {}
+[55.427927] (-) TimerEvent: {}
+[55.528304] (-) TimerEvent: {}
+[55.628752] (-) TimerEvent: {}
+[55.729210] (-) TimerEvent: {}
+[55.829638] (-) TimerEvent: {}
+[55.930068] (-) TimerEvent: {}
+[56.030504] (-) TimerEvent: {}
+[56.130944] (-) TimerEvent: {}
+[56.231385] (-) TimerEvent: {}
+[56.331812] (-) TimerEvent: {}
+[56.432417] (-) TimerEvent: {}
+[56.532800] (-) TimerEvent: {}
+[56.633157] (-) TimerEvent: {}
+[56.733499] (-) TimerEvent: {}
+[56.833901] (-) TimerEvent: {}
+[56.866496] (reference_auto_aim) StdoutLine: {'line': b'[100%] Built target reference-aim\n'}
+[56.898990] (reference_auto_aim) CommandEnded: {'returncode': 0}
+[56.902221] (reference_auto_aim) JobProgress: {'identifier': 'reference_auto_aim', 'progress': 'install'}
+[56.927140] (reference_auto_aim) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/amov/workspace/version_better/version2/build/reference_auto_aim'], 'cwd': '/home/amov/workspace/version_better/version2/build/reference_auto_aim', 'env': OrderedDict({'CODEX_TECTONIC_PATH': '/usr/lib/chatgpt/resources/tectonic/tectonic', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE': '1', 'CODEX_CI': '1', 'MVS_PATH': '/opt/MVS/lib/aarch64', 'USER': 'amov', 'LC_TIME': 'zh_CN.UTF-8', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'Codex Desktop', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'CODEX_SHELL': '1', 'XDG_SESSION_TYPE': 'x11', 'ALLUSERSPROFILE': '/opt/MVS/MVFG', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'LOG_FORMAT': 'json', 'SHLVL': '2', 'CODEX_APP_RUNTIME_GIT_PATH': '/home/amov/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/git', 'LD_LIBRARY_PATH': '/home/amov/workspace/ros2/install/interface/lib:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/onnxruntime_vendor/lib:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:', 'HOME': '/home/amov', 'CHROME_DESKTOP': 'chatgpt.desktop', 'GIT_CONFIG_COUNT': '10', 'DISABLE_AUTO_UPDATE': 'true', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/chatgpt.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'LC_MONETARY': 'zh_CN.UTF-8', 'MANAGERPID': '2411', 'CODEX_APP_TOOLS_PIPE_PATH': '/tmp/codex-app-tools-1000/912e0d38-2864-4b34-b8a7-9ae321c11a13.sock', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3207', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', 'CODEX_MCP_NODE_PATH': '/usr/lib/chatgpt/resources/cua_node/bin/node', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '17164', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/amov/workspace/ros2/install', 'CODEX_PERMISSION_PROFILE': ':danger-full-access', 'CODEX_TOOL_CALL_ID': 'call_00_RUBf3Y5iO47YqbzTUWNB6621', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'ZSH_TMUX_AUTOSTARTED': 'true', 'LOGNAME': 'amov', 'JOURNAL_STREAM': '8:36834', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'RUST_LOG': 'warn', 'USERNAME': 'amov', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'MVCAM_SDK_PATH': '/opt/MVS', 'GIT_CONFIG_VALUE_0': '', 'PATH': '/home/amov/.local/bin:/home/amov/.codex/tmp/arg0-linux/codex-arg0tHQhBb:/home/amov/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/amov/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/lib/chatgpt/resources', 'SESSION_MANAGER': 'local/tegra-ubuntu:@/tmp/.ICE-unix/3169,unix/tegra-ubuntu:/tmp/.ICE-unix/3169', 'CODEX_VERSION': '0.176.0-alpha.10', 'CODEX_SESSION_ID': '01a28066-4d5c-7e30-8605-3a4f9ca9220d', 'INVOCATION_ID': 'd627bacc51b9482483d1f45be23d94bb', 'MVCAM_GENICAM_CLPROTOCOL': '/opt/MVS/lib/CLProtocol', 'BROWSER_USE_ACCESS_PIPE_PATH': '/tmp/codex-app-tools-1000/912e0d38-2864-4b34-b8a7-9ae321c11a13.sock', 'GIT_CONFIG_VALUE_1': '!exec /usr/lib/chatgpt/resources/codex git-credential', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GIT_CONFIG_VALUE_2': 'true', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GIT_CONFIG_VALUE_3': 'auto', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'GIT_CONFIG_VALUE_4': 'false', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': '', 'GIT_CONFIG_VALUE_5': '', 'BROWSER_USE_ACCESS_VERIFYING_IDENTITY': 'MCowBQYDK2VwAyEAcFxprYDIx//tlrDrVtbcu18BV0J0V9eEpU5eXIUAyEM=', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/amov/workspace/ros2/install/senddata:/home/amov/workspace/ros2/install/quadruped:/home/amov/workspace/ros2/install/interface:/opt/ros/jazzy', 'GIT_CONFIG_VALUE_6': '!exec /usr/lib/chatgpt/resources/codex git-credential', 'BROWSER_USE_ACCESS_EXECUTOR_ID': '["ff9d59e5-6e6e-4d9a-8873-8bcfd83c8486","native-browser-plugin"]', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'GIT_CONFIG_VALUE_7': 'true', 'QT_ACCESSIBILITY': '1', 'GIT_CONFIG_VALUE_8': 'auto', 'GDMSESSION': 'ubuntu', 'GIT_CONFIG_KEY_0': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.helper', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GIT_CONFIG_VALUE_9': 'false', 'GIT_CONFIG_KEY_1': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.helper', 'CODEX_THREAD_ID': '01a28066-4d5c-7e30-8605-3a4f9ca9220d', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'GIT_CONFIG_KEY_2': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.useHttpPath', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY': 'MCowBQYDK2VwAyEAcFxprYDIx//tlrDrVtbcu18BV0J0V9eEpU5eXIUAyEM=', 'GIT_CONFIG_KEY_3': 'http.https://chatgpt.com/backend-api/codex/sites/git/.proactiveAuth', 'CODEX_APP_RUNTIME_CLI_PATH': '/usr/lib/chatgpt/resources/codex', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'GIT_CONFIG_KEY_4': 'http.https://chatgpt.com/backend-api/codex/sites/git/.followRedirects', 'PWD': '/home/amov/workspace/version_better/version2/build/reference_auto_aim', 'LC_ALL': 'C.UTF-8', 'GIT_CONFIG_KEY_5': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.helper', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'ZSH_TMUX_AUTOSTART': 'false', 'CLUTTER_IM_MODULE': 'fcitx', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'GIT_CONFIG_KEY_6': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.helper', 'PYTHONPATH': '/home/amov/workspace/ros2/install/interface/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'GIT_CONFIG_KEY_7': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.useHttpPath', 'LC_NUMERIC': 'zh_CN.UTF-8', 'MVCAM_SDK_VERSION': '', 'LC_PAPER': 'zh_CN.UTF-8', 'GIT_CONFIG_KEY_8': 'http.https://chatgpt-staging.com/backend-api/codex/sites/git/.proactiveAuth', 'COLCON': '1', 'GIT_CONFIG_KEY_9': 'http.https://chatgpt-staging.com/backend-api/codex/sites/git/.followRedirects', 'CMAKE_PREFIX_PATH': '/home/amov/workspace/ros2/install/senddata:/home/amov/workspace/ros2/install/quadruped:/home/amov/workspace/ros2/install/interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'MVCAM_COMMON_RUNENV': '/opt/MVS/lib'}), 'shell': False}
+[56.933997] (-) TimerEvent: {}
+[56.949339] (reference_auto_aim) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[56.949898] (reference_auto_aim) StdoutLine: {'line': b'-- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/lib/reference_auto_aim/reference-aim\n'}
+[56.955094] (reference_auto_aim) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/amov/workspace/version_better/version2/install/reference_auto_aim/lib/reference_auto_aim/reference-aim" to "/opt/MVS/lib/aarch64:/home/amov/.local/opencv-4.14/lib"\n'}
+[56.955873] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/lib/reference_auto_aim/angle-report\n'}
+[56.956602] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset\n'}
+[56.957064] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam\n'}
+[56.957260] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_hero.yml\n'}
+[56.957427] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_sentry.yml\n'}
+[56.958277] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_aerial.yml\n'}
+[56.958494] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_shaobing.yml\n'}
+[56.958876] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_infantry4.yml\n'}
+[56.959037] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_infantry4 (standby).yml\n'}
+[56.959179] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_balance.yml\n'}
+[56.959312] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models\n'}
+[56.959446] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models/SKD250526.onnx\n'}
+[56.959590] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models/SZU0526_fp32input_512x640_nopre_fixoutput.onnx\n'}
+[56.960325] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models/SZU0526_orin_fp16.engine\n'}
+[56.960515] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models/SKD250526.axmodel\n'}
+[56.960676] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam\n'}
+[56.961000] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik3_16mm_hero.yml\n'}
+[56.961150] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_12mm.yml\n'}
+[56.961290] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik2_.yml\n'}
+[56.961465] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik1_.yml\n'}
+[56.961756] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_sentry.yml\n'}
+[56.961896] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hero.yml\n'}
+[56.962418] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_inf1.yml\n'}
+[56.962585] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_shu.yml\n'}
+[56.962732] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_16mm_aerial.yml\n'}
+[56.963221] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik1_16mm_infantry4.yml\n'}
+[56.963365] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik3_infantry4.yml\n'}
+[56.963495] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik6_16mm_sentry.yml\n'}
+[56.963623] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik4_none.yml\n'}
+[56.963777] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_shu_20261201.yml\n'}
+[56.964343] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik7_infantry(standby).yml\n'}
+[56.964575] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik6_.yml\n'}
+[56.964796] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik7_16mm_balance.yml\n'}
+[56.964945] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_inf3.yml\n'}
+[56.965133] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_inf2.yml\n'}
+[56.965269] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/config\n'}
+[56.965428] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/config/ros_params.yaml\n'}
+[56.965562] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/config/vision.cfg\n'}
+[56.965718] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/config/tf.rviz\n'}
+[56.965876] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch\n'}
+[56.966001] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/all_debug.vofa.md\n'}
+[56.966154] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/runtime_config.py\n'}
+[56.966272] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/panda.launch.py\n'}
+[56.966409] (reference_auto_aim) StdoutLine: {'line': b'-- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/reference_auto_aim.launch.py\n'}
+[56.966532] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/single_target_debug.launch.py\n'}
+[56.966648] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/all_debug.launch.py\n'}
+[56.966806] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/sentry_feedback.launch.py\n'}
+[56.966923] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/__pycache__\n'}
+[56.967082] (reference_auto_aim) StdoutLine: {'line': b'-- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/__pycache__/reference_auto_aim.launch.cpython-312.pyc\n'}
+[56.967205] (reference_auto_aim) StdoutLine: {'line': b'-- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/__pycache__/runtime_config.cpython-312.pyc\n'}
+[56.967306] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/auto_aim.launch.py\n'}
+[56.967440] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/ament_index/resource_index/package_run_dependencies/reference_auto_aim\n'}
+[56.967538] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/ament_index/resource_index/parent_prefix_path/reference_auto_aim\n'}
+[56.967633] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/environment/ament_prefix_path.sh\n'}
+[56.967727] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/environment/ament_prefix_path.dsv\n'}
+[56.967857] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/environment/path.sh\n'}
+[56.967983] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/environment/path.dsv\n'}
+[56.968086] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/local_setup.bash\n'}
+[56.968181] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/local_setup.sh\n'}
+[56.968286] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/local_setup.zsh\n'}
+[56.968389] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/local_setup.dsv\n'}
+[56.968483] (reference_auto_aim) StdoutLine: {'line': b'-- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/package.dsv\n'}
+[56.968574] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/ament_index/resource_index/packages/reference_auto_aim\n'}
+[56.968668] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/cmake/reference_auto_aimConfig.cmake\n'}
+[56.968759] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/cmake/reference_auto_aimConfig-version.cmake\n'}
+[56.968849] (reference_auto_aim) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/package.xml\n'}
+[56.971284] (reference_auto_aim) CommandEnded: {'returncode': 0}
+[57.028885] (reference_auto_aim) JobEnded: {'identifier': 'reference_auto_aim', 'rc': 0}
+[57.032008] (bringup) JobStarted: {'identifier': 'bringup'}
+[57.034106] (-) TimerEvent: {}
+[57.049575] (bringup) JobProgress: {'identifier': 'bringup', 'progress': 'cmake'}
+[57.051320] (bringup) JobProgress: {'identifier': 'bringup', 'progress': 'build'}
+[57.052071] (bringup) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/amov/workspace/version_better/version2/build/bringup', '--', '-j8', '-l8'], 'cwd': '/home/amov/workspace/version_better/version2/build/bringup', 'env': OrderedDict({'CODEX_TECTONIC_PATH': '/usr/lib/chatgpt/resources/tectonic/tectonic', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE': '1', 'CODEX_CI': '1', 'MVS_PATH': '/opt/MVS/lib/aarch64', 'USER': 'amov', 'LC_TIME': 'zh_CN.UTF-8', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'Codex Desktop', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'CODEX_SHELL': '1', 'XDG_SESSION_TYPE': 'x11', 'ALLUSERSPROFILE': '/opt/MVS/MVFG', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'LOG_FORMAT': 'json', 'SHLVL': '2', 'CODEX_APP_RUNTIME_GIT_PATH': '/home/amov/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/git', 'LD_LIBRARY_PATH': '/home/amov/workspace/ros2/install/interface/lib:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/onnxruntime_vendor/lib:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:', 'HOME': '/home/amov', 'CHROME_DESKTOP': 'chatgpt.desktop', 'GIT_CONFIG_COUNT': '10', 'DISABLE_AUTO_UPDATE': 'true', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/chatgpt.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'LC_MONETARY': 'zh_CN.UTF-8', 'MANAGERPID': '2411', 'CODEX_APP_TOOLS_PIPE_PATH': '/tmp/codex-app-tools-1000/912e0d38-2864-4b34-b8a7-9ae321c11a13.sock', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3207', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', 'CODEX_MCP_NODE_PATH': '/usr/lib/chatgpt/resources/cua_node/bin/node', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '17164', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/amov/workspace/ros2/install', 'CODEX_PERMISSION_PROFILE': ':danger-full-access', 'CODEX_TOOL_CALL_ID': 'call_00_RUBf3Y5iO47YqbzTUWNB6621', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'ZSH_TMUX_AUTOSTARTED': 'true', 'LOGNAME': 'amov', 'JOURNAL_STREAM': '8:36834', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'RUST_LOG': 'warn', 'USERNAME': 'amov', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'MVCAM_SDK_PATH': '/opt/MVS', 'GIT_CONFIG_VALUE_0': '', 'PATH': '/home/amov/.local/bin:/home/amov/.codex/tmp/arg0-linux/codex-arg0tHQhBb:/home/amov/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/amov/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/lib/chatgpt/resources', 'SESSION_MANAGER': 'local/tegra-ubuntu:@/tmp/.ICE-unix/3169,unix/tegra-ubuntu:/tmp/.ICE-unix/3169', 'CODEX_VERSION': '0.176.0-alpha.10', 'CODEX_SESSION_ID': '01a28066-4d5c-7e30-8605-3a4f9ca9220d', 'INVOCATION_ID': 'd627bacc51b9482483d1f45be23d94bb', 'MVCAM_GENICAM_CLPROTOCOL': '/opt/MVS/lib/CLProtocol', 'BROWSER_USE_ACCESS_PIPE_PATH': '/tmp/codex-app-tools-1000/912e0d38-2864-4b34-b8a7-9ae321c11a13.sock', 'GIT_CONFIG_VALUE_1': '!exec /usr/lib/chatgpt/resources/codex git-credential', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GIT_CONFIG_VALUE_2': 'true', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GIT_CONFIG_VALUE_3': 'auto', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'GIT_CONFIG_VALUE_4': 'false', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': '', 'GIT_CONFIG_VALUE_5': '', 'BROWSER_USE_ACCESS_VERIFYING_IDENTITY': 'MCowBQYDK2VwAyEAcFxprYDIx//tlrDrVtbcu18BV0J0V9eEpU5eXIUAyEM=', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/amov/workspace/version_better/version2/install/reference_auto_aim:/home/amov/workspace/ros2/install/senddata:/home/amov/workspace/ros2/install/quadruped:/home/amov/workspace/ros2/install/interface:/opt/ros/jazzy', 'GIT_CONFIG_VALUE_6': '!exec /usr/lib/chatgpt/resources/codex git-credential', 'BROWSER_USE_ACCESS_EXECUTOR_ID': '["ff9d59e5-6e6e-4d9a-8873-8bcfd83c8486","native-browser-plugin"]', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'GIT_CONFIG_VALUE_7': 'true', 'QT_ACCESSIBILITY': '1', 'GIT_CONFIG_VALUE_8': 'auto', 'GDMSESSION': 'ubuntu', 'GIT_CONFIG_KEY_0': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.helper', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GIT_CONFIG_VALUE_9': 'false', 'GIT_CONFIG_KEY_1': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.helper', 'CODEX_THREAD_ID': '01a28066-4d5c-7e30-8605-3a4f9ca9220d', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'GIT_CONFIG_KEY_2': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.useHttpPath', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY': 'MCowBQYDK2VwAyEAcFxprYDIx//tlrDrVtbcu18BV0J0V9eEpU5eXIUAyEM=', 'GIT_CONFIG_KEY_3': 'http.https://chatgpt.com/backend-api/codex/sites/git/.proactiveAuth', 'CODEX_APP_RUNTIME_CLI_PATH': '/usr/lib/chatgpt/resources/codex', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'GIT_CONFIG_KEY_4': 'http.https://chatgpt.com/backend-api/codex/sites/git/.followRedirects', 'PWD': '/home/amov/workspace/version_better/version2/build/bringup', 'LC_ALL': 'C.UTF-8', 'GIT_CONFIG_KEY_5': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.helper', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'ZSH_TMUX_AUTOSTART': 'false', 'CLUTTER_IM_MODULE': 'fcitx', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'GIT_CONFIG_KEY_6': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.helper', 'PYTHONPATH': '/home/amov/workspace/ros2/install/interface/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'GIT_CONFIG_KEY_7': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.useHttpPath', 'LC_NUMERIC': 'zh_CN.UTF-8', 'MVCAM_SDK_VERSION': '', 'LC_PAPER': 'zh_CN.UTF-8', 'GIT_CONFIG_KEY_8': 'http.https://chatgpt-staging.com/backend-api/codex/sites/git/.proactiveAuth', 'COLCON': '1', 'GIT_CONFIG_KEY_9': 'http.https://chatgpt-staging.com/backend-api/codex/sites/git/.followRedirects', 'CMAKE_PREFIX_PATH': '/home/amov/workspace/version_better/version2/install/reference_auto_aim:/home/amov/workspace/ros2/install/senddata:/home/amov/workspace/ros2/install/quadruped:/home/amov/workspace/ros2/install/interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'MVCAM_COMMON_RUNENV': '/opt/MVS/lib'}), 'shell': False}
+[57.134309] (-) TimerEvent: {}
+[57.156690] (bringup) CommandEnded: {'returncode': 0}
+[57.159295] (bringup) JobProgress: {'identifier': 'bringup', 'progress': 'install'}
+[57.160326] (bringup) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/amov/workspace/version_better/version2/build/bringup'], 'cwd': '/home/amov/workspace/version_better/version2/build/bringup', 'env': OrderedDict({'CODEX_TECTONIC_PATH': '/usr/lib/chatgpt/resources/tectonic/tectonic', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE': '1', 'CODEX_CI': '1', 'MVS_PATH': '/opt/MVS/lib/aarch64', 'USER': 'amov', 'LC_TIME': 'zh_CN.UTF-8', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'Codex Desktop', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'CODEX_SHELL': '1', 'XDG_SESSION_TYPE': 'x11', 'ALLUSERSPROFILE': '/opt/MVS/MVFG', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'LOG_FORMAT': 'json', 'SHLVL': '2', 'CODEX_APP_RUNTIME_GIT_PATH': '/home/amov/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/git', 'LD_LIBRARY_PATH': '/home/amov/workspace/ros2/install/interface/lib:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/onnxruntime_vendor/lib:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:', 'HOME': '/home/amov', 'CHROME_DESKTOP': 'chatgpt.desktop', 'GIT_CONFIG_COUNT': '10', 'DISABLE_AUTO_UPDATE': 'true', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/chatgpt.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'LC_MONETARY': 'zh_CN.UTF-8', 'MANAGERPID': '2411', 'CODEX_APP_TOOLS_PIPE_PATH': '/tmp/codex-app-tools-1000/912e0d38-2864-4b34-b8a7-9ae321c11a13.sock', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3207', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', 'CODEX_MCP_NODE_PATH': '/usr/lib/chatgpt/resources/cua_node/bin/node', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '17164', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/amov/workspace/ros2/install', 'CODEX_PERMISSION_PROFILE': ':danger-full-access', 'CODEX_TOOL_CALL_ID': 'call_00_RUBf3Y5iO47YqbzTUWNB6621', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'ZSH_TMUX_AUTOSTARTED': 'true', 'LOGNAME': 'amov', 'JOURNAL_STREAM': '8:36834', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'RUST_LOG': 'warn', 'USERNAME': 'amov', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'MVCAM_SDK_PATH': '/opt/MVS', 'GIT_CONFIG_VALUE_0': '', 'PATH': '/home/amov/.local/bin:/home/amov/.codex/tmp/arg0-linux/codex-arg0tHQhBb:/home/amov/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/amov/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/lib/chatgpt/resources', 'SESSION_MANAGER': 'local/tegra-ubuntu:@/tmp/.ICE-unix/3169,unix/tegra-ubuntu:/tmp/.ICE-unix/3169', 'CODEX_VERSION': '0.176.0-alpha.10', 'CODEX_SESSION_ID': '01a28066-4d5c-7e30-8605-3a4f9ca9220d', 'INVOCATION_ID': 'd627bacc51b9482483d1f45be23d94bb', 'MVCAM_GENICAM_CLPROTOCOL': '/opt/MVS/lib/CLProtocol', 'BROWSER_USE_ACCESS_PIPE_PATH': '/tmp/codex-app-tools-1000/912e0d38-2864-4b34-b8a7-9ae321c11a13.sock', 'GIT_CONFIG_VALUE_1': '!exec /usr/lib/chatgpt/resources/codex git-credential', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GIT_CONFIG_VALUE_2': 'true', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GIT_CONFIG_VALUE_3': 'auto', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'GIT_CONFIG_VALUE_4': 'false', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': '', 'GIT_CONFIG_VALUE_5': '', 'BROWSER_USE_ACCESS_VERIFYING_IDENTITY': 'MCowBQYDK2VwAyEAcFxprYDIx//tlrDrVtbcu18BV0J0V9eEpU5eXIUAyEM=', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/amov/workspace/version_better/version2/install/reference_auto_aim:/home/amov/workspace/ros2/install/senddata:/home/amov/workspace/ros2/install/quadruped:/home/amov/workspace/ros2/install/interface:/opt/ros/jazzy', 'GIT_CONFIG_VALUE_6': '!exec /usr/lib/chatgpt/resources/codex git-credential', 'BROWSER_USE_ACCESS_EXECUTOR_ID': '["ff9d59e5-6e6e-4d9a-8873-8bcfd83c8486","native-browser-plugin"]', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'GIT_CONFIG_VALUE_7': 'true', 'QT_ACCESSIBILITY': '1', 'GIT_CONFIG_VALUE_8': 'auto', 'GDMSESSION': 'ubuntu', 'GIT_CONFIG_KEY_0': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.helper', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GIT_CONFIG_VALUE_9': 'false', 'GIT_CONFIG_KEY_1': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.helper', 'CODEX_THREAD_ID': '01a28066-4d5c-7e30-8605-3a4f9ca9220d', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'GIT_CONFIG_KEY_2': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.useHttpPath', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY': 'MCowBQYDK2VwAyEAcFxprYDIx//tlrDrVtbcu18BV0J0V9eEpU5eXIUAyEM=', 'GIT_CONFIG_KEY_3': 'http.https://chatgpt.com/backend-api/codex/sites/git/.proactiveAuth', 'CODEX_APP_RUNTIME_CLI_PATH': '/usr/lib/chatgpt/resources/codex', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'GIT_CONFIG_KEY_4': 'http.https://chatgpt.com/backend-api/codex/sites/git/.followRedirects', 'PWD': '/home/amov/workspace/version_better/version2/build/bringup', 'LC_ALL': 'C.UTF-8', 'GIT_CONFIG_KEY_5': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.helper', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'ZSH_TMUX_AUTOSTART': 'false', 'CLUTTER_IM_MODULE': 'fcitx', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'GIT_CONFIG_KEY_6': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.helper', 'PYTHONPATH': '/home/amov/workspace/ros2/install/interface/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'GIT_CONFIG_KEY_7': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.useHttpPath', 'LC_NUMERIC': 'zh_CN.UTF-8', 'MVCAM_SDK_VERSION': '', 'LC_PAPER': 'zh_CN.UTF-8', 'GIT_CONFIG_KEY_8': 'http.https://chatgpt-staging.com/backend-api/codex/sites/git/.proactiveAuth', 'COLCON': '1', 'GIT_CONFIG_KEY_9': 'http.https://chatgpt-staging.com/backend-api/codex/sites/git/.followRedirects', 'CMAKE_PREFIX_PATH': '/home/amov/workspace/version_better/version2/install/reference_auto_aim:/home/amov/workspace/ros2/install/senddata:/home/amov/workspace/ros2/install/quadruped:/home/amov/workspace/ros2/install/interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'MVCAM_COMMON_RUNENV': '/opt/MVS/lib'}), 'shell': False}
+[57.182920] (bringup) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[57.183375] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/launch\n'}
+[57.183513] (bringup) StdoutLine: {'line': b'-- Installing: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/launch/full_system.launch.py\n'}
+[57.183763] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/launch/__pycache__\n'}
+[57.184070] (bringup) StdoutLine: {'line': b'-- Installing: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/launch/__pycache__/full_system.launch.cpython-312.pyc\n'}
+[57.184556] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/config\n'}
+[57.184869] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/config/calib.yaml\n'}
+[57.185244] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/ament_index/resource_index/package_run_dependencies/bringup\n'}
+[57.185635] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/ament_index/resource_index/parent_prefix_path/bringup\n'}
+[57.185832] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/environment/ament_prefix_path.dsv\n'}
+[57.186144] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/environment/path.dsv\n'}
+[57.186333] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/local_setup.bash\n'}
+[57.186504] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/local_setup.sh\n'}
+[57.186681] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/local_setup.zsh\n'}
+[57.186843] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/local_setup.dsv\n'}
+[57.187110] (bringup) StdoutLine: {'line': b'-- Installing: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/package.dsv\n'}
+[57.187260] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/ament_index/resource_index/packages/bringup\n'}
+[57.187399] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/cmake/bringupConfig.cmake\n'}
+[57.187534] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/cmake/bringupConfig-version.cmake\n'}
+[57.187666] (bringup) StdoutLine: {'line': b'-- Up-to-date: /home/amov/workspace/version_better/version2/install/bringup/share/bringup/package.xml\n'}
+[57.189536] (bringup) CommandEnded: {'returncode': 0}
+[57.234446] (-) TimerEvent: {}
+[57.235545] (bringup) JobEnded: {'identifier': 'bringup', 'rc': 0}
+[57.237672] (-) EventReactorShutdown: {}

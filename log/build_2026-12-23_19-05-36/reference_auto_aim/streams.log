@@ -1,0 +1,1528 @@
+[0.030s] Invoking command in '/home/amov/workspace/version_better/version2/build/reference_auto_aim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/amov/workspace/version_better/version2/build/reference_auto_aim -- -j4 -l4
+[0.135s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.732s] CMake Warning (dev) at src/detect/CMakeLists.txt:16 (find_package):
+[0.733s]   Policy CMP0146 is not set: The FindCUDA module is removed.  Run "cmake
+[0.733s]   --help-policy CMP0146" for policy details.  Use the cmake_policy command to
+[0.733s]   set the policy and suppress this warning.
+[0.733s] 
+[0.733s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.734s] 
+[0.820s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.899s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.937s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.979s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.029s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.229s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.236s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.423s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.595s] -- Found interface: 0.0.0 (/home/amov/workspace/ros2/install/interface/share/interface/cmake)
+[1.894s] -- Configuring done (1.8s)
+[2.033s] -- Generating done (0.1s)
+[2.055s] -- Build files have been written to: /home/amov/workspace/version_better/version2/build/reference_auto_aim
+[2.202s] [  3%] Building CXX object src/entrystage/CMakeFiles/entrystage.dir/entryStage_submodule.cpp.o
+[2.213s] [  6%] Building CXX object src/mathutils/CMakeFiles/mathutils.dir/CoordTransformer.cpp.o
+[2.232s] [ 13%] Building CXX object src/common/CMakeFiles/common.dir/log/log.cpp.o
+[2.233s] [ 10%] Building CXX object src/detect/CMakeFiles/detect.dir/preprocess_submodule.cpp.o
+[7.084s] [ 17%] Building CXX object src/common/CMakeFiles/common.dir/timer/timer.cpp.o
+[11.831s] [ 20%] Building CXX object src/common/CMakeFiles/common.dir/cmd_parser/cmd_parser.cpp.o
+[13.380s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[13.381s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/mathutils/CoordTransformer.hpp:18,
+[13.381s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/mathutils/CoordTransformer.cpp:8:
+[13.383s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[13.384s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[13.384s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[13.385s]       |                                                     ^~
+[13.386s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[13.387s]    84 |     class BasicTask;
+[13.388s]       |           ^~~~~~~~~
+[13.388s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[13.389s]   115 |                 if (!employee->isalive())
+[13.389s]       |                              ^~
+[13.390s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[13.390s]    84 |     class BasicTask;
+[13.391s]       |           ^~~~~~~~~
+[13.392s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[13.392s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[13.393s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[13.393s]       |                                                                             ^~
+[13.394s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[13.395s]    84 |     class BasicTask;
+[13.396s]       |           ^~~~~~~~~
+[13.396s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[13.397s]   150 |                 if (!employee->isalive())
+[13.398s]       |                              ^~
+[13.398s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[13.398s]    84 |     class BasicTask;
+[13.398s]       |           ^~~~~~~~~
+[13.400s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[13.400s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[13.401s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[13.401s]       |                                                                             ^~
+[13.402s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[13.402s]    84 |     class BasicTask;
+[13.403s]       |           ^~~~~~~~~
+[13.403s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[13.404s]   188 |                 if (!employee->isalive())
+[13.404s]       |                              ^~
+[13.405s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[13.405s]    84 |     class BasicTask;
+[13.406s]       |           ^~~~~~~~~
+[13.407s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[13.407s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[13.409s]   250 |                 while (!data_ready && employee->isalive())
+[13.409s]       |                                               ^~
+[13.409s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[13.409s]    84 |     class BasicTask;
+[13.411s]       |           ^~~~~~~~~
+[13.411s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[13.411s]   254 |                 if (!employee->isalive())
+[13.413s]       |                              ^~
+[13.413s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[13.414s]    84 |     class BasicTask;
+[13.414s]       |           ^~~~~~~~~
+[13.415s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[13.416s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[13.416s]   285 |                 while (!ready_to_get && employee->isalive())
+[13.416s]       |                                                 ^~
+[13.417s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[13.418s]    84 |     class BasicTask;
+[13.418s]       |           ^~~~~~~~~
+[13.418s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[13.418s]   289 |                 if (!employee->isalive())
+[13.419s]       |                              ^~
+[13.420s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[13.421s]    84 |     class BasicTask;
+[13.421s]       |           ^~~~~~~~~
+[13.422s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[13.422s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[13.422s]   319 |                 while (!ready_to_get && employee->isalive())
+[13.422s]       |                                                 ^~
+[13.422s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[13.422s]    84 |     class BasicTask;
+[13.422s]       |           ^~~~~~~~~
+[13.423s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[13.423s]   323 |                 if (!employee->isalive())
+[13.423s]       |                              ^~
+[13.423s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[13.423s]    84 |     class BasicTask;
+[13.423s]       |           ^~~~~~~~~
+[13.444s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[13.445s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[13.446s]   388 |         virtual void operator()()
+[13.447s]       |                      ^~~~~~~~
+[13.448s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[13.448s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[13.449s]       |              ^~~~~~~~
+[14.614s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[14.617s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/detect/preprocess_submodule.hpp:10,
+[14.618s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/detect/preprocess_submodule.cpp:6:
+[14.619s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[14.619s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.620s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[14.621s]       |                                                     ^~
+[14.621s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.622s]    84 |     class BasicTask;
+[14.622s]       |           ^~~~~~~~~
+[14.623s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.623s]   115 |                 if (!employee->isalive())
+[14.623s]       |                              ^~
+[14.624s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.624s]    84 |     class BasicTask;
+[14.625s]       |           ^~~~~~~~~
+[14.625s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[14.625s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.626s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[14.626s]       |                                                                             ^~
+[14.627s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.628s]    84 |     class BasicTask;
+[14.628s]       |           ^~~~~~~~~
+[14.629s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.629s]   150 |                 if (!employee->isalive())
+[14.630s]       |                              ^~
+[14.631s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.631s]    84 |     class BasicTask;
+[14.631s]       |           ^~~~~~~~~
+[14.632s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[14.634s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.634s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[14.635s]       |                                                                             ^~
+[14.636s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.637s]    84 |     class BasicTask;
+[14.637s]       |           ^~~~~~~~~
+[14.637s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.637s]   188 |                 if (!employee->isalive())
+[14.638s]       |                              ^~
+[14.638s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.639s]    84 |     class BasicTask;
+[14.639s]       |           ^~~~~~~~~
+[14.640s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[14.640s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.642s]   250 |                 while (!data_ready && employee->isalive())
+[14.642s]       |                                               ^~
+[14.643s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.643s]    84 |     class BasicTask;
+[14.644s]       |           ^~~~~~~~~
+[14.644s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.646s]   254 |                 if (!employee->isalive())
+[14.646s]       |                              ^~
+[14.648s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.648s]    84 |     class BasicTask;
+[14.648s]       |           ^~~~~~~~~
+[14.649s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[14.649s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.651s]   285 |                 while (!ready_to_get && employee->isalive())
+[14.652s]       |                                                 ^~
+[14.652s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.652s]    84 |     class BasicTask;
+[14.653s]       |           ^~~~~~~~~
+[14.653s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.653s]   289 |                 if (!employee->isalive())
+[14.653s]       |                              ^~
+[14.654s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.654s]    84 |     class BasicTask;
+[14.655s]       |           ^~~~~~~~~
+[14.656s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[14.656s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.657s]   319 |                 while (!ready_to_get && employee->isalive())
+[14.657s]       |                                                 ^~
+[14.658s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.659s]    84 |     class BasicTask;
+[14.660s]       |           ^~~~~~~~~
+[14.660s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.660s]   323 |                 if (!employee->isalive())
+[14.661s]       |                              ^~
+[14.661s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.662s]    84 |     class BasicTask;
+[14.663s]       |           ^~~~~~~~~
+[14.663s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[14.664s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[14.664s]   388 |         virtual void operator()()
+[14.665s]       |                      ^~~~~~~~
+[14.665s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[14.666s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[14.667s]       |              ^~~~~~~~
+[14.738s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[14.741s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/entrystage/entryStage_submodule.hpp:9,
+[14.742s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/entrystage/entryStage_submodule.cpp:5:
+[14.743s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[14.743s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.744s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[14.744s]       |                                                     ^~
+[14.746s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.746s]    84 |     class BasicTask;
+[14.746s]       |           ^~~~~~~~~
+[14.748s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.749s]   115 |                 if (!employee->isalive())
+[14.749s]       |                              ^~
+[14.750s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.751s]    84 |     class BasicTask;
+[14.751s]       |           ^~~~~~~~~
+[14.752s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[14.752s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.753s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[14.754s]       |                                                                             ^~
+[14.754s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.754s]    84 |     class BasicTask;
+[14.755s]       |           ^~~~~~~~~
+[14.756s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.756s]   150 |                 if (!employee->isalive())
+[14.756s]       |                              ^~
+[14.756s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.757s]    84 |     class BasicTask;
+[14.758s]       |           ^~~~~~~~~
+[14.758s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[14.759s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.760s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[14.761s]       |                                                                             ^~
+[14.761s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.761s]    84 |     class BasicTask;
+[14.762s]       |           ^~~~~~~~~
+[14.763s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.763s]   188 |                 if (!employee->isalive())
+[14.764s]       |                              ^~
+[14.764s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.765s]    84 |     class BasicTask;
+[14.765s]       |           ^~~~~~~~~
+[14.766s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[14.767s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.767s]   250 |                 while (!data_ready && employee->isalive())
+[14.768s]       |                                               ^~
+[14.768s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.769s]    84 |     class BasicTask;
+[14.769s]       |           ^~~~~~~~~
+[14.770s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.770s]   254 |                 if (!employee->isalive())
+[14.771s]       |                              ^~
+[14.772s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.772s]    84 |     class BasicTask;
+[14.772s]       |           ^~~~~~~~~
+[14.773s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[14.774s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.775s]   285 |                 while (!ready_to_get && employee->isalive())
+[14.776s]       |                                                 ^~
+[14.776s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.777s]    84 |     class BasicTask;
+[14.777s]       |           ^~~~~~~~~
+[14.777s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.778s]   289 |                 if (!employee->isalive())
+[14.779s]       |                              ^~
+[14.779s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.779s]    84 |     class BasicTask;
+[14.780s]       |           ^~~~~~~~~
+[14.780s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[14.782s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.782s]   319 |                 while (!ready_to_get && employee->isalive())
+[14.783s]       |                                                 ^~
+[14.784s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.784s]    84 |     class BasicTask;
+[14.785s]       |           ^~~~~~~~~
+[14.785s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[14.786s]   323 |                 if (!employee->isalive())
+[14.787s]       |                              ^~
+[14.788s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[14.788s]    84 |     class BasicTask;
+[14.789s]       |           ^~~~~~~~~
+[14.789s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[14.789s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[14.790s]   388 |         virtual void operator()()
+[14.791s]       |                      ^~~~~~~~
+[14.791s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[14.792s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[14.792s]       |              ^~~~~~~~
+[15.063s] [ 20%] Built target common
+[15.088s] [ 24%] Building CXX object src/detect/CMakeFiles/detect.dir/corner_refine_submodule.cpp.o
+[19.290s] [ 27%] Building CXX object src/detect/CMakeFiles/detect.dir/detect_submodule.cpp.o
+[21.181s] [ 27%] Built target entrystage
+[21.238s] [ 31%] Building CXX object src/detect/CMakeFiles/detect.dir/armor_corner_optimizer.cpp.o
+[23.978s] [ 34%] Linking CXX static library libmathutils.a
+[24.503s] [ 34%] Built target mathutils
+[24.531s] [ 37%] Building CXX object src/detect/CMakeFiles/detect.dir/TensorRT/TRTModule.cpp.o
+[25.926s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[25.927s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/detect/armor_corner_optimizer.hpp:20,
+[25.927s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/detect/corner_refine_submodule.hpp:9,
+[25.927s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/detect/corner_refine_submodule.cpp:6:
+[25.927s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[25.927s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[25.927s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[25.928s]       |                                                     ^~
+[25.935s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[25.935s]    84 |     class BasicTask;
+[25.936s]       |           ^~~~~~~~~
+[25.936s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[25.939s]   115 |                 if (!employee->isalive())
+[25.939s]       |                              ^~
+[25.939s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[25.939s]    84 |     class BasicTask;
+[25.939s]       |           ^~~~~~~~~
+[25.940s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[25.940s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[25.940s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[25.940s]       |                                                                             ^~
+[25.940s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[25.940s]    84 |     class BasicTask;
+[25.940s]       |           ^~~~~~~~~
+[25.940s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[25.941s]   150 |                 if (!employee->isalive())
+[25.941s]       |                              ^~
+[25.941s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[25.944s]    84 |     class BasicTask;
+[25.945s]       |           ^~~~~~~~~
+[25.945s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[25.946s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[25.946s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[25.946s]       |                                                                             ^~
+[25.946s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[25.946s]    84 |     class BasicTask;
+[25.947s]       |           ^~~~~~~~~
+[25.947s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[25.947s]   188 |                 if (!employee->isalive())
+[25.947s]       |                              ^~
+[25.947s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[25.947s]    84 |     class BasicTask;
+[25.947s]       |           ^~~~~~~~~
+[25.947s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[25.948s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[25.948s]   250 |                 while (!data_ready && employee->isalive())
+[25.948s]       |                                               ^~
+[25.948s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[25.948s]    84 |     class BasicTask;
+[25.948s]       |           ^~~~~~~~~
+[25.948s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[25.949s]   254 |                 if (!employee->isalive())
+[25.949s]       |                              ^~
+[25.949s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[25.949s]    84 |     class BasicTask;
+[25.953s]       |           ^~~~~~~~~
+[25.954s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[25.954s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[25.954s]   285 |                 while (!ready_to_get && employee->isalive())
+[25.954s]       |                                                 ^~
+[25.954s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[25.955s]    84 |     class BasicTask;
+[25.955s]       |           ^~~~~~~~~
+[25.956s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[25.956s]   289 |                 if (!employee->isalive())
+[25.957s]       |                              ^~
+[25.957s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[25.957s]    84 |     class BasicTask;
+[25.961s]       |           ^~~~~~~~~
+[25.962s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[25.962s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[25.962s]   319 |                 while (!ready_to_get && employee->isalive())
+[25.963s]       |                                                 ^~
+[25.963s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[25.963s]    84 |     class BasicTask;
+[25.963s]       |           ^~~~~~~~~
+[25.963s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[25.964s]   323 |                 if (!employee->isalive())
+[25.964s]       |                              ^~
+[25.965s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[25.965s]    84 |     class BasicTask;
+[25.966s]       |           ^~~~~~~~~
+[25.983s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[25.983s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[25.983s]   388 |         virtual void operator()()
+[25.984s]       |                      ^~~~~~~~
+[25.984s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[25.984s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[25.984s]       |              ^~~~~~~~
+[30.334s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[30.334s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/detect/backend.hpp:4,
+[30.334s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/detect/detect_submodule.hpp:10,
+[30.335s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/detect/detect_submodule.cpp:6:
+[30.335s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[30.335s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[30.335s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[30.335s]       |                                                     ^~
+[30.335s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[30.336s]    84 |     class BasicTask;
+[30.336s]       |           ^~~~~~~~~
+[30.336s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[30.339s]   115 |                 if (!employee->isalive())
+[30.341s]       |                              ^~
+[30.341s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[30.342s]    84 |     class BasicTask;
+[30.342s]       |           ^~~~~~~~~
+[30.342s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[30.342s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[30.342s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[30.344s]       |                                                                             ^~
+[30.344s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[30.344s]    84 |     class BasicTask;
+[30.344s]       |           ^~~~~~~~~
+[30.345s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[30.347s]   150 |                 if (!employee->isalive())
+[30.347s]       |                              ^~
+[30.347s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[30.347s]    84 |     class BasicTask;
+[30.348s]       |           ^~~~~~~~~
+[30.348s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[30.348s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[30.348s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[30.348s]       |                                                                             ^~
+[30.349s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[30.350s]    84 |     class BasicTask;
+[30.350s]       |           ^~~~~~~~~
+[30.350s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[30.350s]   188 |                 if (!employee->isalive())
+[30.351s]       |                              ^~
+[30.351s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[30.352s]    84 |     class BasicTask;
+[30.352s]       |           ^~~~~~~~~
+[30.352s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[30.353s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[30.353s]   250 |                 while (!data_ready && employee->isalive())
+[30.353s]       |                                               ^~
+[30.353s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[30.354s]    84 |     class BasicTask;
+[30.355s]       |           ^~~~~~~~~
+[30.355s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[30.355s]   254 |                 if (!employee->isalive())
+[30.355s]       |                              ^~
+[30.356s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[30.357s]    84 |     class BasicTask;
+[30.357s]       |           ^~~~~~~~~
+[30.357s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[30.359s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[30.359s]   285 |                 while (!ready_to_get && employee->isalive())
+[30.359s]       |                                                 ^~
+[30.359s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[30.359s]    84 |     class BasicTask;
+[30.359s]       |           ^~~~~~~~~
+[30.361s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[30.361s]   289 |                 if (!employee->isalive())
+[30.361s]       |                              ^~
+[30.361s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[30.361s]    84 |     class BasicTask;
+[30.362s]       |           ^~~~~~~~~
+[30.363s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[30.363s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[30.363s]   319 |                 while (!ready_to_get && employee->isalive())
+[30.363s]       |                                                 ^~
+[30.364s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[30.364s]    84 |     class BasicTask;
+[30.365s]       |           ^~~~~~~~~
+[30.365s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[30.365s]   323 |                 if (!employee->isalive())
+[30.366s]       |                              ^~
+[30.366s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[30.366s]    84 |     class BasicTask;
+[30.366s]       |           ^~~~~~~~~
+[30.416s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[30.417s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[30.419s]   388 |         virtual void operator()()
+[30.419s]       |                      ^~~~~~~~
+[30.419s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[30.419s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[30.419s]       |              ^~~~~~~~
+[32.865s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[32.865s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/detect/armor_corner_optimizer.hpp:20,
+[32.865s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/detect/armor_corner_optimizer.cpp:5:
+[32.865s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[32.865s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[32.866s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[32.866s]       |                                                     ^~
+[32.866s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[32.866s]    84 |     class BasicTask;
+[32.866s]       |           ^~~~~~~~~
+[32.867s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[32.867s]   115 |                 if (!employee->isalive())
+[32.867s]       |                              ^~
+[32.868s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[32.868s]    84 |     class BasicTask;
+[32.868s]       |           ^~~~~~~~~
+[32.868s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[32.868s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[32.868s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[32.868s]       |                                                                             ^~
+[32.869s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[32.869s]    84 |     class BasicTask;
+[32.869s]       |           ^~~~~~~~~
+[32.876s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[32.877s]   150 |                 if (!employee->isalive())
+[32.877s]       |                              ^~
+[32.877s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[32.877s]    84 |     class BasicTask;
+[32.877s]       |           ^~~~~~~~~
+[32.878s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[32.878s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[32.878s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[32.878s]       |                                                                             ^~
+[32.878s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[32.878s]    84 |     class BasicTask;
+[32.878s]       |           ^~~~~~~~~
+[32.878s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[32.879s]   188 |                 if (!employee->isalive())
+[32.879s]       |                              ^~
+[32.879s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[32.879s]    84 |     class BasicTask;
+[32.879s]       |           ^~~~~~~~~
+[32.885s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[32.886s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[32.886s]   250 |                 while (!data_ready && employee->isalive())
+[32.886s]       |                                               ^~
+[32.886s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[32.886s]    84 |     class BasicTask;
+[32.886s]       |           ^~~~~~~~~
+[32.887s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[32.887s]   254 |                 if (!employee->isalive())
+[32.887s]       |                              ^~
+[32.887s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[32.887s]    84 |     class BasicTask;
+[32.887s]       |           ^~~~~~~~~
+[32.887s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[32.888s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[32.888s]   285 |                 while (!ready_to_get && employee->isalive())
+[32.888s]       |                                                 ^~
+[32.888s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[32.888s]    84 |     class BasicTask;
+[32.888s]       |           ^~~~~~~~~
+[32.888s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[32.888s]   289 |                 if (!employee->isalive())
+[32.889s]       |                              ^~
+[32.890s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[32.890s]    84 |     class BasicTask;
+[32.890s]       |           ^~~~~~~~~
+[32.890s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[32.890s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[32.891s]   319 |                 while (!ready_to_get && employee->isalive())
+[32.891s]       |                                                 ^~
+[32.891s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[32.891s]    84 |     class BasicTask;
+[32.891s]       |           ^~~~~~~~~
+[32.891s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[32.891s]   323 |                 if (!employee->isalive())
+[32.891s]       |                              ^~
+[32.892s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[32.892s]    84 |     class BasicTask;
+[32.892s]       |           ^~~~~~~~~
+[32.912s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[32.912s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[32.917s]   388 |         virtual void operator()()
+[32.918s]       |                      ^~~~~~~~
+[32.918s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[32.918s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[32.919s]       |              ^~~~~~~~
+[35.420s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[35.420s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/detect/TensorRT/../backend.hpp:4,
+[35.420s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/detect/TensorRT/TRTModule.hpp:4,
+[35.421s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/detect/TensorRT/TRTModule.cpp:1:
+[35.421s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[35.421s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[35.421s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[35.422s]       |                                                     ^~
+[35.422s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[35.422s]    84 |     class BasicTask;
+[35.422s]       |           ^~~~~~~~~
+[35.422s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[35.422s]   115 |                 if (!employee->isalive())
+[35.422s]       |                              ^~
+[35.423s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[35.423s]    84 |     class BasicTask;
+[35.423s]       |           ^~~~~~~~~
+[35.423s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[35.423s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[35.423s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[35.423s]       |                                                                             ^~
+[35.430s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[35.430s]    84 |     class BasicTask;
+[35.430s]       |           ^~~~~~~~~
+[35.430s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[35.430s]   150 |                 if (!employee->isalive())
+[35.431s]       |                              ^~
+[35.431s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[35.431s]    84 |     class BasicTask;
+[35.431s]       |           ^~~~~~~~~
+[35.431s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[35.431s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[35.431s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[35.431s]       |                                                                             ^~
+[35.432s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[35.432s]    84 |     class BasicTask;
+[35.432s]       |           ^~~~~~~~~
+[35.432s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[35.432s]   188 |                 if (!employee->isalive())
+[35.432s]       |                              ^~
+[35.432s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[35.432s]    84 |     class BasicTask;
+[35.433s]       |           ^~~~~~~~~
+[35.433s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[35.438s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[35.438s]   250 |                 while (!data_ready && employee->isalive())
+[35.438s]       |                                               ^~
+[35.438s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[35.438s]    84 |     class BasicTask;
+[35.438s]       |           ^~~~~~~~~
+[35.439s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[35.439s]   254 |                 if (!employee->isalive())
+[35.439s]       |                              ^~
+[35.439s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[35.439s]    84 |     class BasicTask;
+[35.439s]       |           ^~~~~~~~~
+[35.439s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[35.439s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[35.440s]   285 |                 while (!ready_to_get && employee->isalive())
+[35.440s]       |                                                 ^~
+[35.440s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[35.440s]    84 |     class BasicTask;
+[35.440s]       |           ^~~~~~~~~
+[35.440s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[35.440s]   289 |                 if (!employee->isalive())
+[35.440s]       |                              ^~
+[35.441s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[35.441s]    84 |     class BasicTask;
+[35.441s]       |           ^~~~~~~~~
+[35.445s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[35.446s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[35.446s]   319 |                 while (!ready_to_get && employee->isalive())
+[35.446s]       |                                                 ^~
+[35.446s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[35.446s]    84 |     class BasicTask;
+[35.446s]       |           ^~~~~~~~~
+[35.447s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[35.447s]   323 |                 if (!employee->isalive())
+[35.447s]       |                              ^~
+[35.447s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[35.447s]    84 |     class BasicTask;
+[35.447s]       |           ^~~~~~~~~
+[35.460s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[35.460s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[35.461s]   388 |         virtual void operator()()
+[35.461s]       |                      ^~~~~~~~
+[35.461s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[35.461s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[35.461s]       |              ^~~~~~~~
+[38.359s] [ 37%] Built target detect
+[38.421s] [ 41%] Building CXX object src/timedserial/CMakeFiles/timedserial.dir/timed_serial.cpp.o
+[43.886s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[43.886s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/timedserial/serial_interface.hpp:8,
+[43.886s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/timedserial/timed_serial.hpp:10,
+[43.887s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/timedserial/timed_serial.cpp:6:
+[43.887s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[43.887s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[43.887s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[43.887s]       |                                                     ^~
+[43.888s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[43.888s]    84 |     class BasicTask;
+[43.888s]       |           ^~~~~~~~~
+[43.888s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[43.888s]   115 |                 if (!employee->isalive())
+[43.888s]       |                              ^~
+[43.888s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[43.889s]    84 |     class BasicTask;
+[43.889s]       |           ^~~~~~~~~
+[43.889s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[43.889s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[43.890s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[43.890s]       |                                                                             ^~
+[43.890s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[43.890s]    84 |     class BasicTask;
+[43.890s]       |           ^~~~~~~~~
+[43.890s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[43.890s]   150 |                 if (!employee->isalive())
+[43.891s]       |                              ^~
+[43.891s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[43.891s]    84 |     class BasicTask;
+[43.891s]       |           ^~~~~~~~~
+[43.891s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[43.891s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[43.891s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[43.892s]       |                                                                             ^~
+[43.892s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[43.892s]    84 |     class BasicTask;
+[43.892s]       |           ^~~~~~~~~
+[43.892s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[43.892s]   188 |                 if (!employee->isalive())
+[43.892s]       |                              ^~
+[43.892s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[43.893s]    84 |     class BasicTask;
+[43.893s]       |           ^~~~~~~~~
+[43.893s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[43.893s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[43.897s]   250 |                 while (!data_ready && employee->isalive())
+[43.898s]       |                                               ^~
+[43.898s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[43.898s]    84 |     class BasicTask;
+[43.898s]       |           ^~~~~~~~~
+[43.898s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[43.898s]   254 |                 if (!employee->isalive())
+[43.899s]       |                              ^~
+[43.899s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[43.899s]    84 |     class BasicTask;
+[43.899s]       |           ^~~~~~~~~
+[43.899s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[43.899s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[43.899s]   285 |                 while (!ready_to_get && employee->isalive())
+[43.900s]       |                                                 ^~
+[43.900s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[43.900s]    84 |     class BasicTask;
+[43.900s]       |           ^~~~~~~~~
+[43.900s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[43.900s]   289 |                 if (!employee->isalive())
+[43.900s]       |                              ^~
+[43.900s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[43.901s]    84 |     class BasicTask;
+[43.901s]       |           ^~~~~~~~~
+[43.901s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[43.906s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[43.906s]   319 |                 while (!ready_to_get && employee->isalive())
+[43.907s]       |                                                 ^~
+[43.907s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[43.907s]    84 |     class BasicTask;
+[43.907s]       |           ^~~~~~~~~
+[43.907s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[43.907s]   323 |                 if (!employee->isalive())
+[43.908s]       |                              ^~
+[43.908s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[43.908s]    84 |     class BasicTask;
+[43.908s]       |           ^~~~~~~~~
+[43.914s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[43.915s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[43.915s]   388 |         virtual void operator()()
+[43.915s]       |                      ^~~~~~~~
+[43.915s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[43.915s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[43.915s]       |              ^~~~~~~~
+[44.007s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/timedserial/timed_serial.cpp: In member function ‘bool hardware::TimedSerial::read_latest_command_and_attitude()’:
+[44.007s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/timedserial/timed_serial.cpp:156:30: warning: comparison of integer expressions of different signedness: ‘int64_t’ {aka ‘long int’} and ‘long unsigned int’ [-Wsign-compare]
+[44.007s]   156 |         if (expectedIndexOne >= CMDARRAYLENGTH - 1)
+[44.008s]       |             ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+[46.221s] [ 41%] Built target timedserial
+[46.317s] [ 44%] Building CXX object src/communication/CMakeFiles/communication.dir/ros2/ros_topic_driver.cpp.o
+[53.743s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[53.745s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/timedserial/serial_interface.hpp:8,
+[53.746s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/communication/ros2/ros_topic_driver.hpp:4,
+[53.746s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/communication/ros2/ros_topic_driver.cpp:1:
+[53.746s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[53.746s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[53.746s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[53.746s]       |                                                     ^~
+[53.747s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[53.747s]    84 |     class BasicTask;
+[53.747s]       |           ^~~~~~~~~
+[53.747s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[53.747s]   115 |                 if (!employee->isalive())
+[53.747s]       |                              ^~
+[53.758s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[53.759s]    84 |     class BasicTask;
+[53.759s]       |           ^~~~~~~~~
+[53.761s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[53.762s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[53.762s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[53.762s]       |                                                                             ^~
+[53.762s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[53.762s]    84 |     class BasicTask;
+[53.762s]       |           ^~~~~~~~~
+[53.763s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[53.763s]   150 |                 if (!employee->isalive())
+[53.763s]       |                              ^~
+[53.763s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[53.763s]    84 |     class BasicTask;
+[53.763s]       |           ^~~~~~~~~
+[53.763s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[53.764s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[53.764s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[53.771s]       |                                                                             ^~
+[53.771s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[53.771s]    84 |     class BasicTask;
+[53.771s]       |           ^~~~~~~~~
+[53.771s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[53.771s]   188 |                 if (!employee->isalive())
+[53.772s]       |                              ^~
+[53.772s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[53.772s]    84 |     class BasicTask;
+[53.772s]       |           ^~~~~~~~~
+[53.772s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[53.772s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[53.772s]   250 |                 while (!data_ready && employee->isalive())
+[53.773s]       |                                               ^~
+[53.773s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[53.773s]    84 |     class BasicTask;
+[53.773s]       |           ^~~~~~~~~
+[53.777s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[53.777s]   254 |                 if (!employee->isalive())
+[53.777s]       |                              ^~
+[53.777s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[53.778s]    84 |     class BasicTask;
+[53.778s]       |           ^~~~~~~~~
+[53.778s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[53.778s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[53.778s]   285 |                 while (!ready_to_get && employee->isalive())
+[53.778s]       |                                                 ^~
+[53.778s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[53.779s]    84 |     class BasicTask;
+[53.779s]       |           ^~~~~~~~~
+[53.779s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[53.779s]   289 |                 if (!employee->isalive())
+[53.779s]       |                              ^~
+[53.779s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[53.779s]    84 |     class BasicTask;
+[53.779s]       |           ^~~~~~~~~
+[53.780s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[53.780s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[53.780s]   319 |                 while (!ready_to_get && employee->isalive())
+[53.780s]       |                                                 ^~
+[53.780s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[53.780s]    84 |     class BasicTask;
+[53.780s]       |           ^~~~~~~~~
+[53.781s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[53.781s]   323 |                 if (!employee->isalive())
+[53.781s]       |                              ^~
+[53.781s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[53.786s]    84 |     class BasicTask;
+[53.786s]       |           ^~~~~~~~~
+[53.786s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[53.786s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[53.786s]   388 |         virtual void operator()()
+[53.787s]       |                      ^~~~~~~~
+[53.787s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[53.787s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[53.787s]       |              ^~~~~~~~
+[73.110s] [ 44%] Built target communication
+[73.188s] [ 48%] Building CXX object src/planner/CMakeFiles/planner.dir/Planner.cpp.o
+[80.158s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[80.159s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.hpp:18,
+[80.159s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.cpp:14:
+[80.160s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[80.160s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[80.161s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[80.161s]       |                                                     ^~
+[80.162s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[80.162s]    84 |     class BasicTask;
+[80.162s]       |           ^~~~~~~~~
+[80.162s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[80.162s]   115 |                 if (!employee->isalive())
+[80.162s]       |                              ^~
+[80.163s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[80.163s]    84 |     class BasicTask;
+[80.163s]       |           ^~~~~~~~~
+[80.163s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[80.163s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[80.163s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[80.163s]       |                                                                             ^~
+[80.164s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[80.164s]    84 |     class BasicTask;
+[80.164s]       |           ^~~~~~~~~
+[80.164s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[80.164s]   150 |                 if (!employee->isalive())
+[80.164s]       |                              ^~
+[80.164s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[80.164s]    84 |     class BasicTask;
+[80.165s]       |           ^~~~~~~~~
+[80.165s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[80.165s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[80.165s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[80.165s]       |                                                                             ^~
+[80.166s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[80.166s]    84 |     class BasicTask;
+[80.166s]       |           ^~~~~~~~~
+[80.166s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[80.166s]   188 |                 if (!employee->isalive())
+[80.166s]       |                              ^~
+[80.166s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[80.167s]    84 |     class BasicTask;
+[80.167s]       |           ^~~~~~~~~
+[80.167s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[80.168s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[80.168s]   250 |                 while (!data_ready && employee->isalive())
+[80.168s]       |                                               ^~
+[80.168s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[80.168s]    84 |     class BasicTask;
+[80.168s]       |           ^~~~~~~~~
+[80.168s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[80.169s]   254 |                 if (!employee->isalive())
+[80.169s]       |                              ^~
+[80.169s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[80.170s]    84 |     class BasicTask;
+[80.171s]       |           ^~~~~~~~~
+[80.171s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[80.171s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[80.171s]   285 |                 while (!ready_to_get && employee->isalive())
+[80.171s]       |                                                 ^~
+[80.171s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[80.171s]    84 |     class BasicTask;
+[80.172s]       |           ^~~~~~~~~
+[80.172s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[80.172s]   289 |                 if (!employee->isalive())
+[80.172s]       |                              ^~
+[80.172s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[80.173s]    84 |     class BasicTask;
+[80.173s]       |           ^~~~~~~~~
+[80.173s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[80.173s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[80.173s]   319 |                 while (!ready_to_get && employee->isalive())
+[80.173s]       |                                                 ^~
+[80.173s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[80.174s]    84 |     class BasicTask;
+[80.174s]       |           ^~~~~~~~~
+[80.174s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[80.174s]   323 |                 if (!employee->isalive())
+[80.174s]       |                              ^~
+[80.174s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[80.174s]    84 |     class BasicTask;
+[80.175s]       |           ^~~~~~~~~
+[80.190s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[80.190s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[80.190s]   388 |         virtual void operator()()
+[80.190s]       |                      ^~~~~~~~
+[80.191s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[80.191s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[80.191s]       |              ^~~~~~~~
+[81.429s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.hpp: In constructor ‘predict::Planner::Planner(std::string, bool)’:
+[81.429s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.hpp:157:52: warning: ‘predict::Planner::fire_enable_tp’ will be initialized after [-Wreorder]
+[81.429s]   157 |         std::chrono::_V2::system_clock::time_point fire_enable_tp;
+[81.429s]       |                                                    ^~~~~~~~~~~~~~
+[81.430s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.hpp:148:14: warning:   ‘bool predict::Planner::armor_jump’ [-Wreorder]
+[81.430s]   148 |         bool armor_jump;
+[81.430s]       |              ^~~~~~~~~~
+[81.430s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.cpp:25:5: warning:   when initialized here [-Wreorder]
+[81.430s]    25 |     Planner::Planner(const std::string planner_param, bool debug_)
+[81.430s]       |     ^~~~~~~
+[81.431s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.hpp:148:14: warning: ‘predict::Planner::armor_jump’ will be initialized after [-Wreorder]
+[81.432s]   148 |         bool armor_jump;
+[81.432s]       |              ^~~~~~~~~~
+[81.432s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.hpp:132:14: warning:   ‘bool predict::Planner::debug’ [-Wreorder]
+[81.432s]   132 |         bool debug;
+[81.433s]       |              ^~~~~
+[81.433s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.cpp:25:5: warning:   when initialized here [-Wreorder]
+[81.433s]    25 |     Planner::Planner(const std::string planner_param, bool debug_)
+[81.433s]       |     ^~~~~~~
+[86.174s] [ 51%] Building CXX object src/planner/CMakeFiles/planner.dir/planner_submodule.cpp.o
+[93.009s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[93.009s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/planner_submodule.hpp:9,
+[93.010s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/planner_submodule.cpp:5:
+[93.010s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[93.010s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[93.010s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[93.010s]       |                                                     ^~
+[93.010s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[93.010s]    84 |     class BasicTask;
+[93.011s]       |           ^~~~~~~~~
+[93.011s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[93.011s]   115 |                 if (!employee->isalive())
+[93.011s]       |                              ^~
+[93.011s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[93.011s]    84 |     class BasicTask;
+[93.011s]       |           ^~~~~~~~~
+[93.012s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[93.012s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[93.012s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[93.012s]       |                                                                             ^~
+[93.012s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[93.012s]    84 |     class BasicTask;
+[93.012s]       |           ^~~~~~~~~
+[93.012s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[93.013s]   150 |                 if (!employee->isalive())
+[93.013s]       |                              ^~
+[93.013s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[93.013s]    84 |     class BasicTask;
+[93.013s]       |           ^~~~~~~~~
+[93.013s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[93.013s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[93.014s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[93.014s]       |                                                                             ^~
+[93.014s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[93.014s]    84 |     class BasicTask;
+[93.014s]       |           ^~~~~~~~~
+[93.014s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[93.014s]   188 |                 if (!employee->isalive())
+[93.015s]       |                              ^~
+[93.015s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[93.015s]    84 |     class BasicTask;
+[93.015s]       |           ^~~~~~~~~
+[93.015s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[93.015s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[93.015s]   250 |                 while (!data_ready && employee->isalive())
+[93.015s]       |                                               ^~
+[93.016s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[93.016s]    84 |     class BasicTask;
+[93.016s]       |           ^~~~~~~~~
+[93.016s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[93.016s]   254 |                 if (!employee->isalive())
+[93.016s]       |                              ^~
+[93.016s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[93.016s]    84 |     class BasicTask;
+[93.017s]       |           ^~~~~~~~~
+[93.017s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[93.017s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[93.017s]   285 |                 while (!ready_to_get && employee->isalive())
+[93.017s]       |                                                 ^~
+[93.018s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[93.018s]    84 |     class BasicTask;
+[93.018s]       |           ^~~~~~~~~
+[93.018s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[93.018s]   289 |                 if (!employee->isalive())
+[93.018s]       |                              ^~
+[93.018s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[93.019s]    84 |     class BasicTask;
+[93.019s]       |           ^~~~~~~~~
+[93.019s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[93.019s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[93.019s]   319 |                 while (!ready_to_get && employee->isalive())
+[93.026s]       |                                                 ^~
+[93.026s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[93.026s]    84 |     class BasicTask;
+[93.026s]       |           ^~~~~~~~~
+[93.026s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[93.026s]   323 |                 if (!employee->isalive())
+[93.027s]       |                              ^~
+[93.027s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[93.027s]    84 |     class BasicTask;
+[93.027s]       |           ^~~~~~~~~
+[93.038s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[93.038s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[93.039s]   388 |         virtual void operator()()
+[93.039s]       |                      ^~~~~~~~
+[93.039s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[93.039s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[93.039s]       |              ^~~~~~~~
+[98.484s] [ 51%] Built target planner
+[98.544s] [ 55%] Building CXX object CMakeFiles/angle-report.dir/tools/render_angle_report.cpp.o
+[98.565s] [ 58%] Building CXX object src/sensor/CMakeFiles/sensor.dir/video/video_wrapper.cpp.o
+[98.567s] [ 62%] Building CXX object src/sensor/CMakeFiles/sensor.dir/sensor_submodule.cpp.o
+[101.041s] [ 65%] Linking CXX executable angle-report
+[102.188s] [ 65%] Built target angle-report
+[105.997s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[105.997s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/sensor/sensor_submodule.hpp:13,
+[105.998s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/sensor/sensor_submodule.cpp:6:
+[105.999s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[105.999s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[106.000s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[106.000s]       |                                                     ^~
+[106.000s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[106.000s]    84 |     class BasicTask;
+[106.000s]       |           ^~~~~~~~~
+[106.000s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[106.000s]   115 |                 if (!employee->isalive())
+[106.001s]       |                              ^~
+[106.001s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[106.001s]    84 |     class BasicTask;
+[106.001s]       |           ^~~~~~~~~
+[106.001s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[106.001s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[106.002s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[106.002s]       |                                                                             ^~
+[106.002s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[106.002s]    84 |     class BasicTask;
+[106.002s]       |           ^~~~~~~~~
+[106.003s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[106.003s]   150 |                 if (!employee->isalive())
+[106.004s]       |                              ^~
+[106.004s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[106.004s]    84 |     class BasicTask;
+[106.005s]       |           ^~~~~~~~~
+[106.005s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[106.006s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[106.006s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[106.006s]       |                                                                             ^~
+[106.006s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[106.007s]    84 |     class BasicTask;
+[106.007s]       |           ^~~~~~~~~
+[106.007s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[106.007s]   188 |                 if (!employee->isalive())
+[106.007s]       |                              ^~
+[106.007s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[106.007s]    84 |     class BasicTask;
+[106.007s]       |           ^~~~~~~~~
+[106.008s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[106.008s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[106.008s]   250 |                 while (!data_ready && employee->isalive())
+[106.008s]       |                                               ^~
+[106.008s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[106.008s]    84 |     class BasicTask;
+[106.008s]       |           ^~~~~~~~~
+[106.009s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[106.009s]   254 |                 if (!employee->isalive())
+[106.009s]       |                              ^~
+[106.009s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[106.009s]    84 |     class BasicTask;
+[106.009s]       |           ^~~~~~~~~
+[106.010s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[106.010s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[106.010s]   285 |                 while (!ready_to_get && employee->isalive())
+[106.010s]       |                                                 ^~
+[106.010s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[106.010s]    84 |     class BasicTask;
+[106.010s]       |           ^~~~~~~~~
+[106.010s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[106.011s]   289 |                 if (!employee->isalive())
+[106.011s]       |                              ^~
+[106.011s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[106.011s]    84 |     class BasicTask;
+[106.011s]       |           ^~~~~~~~~
+[106.011s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[106.011s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[106.011s]   319 |                 while (!ready_to_get && employee->isalive())
+[106.012s]       |                                                 ^~
+[106.012s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[106.012s]    84 |     class BasicTask;
+[106.012s]       |           ^~~~~~~~~
+[106.012s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[106.012s]   323 |                 if (!employee->isalive())
+[106.012s]       |                              ^~
+[106.013s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[106.013s]    84 |     class BasicTask;
+[106.013s]       |           ^~~~~~~~~
+[106.025s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[106.025s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[106.025s]   388 |         virtual void operator()()
+[106.026s]       |                      ^~~~~~~~
+[106.026s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[106.026s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[106.026s]       |              ^~~~~~~~
+[108.890s] [ 68%] Building CXX object src/sensor/CMakeFiles/sensor.dir/hikcam/hikcam_wrapper.cpp.o
+[114.691s] [ 68%] Built target sensor
+[114.766s] [ 72%] Building CXX object src/planner/tinympc/CMakeFiles/tinympcstatic.dir/admm.cpp.o
+[114.778s] [ 75%] Building CXX object src/planner/tinympc/CMakeFiles/tinympcstatic.dir/tiny_api.cpp.o
+[114.795s] [ 79%] Building CXX object src/planner/tinympc/CMakeFiles/tinympcstatic.dir/rho_benchmark.cpp.o
+[114.830s] [ 82%] Building CXX object src/planner/tinympc/CMakeFiles/tinympcstatic.dir/codegen.cpp.o
+[121.919s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/tinympc/admm.cpp: In function ‘tinyVector project_soc(tinyVector, float)’:
+[121.920s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/tinympc/admm.cpp:40:42: warning: ‘Eigen::placeholders::last’ is deprecated [-Wdeprecated-declarations]
+[121.920s]    40 |     tinytype u0 = s(Eigen::placeholders::last) * mu;
+[121.920s]       |                                          ^~~~
+[121.924s] In file included from /usr/include/eigen3/Eigen/Core:265,
+[121.924s]                  from /usr/include/eigen3/Eigen/Dense:1,
+[121.924s]                  from /usr/include/eigen3/Eigen/Eigen:1,
+[121.924s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/tinympc/types.hpp:3,
+[121.924s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/tinympc/admm.hpp:3,
+[121.924s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/tinympc/admm.cpp:3:
+[121.925s] /usr/include/eigen3/Eigen/src/Core/util/IndexedViewHelper.h:180:40: note: declared here
+[121.925s]   180 |   EIGEN_DEPRECATED static const last_t last = Eigen::last;   // PLEASE use Eigen::last   instead of Eigen::placeholders::last
+[121.925s]       |                                        ^~~~
+[135.688s] [ 86%] Linking CXX static library libtinympcstatic.a
+[135.873s] [ 86%] Built target tinympcstatic
+[135.938s] [ 89%] Building CXX object src/predict/CMakeFiles/predict.dir/MultiPolicyPredictor_submodule.cpp.o
+[142.928s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[142.929s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/predict/MultiPolicyPredictor_submodule.hpp:18,
+[142.929s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/predict/MultiPolicyPredictor_submodule.cpp:10:
+[142.929s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[142.930s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[142.930s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[142.930s]       |                                                     ^~
+[142.932s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[142.932s]    84 |     class BasicTask;
+[142.932s]       |           ^~~~~~~~~
+[142.932s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[142.933s]   115 |                 if (!employee->isalive())
+[142.933s]       |                              ^~
+[142.933s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[142.933s]    84 |     class BasicTask;
+[142.933s]       |           ^~~~~~~~~
+[142.933s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[142.934s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[142.934s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[142.934s]       |                                                                             ^~
+[142.934s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[142.934s]    84 |     class BasicTask;
+[142.935s]       |           ^~~~~~~~~
+[142.935s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[142.935s]   150 |                 if (!employee->isalive())
+[142.935s]       |                              ^~
+[142.935s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[142.935s]    84 |     class BasicTask;
+[142.935s]       |           ^~~~~~~~~
+[142.935s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[142.936s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[142.936s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[142.936s]       |                                                                             ^~
+[142.936s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[142.936s]    84 |     class BasicTask;
+[142.936s]       |           ^~~~~~~~~
+[142.936s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[142.937s]   188 |                 if (!employee->isalive())
+[142.937s]       |                              ^~
+[142.937s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[142.937s]    84 |     class BasicTask;
+[142.937s]       |           ^~~~~~~~~
+[142.937s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[142.937s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[142.938s]   250 |                 while (!data_ready && employee->isalive())
+[142.938s]       |                                               ^~
+[142.938s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[142.938s]    84 |     class BasicTask;
+[142.938s]       |           ^~~~~~~~~
+[142.938s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[142.938s]   254 |                 if (!employee->isalive())
+[142.938s]       |                              ^~
+[142.939s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[142.939s]    84 |     class BasicTask;
+[142.939s]       |           ^~~~~~~~~
+[142.939s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[142.939s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[142.939s]   285 |                 while (!ready_to_get && employee->isalive())
+[142.939s]       |                                                 ^~
+[142.939s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[142.940s]    84 |     class BasicTask;
+[142.940s]       |           ^~~~~~~~~
+[142.940s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[142.940s]   289 |                 if (!employee->isalive())
+[142.940s]       |                              ^~
+[142.940s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[142.940s]    84 |     class BasicTask;
+[142.940s]       |           ^~~~~~~~~
+[142.941s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[142.941s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[142.941s]   319 |                 while (!ready_to_get && employee->isalive())
+[142.941s]       |                                                 ^~
+[142.941s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[142.941s]    84 |     class BasicTask;
+[142.941s]       |           ^~~~~~~~~
+[142.942s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[142.942s]   323 |                 if (!employee->isalive())
+[142.942s]       |                              ^~
+[142.942s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[142.942s]    84 |     class BasicTask;
+[142.942s]       |           ^~~~~~~~~
+[142.960s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[142.966s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[142.967s]   388 |         virtual void operator()()
+[142.968s]       |                      ^~~~~~~~
+[142.968s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[142.969s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[142.969s]       |              ^~~~~~~~
+[150.140s] [ 93%] Building CXX object src/predict/CMakeFiles/predict.dir/Tracker.cpp.o
+[156.845s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[156.845s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/predict/Tracker.hpp:18,
+[156.846s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/predict/Tracker.cpp:14:
+[156.846s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[156.847s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[156.847s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[156.847s]       |                                                     ^~
+[156.847s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[156.847s]    84 |     class BasicTask;
+[156.848s]       |           ^~~~~~~~~
+[156.848s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[156.848s]   115 |                 if (!employee->isalive())
+[156.848s]       |                              ^~
+[156.848s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[156.848s]    84 |     class BasicTask;
+[156.848s]       |           ^~~~~~~~~
+[156.849s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[156.849s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[156.849s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[156.850s]       |                                                                             ^~
+[156.850s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[156.850s]    84 |     class BasicTask;
+[156.850s]       |           ^~~~~~~~~
+[156.850s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[156.850s]   150 |                 if (!employee->isalive())
+[156.851s]       |                              ^~
+[156.851s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[156.851s]    84 |     class BasicTask;
+[156.851s]       |           ^~~~~~~~~
+[156.851s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[156.851s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[156.851s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[156.852s]       |                                                                             ^~
+[156.852s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[156.852s]    84 |     class BasicTask;
+[156.852s]       |           ^~~~~~~~~
+[156.852s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[156.852s]   188 |                 if (!employee->isalive())
+[156.852s]       |                              ^~
+[156.852s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[156.853s]    84 |     class BasicTask;
+[156.853s]       |           ^~~~~~~~~
+[156.853s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[156.853s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[156.853s]   250 |                 while (!data_ready && employee->isalive())
+[156.853s]       |                                               ^~
+[156.853s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[156.854s]    84 |     class BasicTask;
+[156.854s]       |           ^~~~~~~~~
+[156.854s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[156.854s]   254 |                 if (!employee->isalive())
+[156.854s]       |                              ^~
+[156.854s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[156.854s]    84 |     class BasicTask;
+[156.855s]       |           ^~~~~~~~~
+[156.855s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[156.855s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[156.855s]   285 |                 while (!ready_to_get && employee->isalive())
+[156.855s]       |                                                 ^~
+[156.855s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[156.855s]    84 |     class BasicTask;
+[156.855s]       |           ^~~~~~~~~
+[156.856s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[156.856s]   289 |                 if (!employee->isalive())
+[156.856s]       |                              ^~
+[156.856s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[156.856s]    84 |     class BasicTask;
+[156.856s]       |           ^~~~~~~~~
+[156.856s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[156.857s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[156.857s]   319 |                 while (!ready_to_get && employee->isalive())
+[156.857s]       |                                                 ^~
+[156.857s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[156.857s]    84 |     class BasicTask;
+[156.857s]       |           ^~~~~~~~~
+[156.857s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[156.858s]   323 |                 if (!employee->isalive())
+[156.858s]       |                              ^~
+[156.858s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[156.858s]    84 |     class BasicTask;
+[156.858s]       |           ^~~~~~~~~
+[156.872s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[156.873s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[156.873s]   388 |         virtual void operator()()
+[156.873s]       |                      ^~~~~~~~
+[156.873s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[156.873s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[156.873s]       |              ^~~~~~~~
+[157.880s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/predict/Tracker.hpp: In constructor ‘predict::Tracker::Tracker()’:
+[157.880s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/predict/Tracker.hpp:223:13: warning: ‘predict::Tracker::temp_lost_counter’ will be initialized after [-Wreorder]
+[157.880s]   223 |         int temp_lost_counter;
+[157.880s]       |             ^~~~~~~~~~~~~~~~~
+[157.880s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/predict/Tracker.hpp:204:13: warning:   ‘int predict::Tracker::yaw_speed_diverge_counter’ [-Wreorder]
+[157.887s]   204 |         int yaw_speed_diverge_counter;
+[157.887s]       |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+[157.887s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/predict/Tracker.cpp:24:5: warning:   when initialized here [-Wreorder]
+[157.887s]    24 |     Tracker::Tracker()
+[157.888s]       |     ^~~~~~~
+[160.592s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/predict/Tracker.hpp:21:
+[160.592s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/mathutils/IESEKF_Double_Armor.hpp: In instantiation of ‘mathutils::IESEKF_Double_Armor<V_Z, V_X>::IESEKF_Double_Armor(const Func_x1d_x1d&, const Func_z1d_x1d_id&, const Func_xxd_x1d&, Func_zxd_x1d_id, const Func_xxd_x1d&, const Func_zzd_z1d&, const Matrix_xxd&, const Matrix_x1d&, const Add_func&, const Minus_func&, int, double) [with int V_Z = 4; int V_X = 11; Func_x1d_x1d = std::function<Eigen::Matrix<double, 11, 1>(const Eigen::Matrix<double, 11, 1>&)>; Func_z1d_x1d_id = std::function<Eigen::Matrix<double, 4, 1>(const Eigen::Matrix<double, 11, 1>&, int)>; Func_xxd_x1d = std::function<Eigen::Matrix<double, 11, 11, 0, 11, 11>(const Eigen::Matrix<double, 11, 1>&)>; Func_zxd_x1d_id = std::function<Eigen::Matrix<double, 4, 11, 0, 4, 11>(const Eigen::Matrix<double, 11, 1>&, int)>; Func_zzd_z1d = std::function<Eigen::Matrix<double, 4, 4>(const Eigen::Matrix<double, 4, 1>&)>; Matrix_xxd = Eigen::Matrix<double, 11, 11, 0, 11, 11>; Matrix_x1d = Eigen::Matrix<double, 11, 1>; Add_func = std::function<Eigen::Matrix<double, 11, 1>(const Eigen::Matrix<double, 11, 1>&, const Eigen::Matrix<double, 11, 1>&)>; Minus_func = std::function<Eigen::Matrix<double, 11, 1>(const Eigen::Matrix<double, 11, 1>&, const Eigen::Matrix<double, 11, 1>&)>]’:
+[160.592s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/predict/Tracker.cpp:774:9:   required from here
+[160.592s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/mathutils/IESEKF_Double_Armor.hpp:91:20: warning: ‘mathutils::IESEKF_Double_Armor<4, 11>::X_post’ will be initialized after [-Wreorder]
+[160.592s]    91 |         Matrix_x1d X_post;
+[160.593s]       |                    ^~~~~~
+[160.593s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/mathutils/IESEKF_Double_Armor.hpp:79:18: warning:   ‘mathutils::IESEKF_Double_Armor<4, 11>::Add_func mathutils::IESEKF_Double_Armor<4, 11>::x_add’ [-Wreorder]
+[160.593s]    79 |         Add_func x_add;
+[160.593s]       |                  ^~~~~
+[160.594s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/mathutils/IESEKF_Double_Armor.hpp:118:9: warning:   when initialized here [-Wreorder]
+[160.594s]   118 |         IESEKF_Double_Armor(const Func_x1d_x1d &f_, const Func_z1d_x1d_id &h_,
+[160.594s]       |         ^~~~~~~~~~~~~~~~~~~
+[175.922s] [ 93%] Built target predict
+[175.994s] [ 96%] Building CXX object CMakeFiles/reference-aim.dir/src/main.cpp.o
+[183.834s] In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+[183.834s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/entrystage/entryStage_submodule.hpp:9,
+[183.835s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/main.hpp:23,
+[183.835s]                  from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/main.cpp:16:
+[183.835s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+[183.836s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[183.836s]   111 |                 while (ptr_queue.empty() && employee->isalive())
+[183.836s]       |                                                     ^~
+[183.837s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[183.837s]    84 |     class BasicTask;
+[183.837s]       |           ^~~~~~~~~
+[183.837s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[183.837s]   115 |                 if (!employee->isalive())
+[183.837s]       |                              ^~
+[183.837s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[183.838s]    84 |     class BasicTask;
+[183.838s]       |           ^~~~~~~~~
+[183.838s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[183.838s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[183.838s]   146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[183.838s]       |                                                                             ^~
+[183.838s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[183.839s]    84 |     class BasicTask;
+[183.839s]       |           ^~~~~~~~~
+[183.839s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[183.839s]   150 |                 if (!employee->isalive())
+[183.839s]       |                              ^~
+[183.839s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[183.839s]    84 |     class BasicTask;
+[183.839s]       |           ^~~~~~~~~
+[183.840s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[183.840s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[183.840s]   184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+[183.840s]       |                                                                             ^~
+[183.840s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[183.840s]    84 |     class BasicTask;
+[183.840s]       |           ^~~~~~~~~
+[183.840s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[183.841s]   188 |                 if (!employee->isalive())
+[183.841s]       |                              ^~
+[183.841s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[183.841s]    84 |     class BasicTask;
+[183.841s]       |           ^~~~~~~~~
+[183.841s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+[183.841s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[183.842s]   250 |                 while (!data_ready && employee->isalive())
+[183.842s]       |                                               ^~
+[183.842s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[183.842s]    84 |     class BasicTask;
+[183.842s]       |           ^~~~~~~~~
+[183.842s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[183.842s]   254 |                 if (!employee->isalive())
+[183.842s]       |                              ^~
+[183.843s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[183.843s]    84 |     class BasicTask;
+[183.843s]       |           ^~~~~~~~~
+[183.843s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+[183.843s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[183.843s]   285 |                 while (!ready_to_get && employee->isalive())
+[183.843s]       |                                                 ^~
+[183.843s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[183.844s]    84 |     class BasicTask;
+[183.844s]       |           ^~~~~~~~~
+[183.844s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[183.844s]   289 |                 if (!employee->isalive())
+[183.844s]       |                              ^~
+[183.844s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[183.844s]    84 |     class BasicTask;
+[183.844s]       |           ^~~~~~~~~
+[183.845s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+[183.845s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[183.845s]   319 |                 while (!ready_to_get && employee->isalive())
+[183.845s]       |                                                 ^~
+[183.845s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[183.845s]    84 |     class BasicTask;
+[183.845s]       |           ^~~~~~~~~
+[183.846s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+[183.846s]   323 |                 if (!employee->isalive())
+[183.846s]       |                              ^~
+[183.846s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+[183.846s]    84 |     class BasicTask;
+[183.846s]       |           ^~~~~~~~~
+[183.870s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+[183.870s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+[183.870s]   388 |         virtual void operator()()
+[183.870s]       |                      ^~~~~~~~
+[183.870s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+[183.870s]   607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+[183.871s]       |              ^~~~~~~~
+[196.113s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/main.cpp: In function ‘void segv_handler(int)’:
+[196.114s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/main.cpp:36:10: warning: ignoring return value of ‘ssize_t write(int, const void*, size_t)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+[196.116s]    36 |     write(STDERR_FILENO, msg, 40);
+[196.116s]       |     ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+[196.321s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/main.cpp: In function ‘int main(int, char**)’:
+[196.321s] /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/main.cpp:405:14: warning: ignoring return value of ‘ssize_t write(int, const void*, size_t)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+[196.321s]   405 |         write(STDERR_FILENO, msg, strlen(msg));
+[196.321s]       |         ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[200.157s] [100%] Linking CXX executable reference-aim
+[202.755s] lto-wrapper: warning: using serial compilation of 16 LTRANS jobs
+[202.755s] lto-wrapper: note: see the ‘-flto’ option documentation for more information
+[251.253s] [100%] Built target reference-aim
+[251.279s] Invoked command in '/home/amov/workspace/version_better/version2/build/reference_auto_aim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/amov/workspace/version_better/version2/build/reference_auto_aim -- -j4 -l4
+[251.306s] Invoking command in '/home/amov/workspace/version_better/version2/build/reference_auto_aim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/amov/workspace/version_better/version2/build/reference_auto_aim
+[251.325s] -- Install configuration: "Release"
+[251.325s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/lib/reference_auto_aim/reference-aim
+[251.329s] -- Set non-toolchain portion of runtime path of "/home/amov/workspace/version_better/version2/install/reference_auto_aim/lib/reference_auto_aim/reference-aim" to "/opt/MVS/lib/aarch64:/home/amov/.local/opencv-4.14/lib"
+[251.330s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/lib/reference_auto_aim/angle-report
+[251.331s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset
+[251.331s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam
+[251.331s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_hero.yml
+[251.331s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_sentry.yml
+[251.331s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_aerial.yml
+[251.332s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_shaobing.yml
+[251.332s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_infantry4.yml
+[251.332s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_infantry4 (standby).yml
+[251.332s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/plannerParam/planner_param_balance.yml
+[251.333s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models
+[251.333s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models/SKD250526.onnx
+[251.355s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models/SZU0526_fp32input_512x640_nopre_fixoutput.onnx
+[251.362s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models/SZU0526_orin_fp16.engine
+[251.371s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/models/SKD250526.axmodel
+[251.378s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam
+[251.378s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik3_16mm_hero.yml
+[251.378s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_12mm.yml
+[251.379s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik2_.yml
+[251.379s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik1_.yml
+[251.379s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_sentry.yml
+[251.379s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hero.yml
+[251.380s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_inf1.yml
+[251.380s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_shu.yml
+[251.381s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_16mm_aerial.yml
+[251.381s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik1_16mm_infantry4.yml
+[251.382s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik3_infantry4.yml
+[251.382s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik6_16mm_sentry.yml
+[251.382s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik4_none.yml
+[251.383s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_shu_20261201.yml
+[251.383s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik7_infantry(standby).yml
+[251.383s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik6_.yml
+[251.384s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_hik7_16mm_balance.yml
+[251.384s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_inf3.yml
+[251.384s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/asset/camParam/cam_param_inf2.yml
+[251.385s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/config
+[251.385s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/config/ros_params.yaml
+[251.386s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/config/vision.cfg
+[251.386s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/config/tf.rviz
+[251.387s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch
+[251.387s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/all_debug.vofa.md
+[251.387s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/runtime_config.py
+[251.387s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/panda.launch.py
+[251.388s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/reference_auto_aim.launch.py
+[251.388s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/single_target_debug.launch.py
+[251.389s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/all_debug.launch.py
+[251.389s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/sentry_feedback.launch.py
+[251.390s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/__pycache__
+[251.390s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/__pycache__/reference_auto_aim.launch.cpython-312.pyc
+[251.390s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/__pycache__/runtime_config.cpython-312.pyc
+[251.390s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/launch/auto_aim.launch.py
+[251.391s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/ament_index/resource_index/package_run_dependencies/reference_auto_aim
+[251.392s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/ament_index/resource_index/parent_prefix_path/reference_auto_aim
+[251.392s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/environment/ament_prefix_path.sh
+[251.392s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/environment/ament_prefix_path.dsv
+[251.392s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/environment/path.sh
+[251.392s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/environment/path.dsv
+[251.392s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/local_setup.bash
+[251.393s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/local_setup.sh
+[251.393s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/local_setup.zsh
+[251.393s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/local_setup.dsv
+[251.393s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/package.dsv
+[251.393s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/ament_index/resource_index/packages/reference_auto_aim
+[251.393s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/cmake/reference_auto_aimConfig.cmake
+[251.393s] -- Up-to-date: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/cmake/reference_auto_aimConfig-version.cmake
+[251.394s] -- Installing: /home/amov/workspace/version_better/version2/install/reference_auto_aim/share/reference_auto_aim/package.xml
+[251.398s] Invoked command in '/home/amov/workspace/version_better/version2/build/reference_auto_aim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/amov/workspace/version_better/version2/build/reference_auto_aim

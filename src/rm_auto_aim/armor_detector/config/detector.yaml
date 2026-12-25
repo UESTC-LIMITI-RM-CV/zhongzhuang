@@ -1,0 +1,55 @@
+# 本文件只放"取图 + 2D 检测"相关参数（跟场景/光照一起调的那种）。
+# 标定类参数（相机内参、外参、云台角符号、枪口偏移、frame_id、装甲板尺寸）
+# 统一放在 bringup/config/calib.yaml，由 full_system.launch.py 一起加载。
+
+armor_detector:
+  ros__parameters:
+    # ---------- 模型 ----------
+    # tensorrt : Jetson CUDA/TensorRT GPU 路径，当前 0526 FP16 engine 约 2.7 ms
+    # openvino_gpu : 仅 Intel Iris Xe 等可用 OpenVINO GPU 的机器使用
+    # onnxruntime_cpu : 无 GPU 或 engine 不兼容时的兼容路径
+    inference_backend: tensorrt
+    # 留空时使用包内 model/0526_fp16.engine。
+    engine_path: ""
+    # model_path 留空 = 包内 model/0526.onnx（CPU 回退模型）
+    # fast_model_path 留空 = 包内 model/0526_640x480.onnx（GPU 模型）
+    input_size: 640
+    source_width: 1440       # GPU 模型直接接收该尺寸，不经过 CPU letterbox
+    source_height: 1080
+
+    # ---------- 检测 ----------
+    score_threshold: 0.5      # sigmoid 后的置信度阈值，误检多就调高
+    nms_threshold: 0.3        # IoU 阈值；重影多就降到 0.25
+
+    # ---------- 传统角点精修 ----------
+    enable_refine: true
+    refine_max_shift: 12.0    # 精修位移超过该像素数就退回原角点
+
+    # ---------- 图像来源 ----------
+    # camera : 本进程直接调海康 MVS SDK，图像不进 ROS（延迟最低，需要 MVS SDK）
+    # topic  : 订阅 image_topic
+    image_source: camera
+    image_topic: /image_raw
+    # frame_id 见 bringup/config/calib.yaml（armor_detector.frame_id）
+
+    # ---------- 相机（image_source: camera 时生效）----------
+    camera:
+      serial_number: ""
+      device_index: 0
+      width: 1440
+      height: 1080
+      exposure_time: 4000.0   # 微秒；固定曝光，避免自动曝光让角点漂
+      gain: 8.0               # dB
+      frame_rate: 80.0        # <=0 表示不限速
+      buffer_count: 1        # 只保留最新一帧，避免推理跟不上时积压旧图
+      bayer_quality: 0        # 0=快 1=均衡 2=最优 3=最优+
+      grab_timeout_ms: 100
+
+    debug: false              # true 时发 /detector/result_img
+    debug_fps: 25.0           # 调试画面发布上限；<=0 表示每帧都发
+    debug_scale: 0.5          # 调试画面缩放，0.5 = 720x540，不参与检测
+    debug_jpeg_quality: 80    # 调试窗口 JPEG 质量
+
+    # 9 个类别对应的名字，顺序必须与训练一致
+    number_map: ["sentry", "1", "2", "3", "4", "5", "outpost", "base", "base_big"]
+

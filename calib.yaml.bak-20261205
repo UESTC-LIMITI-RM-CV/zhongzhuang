@@ -1,0 +1,209 @@
+# =============================================================================
+# 标定参数总表 —— 全工程唯一数据源
+#
+# 谁在读：
+#   bringup/launch/full_system.launch.py 把本文件同时喂给
+#   publish_tf / imu_angle_bridge / pnp_solver / armor_detector / aim_command
+#   / fire_control。
+#
+# 怎么生效：
+#   ROS 2 参数文件按「节点名」分段，只把段落名与节点 name 完全一致的那一段
+#   注入该节点。改 launch 里的 name 时，这里的分段名要同步改。
+#   参数只在节点启动时读一次，改完必须重启 launch（ros2 param set 不会
+#   重新发布静态 TF）；编辑 src 下的本文件后要先 colcon build 装到 share，
+#   或用 --symlink-install 让源码改动直接生效。
+#
+# 单位：长度 m，角度 rad。
+# =============================================================================
+
+
+# =============================================================================
+# ⚠ 待办（2026-12-03 记录）：换车后外参尚未量完，下面是"已知/待补"，不是生效参数
+#
+# 新车结构：大yaw（腰部） -> 小yaw -> pitch -> 相机   两根 yaw 轴平行且分开
+#   - IMU 装在小yaw 上，测到的是「大yaw + 小yaw」的合成角
+#   - 下位机只上报「小yaw + pitch」，大yaw 需用「合成角 − 小yaw」反推
+#   - 因此 TF 需要扩成 odom -> gimbal_big_yaw -> gimbal_small_yaw
+#     -> gimbal_pitch -> camera_optical_frame，代码尚未改
+#
+# 已量（大yaw 轴心为起点，x 前 / y 左 / z 上，单位 mm）：
+#   大yaw轴  -> 小yaw轴   dx = +112.9        dy = +3.17        dz = 0   [精确]
+#   小yaw轴  -> pitch轴   dx ≈ 0（前后差）   dy = 待量         dz ≈ +179 [估算]
+#   相机相对枪口           后 48            右 75            上 3.3    [精确]
+#
+# 已确认的几何约束（不用量）：
+#   - 枪管轴线穿过 pitch 轴心，枪管朝正前方、与云台 x 轴平行（无仰角）
+#     => 枪口相对 pitch 轴只有前向分量：muzzle_y = 0、muzzle_z = 0
+#   - L = pitch轴心->枪口 ≈ 200 mm（估算，待精确量）
+#   - 由此得出的相机相对 pitch 轴：
+#       camera_x = L - 48 = 152 mm（估算）
+#       camera_y = -75  mm（在轴心右侧，精确）
+#       camera_z = +3.3 mm（比轴心高 3.3mm，精确）
+#
+# 待量：
+#   - pitch 轴相对小yaw 轴的 dy（左/右）
+#   - pitch 轴心 -> 枪口 的距离 L
+#   - 相机光心相对 pitch 轴心的 x / y / z（新车还没量；也可由"相机-枪口"关系换算）
+#   - 小yaw 编码器零位（合成角与小yaw 对齐用的偏置常数）
+#   - 相机安装角偏差 roll / pitch / yaw
+#
+# 注意：新车的相机外参估计值和枪口几何值已经设为当前生效参数；
+#       旧车值保留为注释。pitch 轴 dy、枪口距离 L 的精确值以及双 yaw
+#       TF 扩展仍未完成，不能把当前配置视为完整的新车最终标定。
+# =============================================================================
+
+
+# -----------------------------------------------------------------------------
+# TF 链：odom -> gimbal_yaw -> gimbal_pitch -> camera_optical_frame
+# -----------------------------------------------------------------------------
+publish_tf:
+  ros__parameters:
+    # 坐标系名。camera_frame 必须与下面 armor_detector.frame_id、
+    # choose_Armor.camera_frame 三处一致，否则 armor_tracker 查不到 TF，
+    # 会把整帧数据直接丢掉。
+    # odom_frame 必须与 launch 参数 target_frame（armor_tracker 用）一致。
+    odom_frame: odom
+    yaw_frame: gimbal_yaw
+    pitch_frame: gimbal_pitch
+    camera_frame: camera_optical_frame
+
+    # ---- 外参平移：相机光心相对 gimbal_pitch 原点的位置 ----
+    # 原点是云台 yaw 轴与 pitch 轴的交点（代码里 odom->yaw->pitch 平移都为 0），
+    # 轴系：x 向前、y 向左、z 向上。
+    # 换相机 / 换支架 / 动过云台结构必须重新量这三个值。
+    # 当前生效：新车相机相对 pitch 轴的值。
+    camera_x: 0.152
+    camera_y: -0.075
+    camera_z: 0.0033
+
+    # 旧车值，仅作回滚参考：
+    # camera_x: 0.07123
+    # camera_y: 0.0
+    # camera_z: 0.18188
+
+    # ---- 双 yaw 结构（新车）的中间平移：代码尚不支持，先按量测值注释留位 ----
+    # 结构：odom -> 大yaw -> 小yaw -> pitch -> camera
+    # 单位 m；x 前 / y 左 / z 上；各自以上一级轴心为起点
+    # big_yaw_to_small_x:   0.1129    # 大yaw轴 -> 小yaw轴，前 112.9 mm   [精确]
+    # big_yaw_to_small_y:   0.00317   # 大yaw轴 -> 小yaw轴，左 3.17 mm    [精确]
+    # small_yaw_to_pitch_x: 0.0       # 小yaw轴 -> pitch轴，前后差 ≈ 0     [估算]
+    # small_yaw_to_pitch_y: 0.0       # 待量（暂填 0）
+    # small_yaw_to_pitch_z: 0.179     # 小yaw轴 -> pitch轴，高 179 mm      [估算]
+
+    # ---- 外参旋转：相机相对「理想安装」的姿态偏差 ----
+    # 理想安装 = 光轴平行云台 x 轴、无滚转，
+    # 即 相机(x右,y下,z前) 与 云台(x前,y左,z上) 严格对应（代码里已做该轴系映射）。
+    # 这里填的是叠加在理想安装之上的小角度偏差，0 表示完全对齐；
+    # 旋转按云台轴解释：x=前(滚转) / y=左(俯仰) / z=上(偏航)，右手定则。
+    camera_roll_offset: 0.0
+    camera_pitch_offset: 0.0
+    camera_yaw_offset: 0.0
+
+    # 云台角符号。正常保持 +1.0；方向不对优先改 imu_angle_bridge 的两个符号，
+    # 不要在这里和那边同时取反，否则会抵消两次。
+    yaw_sign: 1.0
+    pitch_sign: 1.0
+
+
+# -----------------------------------------------------------------------------
+# 内参 + PnP
+# -----------------------------------------------------------------------------
+pnp_solver:
+  ros__parameters:
+    # 相机内参：针孔模型 + plumb_bob 畸变 (k1, k2, p1, p2, k3)。
+    # 必须与采集分辨率（camera.width x camera.height）一一对应，
+    # 换分辨率要按比例重算 fx/fy/cx/cy。
+    camera_info:
+      k: [1793.83053, 0.0, 694.82363,
+          0.0, 1781.51303, 526.81387,
+          0.0, 0.0, 1.0]
+      d: [-0.087236, 0.122546, -0.002607, -0.000544, 0.0]
+
+    # 上面 k 全为 0 时才会退化成订阅这个话题。本工程没有节点发布 /camera_info，
+    # 所以实际生效的只有上面的 k/d。
+    camera_info_topic: /camera_info
+
+    # 输出坐标系：
+    #   camera       —— 相机光学系（armor_tracker 依赖它，正常不要改）
+    #   gimbal_pitch —— 云台俯仰系（rviz / 调试用）
+    #   odom         —— 世界系（rviz / 调试用）
+    # 改成后两者时不要同时喂给 tracker，否则会和 tracker 的 TF 叠加两次。
+    output_frame: camera
+
+    # 装甲板物理尺寸，直接决定 PnP 的尺度：
+    # 宽 2 mm 的误差 ≈ 1.5% 的距离误差，和 fx 的误差是耦合的。
+    armor:
+      small_width: 0.132
+      large_width: 0.223
+      height: 0.057
+
+
+# -----------------------------------------------------------------------------
+# 相机 frame 名（armor_detector 只从本文件读这一项，其余在 detector.yaml）
+# -----------------------------------------------------------------------------
+armor_detector:
+  ros__parameters:
+    frame_id: camera_optical_frame
+
+
+# -----------------------------------------------------------------------------
+# 选板节点用的相机系名（与 publish_tf.camera_frame 保持一致）
+# -----------------------------------------------------------------------------
+choose_Armor:
+  ros__parameters:
+    camera_frame: camera_optical_frame
+    # 单板测试：锁定第一次有效选中的 armor_index，同一目标期间不换板。
+    # 目标丢失、robot id 或 armors_num 改变后自动重新选择。
+    lock_selected_armor: true
+
+
+# -----------------------------------------------------------------------------
+# IMU 安装方向
+# -----------------------------------------------------------------------------
+imu_angle_bridge:
+  ros__parameters:
+    input_topic: /euler_angles
+    output_topic: /gimbal/raw_angle
+    # IMU 绕前后轴反装 180°：yaw、pitch 都要取反。
+    # 换回正装时把两个都改成 +1.0，不需要改代码。
+    yaw_sign: 1.0
+    pitch_sign: -1.0
+
+
+# -----------------------------------------------------------------------------
+# 枪口偏移：相对 gimbal_pitch 原点（与相机外参同一基准点），x前 y左 z上
+# -----------------------------------------------------------------------------
+aim_command:
+  ros__parameters:
+    gimbal_pitch_frame: gimbal_pitch
+    # 新车：枪管轴线过 pitch 轴心且朝正前方 => muzzle_y = muzzle_z = 0，
+    # muzzle_x = pitch轴心到枪口的距离 L ≈ 0.200（估算，待精确量）。
+    # 当前生效：新车枪口值。
+    muzzle_x: 0.200
+    muzzle_y: 0.0
+    muzzle_z: 0.0
+
+    # 旧车值，仅作回滚参考：
+    # muzzle_x: 0.2448
+    # muzzle_y: 0.0
+    # muzzle_z: 0.11635
+
+
+# -----------------------------------------------------------------------------
+# 开火判定用的云台角符号
+# -----------------------------------------------------------------------------
+fire_control:
+  ros__parameters:
+    gimbal_yaw_sign: 1.0
+    gimbal_pitch_sign: 1.0
+
+
+# =============================================================================
+# 改完之后：
+#   colcon build --symlink-install --packages-select bringup
+#   source install/setup.bash
+#   ros2 launch bringup full_system.launch.py
+#
+# 验证外参有没有生效：
+#   ros2 run tf2_ros tf2_echo gimbal_pitch camera_optical_frame
+# =============================================================================

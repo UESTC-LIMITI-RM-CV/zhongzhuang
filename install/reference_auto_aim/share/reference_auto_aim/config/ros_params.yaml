@@ -1,0 +1,19 @@
+# 话题名可修改；这里保留沙盘测试前缀。
+shtech_ros_adapter:
+  ros__parameters:
+    publish_tf: true
+    tf_reference_frame: aim_reference_legacy
+    tf_local_frame: gun_local_rdf
+    tf_camera_frame: camera_optical_frame
+    command_topic: /shtech_test/advv_detection
+    shoot_topic: /shtech_test/shoot
+    status_topic: /shtech_test/detection_sts
+    mcu_topic: /shtech_test/pc_mcu_data
+    robot_topic: /shtech_test/robot_data
+    # 使用 senddata 发布的 MCU 姿态角。
+    use_local_imu: false
+    local_imu_topic: /shtech_test/imu
+    local_imu_timeout_ms: 100.0
+    # 沙盘初始值，尚未实测；部署前按反馈频率和整链路延迟确认。
+    mcu_timeout_ms: 250.0
+    command_timeout_ms: 100.0

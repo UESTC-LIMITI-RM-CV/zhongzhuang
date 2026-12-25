@@ -1,0 +1,1129 @@
+[0.000000] (-) TimerEvent: {}
+[0.000241] (-) JobUnselected: {'identifier': 'aim_solver'}
+[0.000296] (-) JobUnselected: {'identifier': 'armor_detector'}
+[0.000328] (-) JobUnselected: {'identifier': 'armor_tracker'}
+[0.000352] (-) JobUnselected: {'identifier': 'auto_aim_interfaces'}
+[0.000374] (-) JobUnselected: {'identifier': 'bringup'}
+[0.000395] (-) JobUnselected: {'identifier': 'bringup_legacy'}
+[0.000416] (-) JobUnselected: {'identifier': 'rm_auto_aim'}
+[0.000435] (-) JobUnselected: {'identifier': 'sendmsg'}
+[0.000454] (-) JobUnselected: {'identifier': 'shtech_core'}
+[0.000473] (-) JobUnselected: {'identifier': 'transform'}
+[0.000493] (-) JobUnselected: {'identifier': 'vision'}
+[0.000521] (reference_auto_aim) JobQueued: {'identifier': 'reference_auto_aim', 'dependencies': OrderedDict()}
+[0.001275] (reference_auto_aim) JobStarted: {'identifier': 'reference_auto_aim'}
+[0.014892] (reference_auto_aim) JobProgress: {'identifier': 'reference_auto_aim', 'progress': 'cmake'}
+[0.016145] (reference_auto_aim) Command: {'cmd': ['/usr/bin/cmake', '/home/amov/workspace/verison_better/version2/src/reference_auto_aim', '-DINFERENCE_BACKEND=ONNX', '-DUSE_HIKCAM=ON', '-DCMAKE_INSTALL_PREFIX=/home/amov/workspace/verison_better/version2/install/reference_auto_aim'], 'cwd': '/home/amov/workspace/verison_better/version2/build/reference_auto_aim', 'env': OrderedDict({'CODEX_TECTONIC_PATH': '/usr/lib/chatgpt/resources/tectonic/tectonic', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE': '1', 'CODEX_CI': '1', 'USER': 'amov', 'LC_TIME': 'zh_CN.UTF-8', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'Codex Desktop', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'CODEX_SHELL': '1', 'XDG_SESSION_TYPE': 'x11', 'ALLUSERSPROFILE': '/opt/MVS/MVFG', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'LOG_FORMAT': 'json', 'SHLVL': '1', 'CODEX_APP_RUNTIME_GIT_PATH': '/home/amov/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/git', 'LD_LIBRARY_PATH': '/home/amov/workspace/ros2/install/interface/lib:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/onnxruntime_vendor/lib:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:', 'HOME': '/home/amov', 'CHROME_DESKTOP': 'chatgpt.desktop', 'GIT_CONFIG_COUNT': '10', 'DISABLE_AUTO_UPDATE': 'true', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/chatgpt.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'LC_MONETARY': 'zh_CN.UTF-8', 'MANAGERPID': '2441', 'CODEX_APP_TOOLS_PIPE_PATH': '/tmp/codex-app-tools-1000/39766bc7-3b1e-4635-8591-939f05171d03.sock', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3307', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', 'CODEX_MCP_NODE_PATH': '/usr/lib/chatgpt/resources/cua_node/bin/node', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '29418', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/amov/workspace/ros2/install', 'CODEX_PERMISSION_PROFILE': ':danger-full-access', 'CODEX_TOOL_CALL_ID': 'call_00_iDeCTCfQjmyV3YHnIy4l9025', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'ZSH_TMUX_AUTOSTARTED': 'true', 'LOGNAME': 'amov', 'JOURNAL_STREAM': '8:40699', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'RUST_LOG': 'warn', 'USERNAME': 'amov', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'MVCAM_SDK_PATH': '/opt/MVS', 'GIT_CONFIG_VALUE_0': '', 'PATH': '/home/amov/.local/bin:/home/amov/.codex/tmp/arg0-linux/codex-arg0n0GCwS:/home/amov/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/amov/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/lib/chatgpt/resources', 'SESSION_MANAGER': 'local/tegra-ubuntu:@/tmp/.ICE-unix/3262,unix/tegra-ubuntu:/tmp/.ICE-unix/3262', 'CODEX_VERSION': '0.176.0-alpha.10', 'CODEX_SESSION_ID': '01a28066-4d5c-7e30-8605-3a4f9ca9220d', 'INVOCATION_ID': '31205a68377d4dc49ab8f0a13db2ac9a', 'MVCAM_GENICAM_CLPROTOCOL': '/opt/MVS/lib/CLProtocol', 'BROWSER_USE_ACCESS_PIPE_PATH': '/tmp/codex-app-tools-1000/39766bc7-3b1e-4635-8591-939f05171d03.sock', 'GIT_CONFIG_VALUE_1': '!exec /usr/lib/chatgpt/resources/codex git-credential', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GIT_CONFIG_VALUE_2': 'true', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GIT_CONFIG_VALUE_3': 'auto', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'GIT_CONFIG_VALUE_4': 'false', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': '', 'GIT_CONFIG_VALUE_5': '', 'BROWSER_USE_ACCESS_VERIFYING_IDENTITY': 'MCowBQYDK2VwAyEAvXC1mbT9Uxfxjw7TEvWQj1scfGo7sP5H0onqyvT0hPI=', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/amov/workspace/ros2/install/senddata:/home/amov/workspace/ros2/install/quadruped:/home/amov/workspace/ros2/install/interface:/opt/ros/jazzy', 'GIT_CONFIG_VALUE_6': '!exec /usr/lib/chatgpt/resources/codex git-credential', 'BROWSER_USE_ACCESS_EXECUTOR_ID': '["fabbb3d0-8e6c-4052-af7e-110bdfff017f","native-browser-plugin"]', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'GIT_CONFIG_VALUE_7': 'true', 'QT_ACCESSIBILITY': '1', 'GIT_CONFIG_VALUE_8': 'auto', 'GDMSESSION': 'ubuntu', 'GIT_CONFIG_KEY_0': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.helper', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GIT_CONFIG_VALUE_9': 'false', 'GIT_CONFIG_KEY_1': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.helper', 'CODEX_THREAD_ID': '01a28066-4d5c-7e30-8605-3a4f9ca9220d', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'GIT_CONFIG_KEY_2': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.useHttpPath', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY': 'MCowBQYDK2VwAyEAvXC1mbT9Uxfxjw7TEvWQj1scfGo7sP5H0onqyvT0hPI=', 'GIT_CONFIG_KEY_3': 'http.https://chatgpt.com/backend-api/codex/sites/git/.proactiveAuth', 'CODEX_APP_RUNTIME_CLI_PATH': '/usr/lib/chatgpt/resources/codex', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'GIT_CONFIG_KEY_4': 'http.https://chatgpt.com/backend-api/codex/sites/git/.followRedirects', 'PWD': '/home/amov/workspace/verison_better/version2/build/reference_auto_aim', 'LC_ALL': 'C.UTF-8', 'GIT_CONFIG_KEY_5': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.helper', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'ZSH_TMUX_AUTOSTART': 'false', 'CLUTTER_IM_MODULE': 'fcitx', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'GIT_CONFIG_KEY_6': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.helper', 'PYTHONPATH': '/home/amov/workspace/ros2/install/interface/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'GIT_CONFIG_KEY_7': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.useHttpPath', 'LC_NUMERIC': 'zh_CN.UTF-8', 'MVCAM_SDK_VERSION': '', 'LC_PAPER': 'zh_CN.UTF-8', 'GIT_CONFIG_KEY_8': 'http.https://chatgpt-staging.com/backend-api/codex/sites/git/.proactiveAuth', 'COLCON': '1', 'GIT_CONFIG_KEY_9': 'http.https://chatgpt-staging.com/backend-api/codex/sites/git/.followRedirects', 'CMAKE_PREFIX_PATH': '/home/amov/workspace/ros2/install/senddata:/home/amov/workspace/ros2/install/quadruped:/home/amov/workspace/ros2/install/interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'MVCAM_COMMON_RUNENV': '/opt/MVS/lib'}), 'shell': False}
+[0.040914] (reference_auto_aim) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.100819] (-) TimerEvent: {}
+[0.201155] (-) TimerEvent: {}
+[0.301529] (-) TimerEvent: {}
+[0.401876] (-) TimerEvent: {}
+[0.502237] (-) TimerEvent: {}
+[0.533459] (reference_auto_aim) StdoutLine: {'line': b'-- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.602426] (-) TimerEvent: {}
+[0.641079] (reference_auto_aim) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.671583] (reference_auto_aim) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.702590] (-) TimerEvent: {}
+[0.707987] (reference_auto_aim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.751255] (reference_auto_aim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.802790] (-) TimerEvent: {}
+[0.903186] (-) TimerEvent: {}
+[0.918655] (reference_auto_aim) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.926854] (reference_auto_aim) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.003397] (-) TimerEvent: {}
+[1.103885] (-) TimerEvent: {}
+[1.105233] (reference_auto_aim) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[1.147744] (reference_auto_aim) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[1.196581] (reference_auto_aim) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.204053] (-) TimerEvent: {}
+[1.305005] (-) TimerEvent: {}
+[1.349483] (reference_auto_aim) StdoutLine: {'line': b'-- Found interface: 0.0.0 (/home/amov/workspace/ros2/install/interface/share/interface/cmake)\n'}
+[1.405398] (-) TimerEvent: {}
+[1.506038] (-) TimerEvent: {}
+[1.575076] (reference_auto_aim) StdoutLine: {'line': b'-- Configuring done (1.5s)\n'}
+[1.606283] (-) TimerEvent: {}
+[1.644188] (reference_auto_aim) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.660648] (reference_auto_aim) StdoutLine: {'line': b'-- Build files have been written to: /home/amov/workspace/verison_better/version2/build/reference_auto_aim\n'}
+[1.690550] (reference_auto_aim) CommandEnded: {'returncode': 0}
+[1.691747] (reference_auto_aim) JobProgress: {'identifier': 'reference_auto_aim', 'progress': 'build'}
+[1.692804] (reference_auto_aim) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/amov/workspace/verison_better/version2/build/reference_auto_aim', '--', '-j8', '-l8'], 'cwd': '/home/amov/workspace/verison_better/version2/build/reference_auto_aim', 'env': OrderedDict({'CODEX_TECTONIC_PATH': '/usr/lib/chatgpt/resources/tectonic/tectonic', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE': '1', 'CODEX_CI': '1', 'USER': 'amov', 'LC_TIME': 'zh_CN.UTF-8', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'Codex Desktop', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'CODEX_SHELL': '1', 'XDG_SESSION_TYPE': 'x11', 'ALLUSERSPROFILE': '/opt/MVS/MVFG', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'LOG_FORMAT': 'json', 'SHLVL': '1', 'CODEX_APP_RUNTIME_GIT_PATH': '/home/amov/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/git', 'LD_LIBRARY_PATH': '/home/amov/workspace/ros2/install/interface/lib:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/onnxruntime_vendor/lib:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:/opt/MVS/lib/aarch64:', 'HOME': '/home/amov', 'CHROME_DESKTOP': 'chatgpt.desktop', 'GIT_CONFIG_COUNT': '10', 'DISABLE_AUTO_UPDATE': 'true', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/chatgpt.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'LC_MONETARY': 'zh_CN.UTF-8', 'MANAGERPID': '2441', 'CODEX_APP_TOOLS_PIPE_PATH': '/tmp/codex-app-tools-1000/39766bc7-3b1e-4635-8591-939f05171d03.sock', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3307', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', 'CODEX_MCP_NODE_PATH': '/usr/lib/chatgpt/resources/cua_node/bin/node', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '29418', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/amov/workspace/ros2/install', 'CODEX_PERMISSION_PROFILE': ':danger-full-access', 'CODEX_TOOL_CALL_ID': 'call_00_iDeCTCfQjmyV3YHnIy4l9025', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'ZSH_TMUX_AUTOSTARTED': 'true', 'LOGNAME': 'amov', 'JOURNAL_STREAM': '8:40699', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'RUST_LOG': 'warn', 'USERNAME': 'amov', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'MVCAM_SDK_PATH': '/opt/MVS', 'GIT_CONFIG_VALUE_0': '', 'PATH': '/home/amov/.local/bin:/home/amov/.codex/tmp/arg0-linux/codex-arg0n0GCwS:/home/amov/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/amov/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/lib/chatgpt/resources', 'SESSION_MANAGER': 'local/tegra-ubuntu:@/tmp/.ICE-unix/3262,unix/tegra-ubuntu:/tmp/.ICE-unix/3262', 'CODEX_VERSION': '0.176.0-alpha.10', 'CODEX_SESSION_ID': '01a28066-4d5c-7e30-8605-3a4f9ca9220d', 'INVOCATION_ID': '31205a68377d4dc49ab8f0a13db2ac9a', 'MVCAM_GENICAM_CLPROTOCOL': '/opt/MVS/lib/CLProtocol', 'BROWSER_USE_ACCESS_PIPE_PATH': '/tmp/codex-app-tools-1000/39766bc7-3b1e-4635-8591-939f05171d03.sock', 'GIT_CONFIG_VALUE_1': '!exec /usr/lib/chatgpt/resources/codex git-credential', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GIT_CONFIG_VALUE_2': 'true', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GIT_CONFIG_VALUE_3': 'auto', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'GIT_CONFIG_VALUE_4': 'false', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': '', 'GIT_CONFIG_VALUE_5': '', 'BROWSER_USE_ACCESS_VERIFYING_IDENTITY': 'MCowBQYDK2VwAyEAvXC1mbT9Uxfxjw7TEvWQj1scfGo7sP5H0onqyvT0hPI=', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/amov/workspace/ros2/install/senddata:/home/amov/workspace/ros2/install/quadruped:/home/amov/workspace/ros2/install/interface:/opt/ros/jazzy', 'GIT_CONFIG_VALUE_6': '!exec /usr/lib/chatgpt/resources/codex git-credential', 'BROWSER_USE_ACCESS_EXECUTOR_ID': '["fabbb3d0-8e6c-4052-af7e-110bdfff017f","native-browser-plugin"]', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'GIT_CONFIG_VALUE_7': 'true', 'QT_ACCESSIBILITY': '1', 'GIT_CONFIG_VALUE_8': 'auto', 'GDMSESSION': 'ubuntu', 'GIT_CONFIG_KEY_0': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.helper', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GIT_CONFIG_VALUE_9': 'false', 'GIT_CONFIG_KEY_1': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.helper', 'CODEX_THREAD_ID': '01a28066-4d5c-7e30-8605-3a4f9ca9220d', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'GIT_CONFIG_KEY_2': 'credential.https://chatgpt.com/backend-api/codex/sites/git/.useHttpPath', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY': 'MCowBQYDK2VwAyEAvXC1mbT9Uxfxjw7TEvWQj1scfGo7sP5H0onqyvT0hPI=', 'GIT_CONFIG_KEY_3': 'http.https://chatgpt.com/backend-api/codex/sites/git/.proactiveAuth', 'CODEX_APP_RUNTIME_CLI_PATH': '/usr/lib/chatgpt/resources/codex', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'GIT_CONFIG_KEY_4': 'http.https://chatgpt.com/backend-api/codex/sites/git/.followRedirects', 'PWD': '/home/amov/workspace/verison_better/version2/build/reference_auto_aim', 'LC_ALL': 'C.UTF-8', 'GIT_CONFIG_KEY_5': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.helper', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'ZSH_TMUX_AUTOSTART': 'false', 'CLUTTER_IM_MODULE': 'fcitx', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'GIT_CONFIG_KEY_6': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.helper', 'PYTHONPATH': '/home/amov/workspace/ros2/install/interface/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'GIT_CONFIG_KEY_7': 'credential.https://chatgpt-staging.com/backend-api/codex/sites/git/.useHttpPath', 'LC_NUMERIC': 'zh_CN.UTF-8', 'MVCAM_SDK_VERSION': '', 'LC_PAPER': 'zh_CN.UTF-8', 'GIT_CONFIG_KEY_8': 'http.https://chatgpt-staging.com/backend-api/codex/sites/git/.proactiveAuth', 'COLCON': '1', 'GIT_CONFIG_KEY_9': 'http.https://chatgpt-staging.com/backend-api/codex/sites/git/.followRedirects', 'CMAKE_PREFIX_PATH': '/home/amov/workspace/ros2/install/senddata:/home/amov/workspace/ros2/install/quadruped:/home/amov/workspace/ros2/install/interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'MVCAM_COMMON_RUNENV': '/opt/MVS/lib'}), 'shell': False}
+[1.706437] (-) TimerEvent: {}
+[1.806802] (-) TimerEvent: {}
+[1.808452] (reference_auto_aim) StdoutLine: {'line': b'[  6%] Building CXX object src/mathutils/CMakeFiles/mathutils.dir/CoordTransformer.cpp.o\n'}
+[1.808865] (reference_auto_aim) StdoutLine: {'line': b'[  6%] Building CXX object src/detect/CMakeFiles/detect.dir/preprocess_submodule.cpp.o\n'}
+[1.817739] (reference_auto_aim) StdoutLine: {'line': b'[ 10%] Building CXX object src/communication/CMakeFiles/communication.dir/ros2/ros_topic_driver.cpp.o\n'}
+[1.818212] (reference_auto_aim) StdoutLine: {'line': b'[ 13%] Building CXX object src/planner/tinympc/CMakeFiles/tinympcstatic.dir/admm.cpp.o\n'}
+[1.829830] (reference_auto_aim) StdoutLine: {'line': b'[ 24%] Building CXX object src/common/CMakeFiles/common.dir/log/log.cpp.o\n'}
+[1.830272] (reference_auto_aim) StdoutLine: {'line': b'[ 24%] Building CXX object src/entrystage/CMakeFiles/entrystage.dir/entryStage_submodule.cpp.o\n'}
+[1.830406] (reference_auto_aim) StdoutLine: {'line': b'[ 24%] Building CXX object src/sensor/CMakeFiles/sensor.dir/sensor_submodule.cpp.o\n'}
+[1.843762] (reference_auto_aim) StdoutLine: {'line': b'[ 27%] Building CXX object src/timedserial/CMakeFiles/timedserial.dir/timed_serial.cpp.o\n'}
+[1.909869] (-) TimerEvent: {}
+[2.013373] (-) TimerEvent: {}
+[2.113742] (-) TimerEvent: {}
+[2.214104] (-) TimerEvent: {}
+[2.314474] (-) TimerEvent: {}
+[2.415316] (-) TimerEvent: {}
+[2.517581] (-) TimerEvent: {}
+[2.618518] (-) TimerEvent: {}
+[2.718939] (-) TimerEvent: {}
+[2.825245] (-) TimerEvent: {}
+[2.926681] (-) TimerEvent: {}
+[3.027102] (-) TimerEvent: {}
+[3.127498] (-) TimerEvent: {}
+[3.228471] (-) TimerEvent: {}
+[3.330239] (-) TimerEvent: {}
+[3.430623] (-) TimerEvent: {}
+[3.531006] (-) TimerEvent: {}
+[3.631368] (-) TimerEvent: {}
+[3.733795] (-) TimerEvent: {}
+[3.834169] (-) TimerEvent: {}
+[3.934559] (-) TimerEvent: {}
+[4.035017] (-) TimerEvent: {}
+[4.135448] (-) TimerEvent: {}
+[4.236088] (-) TimerEvent: {}
+[4.337748] (-) TimerEvent: {}
+[4.438129] (-) TimerEvent: {}
+[4.538504] (-) TimerEvent: {}
+[4.642571] (-) TimerEvent: {}
+[4.743434] (-) TimerEvent: {}
+[4.845320] (-) TimerEvent: {}
+[4.946341] (-) TimerEvent: {}
+[5.048077] (-) TimerEvent: {}
+[5.148509] (-) TimerEvent: {}
+[5.252808] (-) TimerEvent: {}
+[5.353584] (-) TimerEvent: {}
+[5.444313] (reference_auto_aim) StdoutLine: {'line': b'[ 31%] Building CXX object src/common/CMakeFiles/common.dir/timer/timer.cpp.o\n'}
+[5.453762] (-) TimerEvent: {}
+[5.554137] (-) TimerEvent: {}
+[5.654551] (-) TimerEvent: {}
+[5.756784] (-) TimerEvent: {}
+[5.857264] (-) TimerEvent: {}
+[5.961379] (-) TimerEvent: {}
+[6.062601] (-) TimerEvent: {}
+[6.163008] (-) TimerEvent: {}
+[6.263419] (-) TimerEvent: {}
+[6.363820] (-) TimerEvent: {}
+[6.464235] (-) TimerEvent: {}
+[6.564641] (-) TimerEvent: {}
+[6.669384] (-) TimerEvent: {}
+[6.769811] (-) TimerEvent: {}
+[6.870191] (-) TimerEvent: {}
+[6.970623] (-) TimerEvent: {}
+[7.071024] (-) TimerEvent: {}
+[7.171400] (-) TimerEvent: {}
+[7.175584] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/planner/tinympc/admm.cpp: In function \xe2\x80\x98tinyVector project_soc(tinyVector, float)\xe2\x80\x99:\n'}
+[7.176093] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/planner/tinympc/admm.cpp:40:42: warning: \xe2\x80\x98Eigen::placeholders::last\xe2\x80\x99 is deprecated [-Wdeprecated-declarations]\n'}
+[7.176247] (reference_auto_aim) StderrLine: {'line': b'   40 |     tinytype u0 = s(Eigen::placeholders::last) * mu;\n'}
+[7.176368] (reference_auto_aim) StderrLine: {'line': b'      |                                          ^~~~\n'}
+[7.177368] (reference_auto_aim) StderrLine: {'line': b'In file included from /usr/include/eigen3/Eigen/Core:265,\n'}
+[7.177547] (reference_auto_aim) StderrLine: {'line': b'                 from /usr/include/eigen3/Eigen/Dense:1,\n'}
+[7.177665] (reference_auto_aim) StderrLine: {'line': b'                 from /usr/include/eigen3/Eigen/Eigen:1,\n'}
+[7.177775] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/planner/tinympc/types.hpp:3,\n'}
+[7.177913] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/planner/tinympc/admm.hpp:3,\n'}
+[7.178023] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/planner/tinympc/admm.cpp:3:\n'}
+[7.178123] (reference_auto_aim) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/util/IndexedViewHelper.h:180:40: note: declared here\n'}
+[7.178223] (reference_auto_aim) StderrLine: {'line': b'  180 |   EIGEN_DEPRECATED static const last_t last = Eigen::last;   // PLEASE use Eigen::last   instead of Eigen::placeholders::last\n'}
+[7.178323] (reference_auto_aim) StderrLine: {'line': b'      |                                        ^~~~\n'}
+[7.273368] (-) TimerEvent: {}
+[7.373750] (-) TimerEvent: {}
+[7.474131] (-) TimerEvent: {}
+[7.577377] (-) TimerEvent: {}
+[7.677762] (-) TimerEvent: {}
+[7.781419] (-) TimerEvent: {}
+[7.882822] (-) TimerEvent: {}
+[7.983196] (-) TimerEvent: {}
+[8.083576] (-) TimerEvent: {}
+[8.183955] (-) TimerEvent: {}
+[8.284328] (-) TimerEvent: {}
+[8.384761] (-) TimerEvent: {}
+[8.485158] (-) TimerEvent: {}
+[8.589045] (-) TimerEvent: {}
+[8.689742] (-) TimerEvent: {}
+[8.791901] (-) TimerEvent: {}
+[8.892397] (-) TimerEvent: {}
+[8.953705] (reference_auto_aim) StderrLine: {'line': b'In file included from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/common.hpp:8,\n'}
+[8.954147] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/timedserial/serial_interface.hpp:8,\n'}
+[8.954557] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/timedserial/timed_serial.hpp:10,\n'}
+[8.954791] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/timedserial/timed_serial.cpp:6:\n'}
+[8.954926] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:215:14: error: \xe2\x80\x98queue\xe2\x80\x99 in namespace \xe2\x80\x98std\xe2\x80\x99 does not name a template type\n'}
+[8.955052] (reference_auto_aim) StderrLine: {'line': b'  215 |         std::queue<std::shared_ptr<T> > ptr_queue;\n'}
+[8.955163] (reference_auto_aim) StderrLine: {'line': b'      |              ^~~~~\n'}
+[8.955268] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:27:1: note: \xe2\x80\x98std::queue\xe2\x80\x99 is defined in header \xe2\x80\x98<queue>\xe2\x80\x99; did you forget to \xe2\x80\x98#include <queue>\xe2\x80\x99?\n'}
+[8.955454] (reference_auto_aim) StderrLine: {'line': b'   26 | #include "log/log.hpp"\n'}
+[8.955555] (reference_auto_aim) StderrLine: {'line': b'  +++ |+#include <queue>\n'}
+[8.955650] (reference_auto_aim) StderrLine: {'line': b'   27 | \n'}
+[8.992694] (-) TimerEvent: {}
+[9.013726] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[9.014153] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:110:24: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[9.014289] (reference_auto_aim) StderrLine: {'line': b'  110 |                 while (ptr_queue.empty() && employee->isalive())\n'}
+[9.014399] (reference_auto_aim) StderrLine: {'line': b'      |                        ^~~~~~~~~\n'}
+[9.014497] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:110:53: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.014600] (reference_auto_aim) StderrLine: {'line': b'  110 |                 while (ptr_queue.empty() && employee->isalive())\n'}
+[9.014695] (reference_auto_aim) StderrLine: {'line': b'      |                                                     ^~\n'}
+[9.014788] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.014883] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[9.014977] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[9.015067] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:114:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.015160] (reference_auto_aim) StderrLine: {'line': b'  114 |                 if (!employee->isalive())\n'}
+[9.015254] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[9.015346] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.015439] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[9.015530] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[9.061670] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:122:24: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[9.062105] (reference_auto_aim) StderrLine: {'line': b'  122 |                 while (ptr_queue.empty())\n'}
+[9.062232] (reference_auto_aim) StderrLine: {'line': b'      |                        ^~~~~~~~~\n'}
+[9.092865] (-) TimerEvent: {}
+[9.105159] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:128:22: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[9.105658] (reference_auto_aim) StderrLine: {'line': b'  128 |             auto p = ptr_queue.front();\n'}
+[9.105795] (reference_auto_aim) StderrLine: {'line': b'      |                      ^~~~~~~~~\n'}
+[9.137226] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[9.137974] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:145:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[9.138120] (reference_auto_aim) StderrLine: {'line': b'  145 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[9.138235] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[9.138338] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:145:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.138441] (reference_auto_aim) StderrLine: {'line': b'  145 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[9.138537] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[9.138631] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.138727] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[9.138821] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[9.138910] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:149:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.139002] (reference_auto_aim) StderrLine: {'line': b'  149 |                 if (!employee->isalive())\n'}
+[9.139095] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[9.139755] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.139889] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[9.139989] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[9.192305] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:156:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[9.192808] (reference_auto_aim) StderrLine: {'line': b'  156 |                 while (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[9.192936] (-) TimerEvent: {}
+[9.192964] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[9.232396] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:162:34: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[9.232901] (reference_auto_aim) StderrLine: {'line': b'  162 |             if (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[9.233035] (reference_auto_aim) StderrLine: {'line': b'      |                                  ^~~~~~~~~\n'}
+[9.273903] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:167:13: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[9.274343] (reference_auto_aim) StderrLine: {'line': b'  167 |             ptr_queue.push(std::move(p));\n'}
+[9.274479] (reference_auto_aim) StderrLine: {'line': b'      |             ^~~~~~~~~\n'}
+[9.297385] (-) TimerEvent: {}
+[9.317528] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[9.318049] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:183:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[9.318201] (reference_auto_aim) StderrLine: {'line': b'  183 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[9.318315] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[9.318420] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:183:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.318525] (reference_auto_aim) StderrLine: {'line': b'  183 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[9.318627] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[9.318724] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.318820] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[9.318914] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[9.319247] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:187:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.319381] (reference_auto_aim) StderrLine: {'line': b'  187 |                 if (!employee->isalive())\n'}
+[9.319484] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[9.319581] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.319677] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[9.319771] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[9.365427] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:194:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[9.366010] (reference_auto_aim) StderrLine: {'line': b'  194 |                 while (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[9.366159] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[9.398349] (-) TimerEvent: {}
+[9.405509] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:200:34: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[9.405961] (reference_auto_aim) StderrLine: {'line': b'  200 |             if (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[9.406091] (reference_auto_aim) StderrLine: {'line': b'      |                                  ^~~~~~~~~\n'}
+[9.450959] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:205:13: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[9.451412] (reference_auto_aim) StderrLine: {'line': b'  205 |             ptr_queue.push(p);\n'}
+[9.451581] (reference_auto_aim) StderrLine: {'line': b'      |             ^~~~~~~~~\n'}
+[9.452279] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[9.452524] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:249:47: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.452696] (reference_auto_aim) StderrLine: {'line': b'  249 |                 while (!data_ready && employee->isalive())\n'}
+[9.452799] (reference_auto_aim) StderrLine: {'line': b'      |                                               ^~\n'}
+[9.452896] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.452994] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[9.453090] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[9.453186] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:253:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.453337] (reference_auto_aim) StderrLine: {'line': b'  253 |                 if (!employee->isalive())\n'}
+[9.453439] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[9.453532] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.453627] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[9.453719] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[9.453813] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[9.453946] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:284:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.454045] (reference_auto_aim) StderrLine: {'line': b'  284 |                 while (!ready_to_get && employee->isalive())\n'}
+[9.454139] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[9.454232] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.454324] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[9.454413] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[9.454507] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:288:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.454600] (reference_auto_aim) StderrLine: {'line': b'  288 |                 if (!employee->isalive())\n'}
+[9.457698] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[9.457903] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.458026] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[9.458132] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[9.458230] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[9.458331] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:318:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.458479] (reference_auto_aim) StderrLine: {'line': b'  318 |                 while (!ready_to_get && employee->isalive())\n'}
+[9.458574] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[9.458979] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.459151] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[9.459260] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[9.459360] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:322:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.459457] (reference_auto_aim) StderrLine: {'line': b'  322 |                 if (!employee->isalive())\n'}
+[9.459571] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[9.459664] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[9.459757] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[9.459847] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[9.482932] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:\n'}
+[9.483391] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:387:22: warning: \xe2\x80\x98virtual void pipeline::BasicTask::operator()()\xe2\x80\x99 was hidden [-Woverloaded-virtual=]\n'}
+[9.483538] (reference_auto_aim) StderrLine: {'line': b'  387 |         virtual void operator()()\n'}
+[9.483651] (reference_auto_aim) StderrLine: {'line': b'      |                      ^~~~~~~~\n'}
+[9.483753] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:606:14: note:   by \xe2\x80\x98pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)\xe2\x80\x99\n'}
+[9.483857] (reference_auto_aim) StderrLine: {'line': b'  606 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)\n'}
+[9.483955] (reference_auto_aim) StderrLine: {'line': b'      |              ^~~~~~~~\n'}
+[9.498537] (-) TimerEvent: {}
+[9.596949] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/timedserial/timed_serial.cpp: In member function \xe2\x80\x98bool hardware::TimedSerial::read_latest_command_and_attitude()\xe2\x80\x99:\n'}
+[9.597436] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/timedserial/timed_serial.cpp:156:30: warning: comparison of integer expressions of different signedness: \xe2\x80\x98int64_t\xe2\x80\x99 {aka \xe2\x80\x98long int\xe2\x80\x99} and \xe2\x80\x98long unsigned int\xe2\x80\x99 [-Wsign-compare]\n'}
+[9.597590] (reference_auto_aim) StderrLine: {'line': b'  156 |         if (expectedIndexOne >= CMDARRAYLENGTH - 1)\n'}
+[9.597703] (reference_auto_aim) StderrLine: {'line': b'      |             ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~\n'}
+[9.598667] (-) TimerEvent: {}
+[9.701608] (-) TimerEvent: {}
+[9.804566] (-) TimerEvent: {}
+[9.818346] (reference_auto_aim) StdoutLine: {'line': b'[ 34%] Building CXX object src/common/CMakeFiles/common.dir/cmd_parser/cmd_parser.cpp.o\n'}
+[9.904758] (-) TimerEvent: {}
+[10.005234] (-) TimerEvent: {}
+[10.109362] (-) TimerEvent: {}
+[10.209739] (-) TimerEvent: {}
+[10.310156] (-) TimerEvent: {}
+[10.410520] (-) TimerEvent: {}
+[10.508830] (reference_auto_aim) StderrLine: {'line': b'In file included from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/common.hpp:8,\n'}
+[10.509309] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/mathutils/CoordTransformer.hpp:18,\n'}
+[10.509461] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/mathutils/CoordTransformer.cpp:8:\n'}
+[10.509575] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:215:14: error: \xe2\x80\x98queue\xe2\x80\x99 in namespace \xe2\x80\x98std\xe2\x80\x99 does not name a template type\n'}
+[10.509686] (reference_auto_aim) StderrLine: {'line': b'  215 |         std::queue<std::shared_ptr<T> > ptr_queue;\n'}
+[10.509825] (reference_auto_aim) StderrLine: {'line': b'      |              ^~~~~\n'}
+[10.510645] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:27:1: note: \xe2\x80\x98std::queue\xe2\x80\x99 is defined in header \xe2\x80\x98<queue>\xe2\x80\x99; did you forget to \xe2\x80\x98#include <queue>\xe2\x80\x99?\n'}
+[10.510842] (-) TimerEvent: {}
+[10.510871] (reference_auto_aim) StderrLine: {'line': b'   26 | #include "log/log.hpp"\n'}
+[10.510985] (reference_auto_aim) StderrLine: {'line': b'  +++ |+#include <queue>\n'}
+[10.511089] (reference_auto_aim) StderrLine: {'line': b'   27 | \n'}
+[10.603140] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[10.603625] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:110:24: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.603759] (reference_auto_aim) StderrLine: {'line': b'  110 |                 while (ptr_queue.empty() && employee->isalive())\n'}
+[10.603869] (reference_auto_aim) StderrLine: {'line': b'      |                        ^~~~~~~~~\n'}
+[10.603971] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:110:53: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.604073] (reference_auto_aim) StderrLine: {'line': b'  110 |                 while (ptr_queue.empty() && employee->isalive())\n'}
+[10.604169] (reference_auto_aim) StderrLine: {'line': b'      |                                                     ^~\n'}
+[10.604266] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.604401] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[10.604501] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[10.604593] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:114:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.604685] (reference_auto_aim) StderrLine: {'line': b'  114 |                 if (!employee->isalive())\n'}
+[10.604776] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[10.604865] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.604960] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[10.605096] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[10.614110] (-) TimerEvent: {}
+[10.617945] (reference_auto_aim) StderrLine: {'line': b'In file included from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/common.hpp:8,\n'}
+[10.618406] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/sensor/sensor_submodule.hpp:13,\n'}
+[10.618599] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/sensor/sensor_submodule.cpp:6:\n'}
+[10.618721] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:215:14: error: \xe2\x80\x98queue\xe2\x80\x99 in namespace \xe2\x80\x98std\xe2\x80\x99 does not name a template type\n'}
+[10.618837] (reference_auto_aim) StderrLine: {'line': b'  215 |         std::queue<std::shared_ptr<T> > ptr_queue;\n'}
+[10.618941] (reference_auto_aim) StderrLine: {'line': b'      |              ^~~~~\n'}
+[10.623817] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:27:1: note: \xe2\x80\x98std::queue\xe2\x80\x99 is defined in header \xe2\x80\x98<queue>\xe2\x80\x99; did you forget to \xe2\x80\x98#include <queue>\xe2\x80\x99?\n'}
+[10.624235] (reference_auto_aim) StderrLine: {'line': b'   26 | #include "log/log.hpp"\n'}
+[10.624362] (reference_auto_aim) StderrLine: {'line': b'  +++ |+#include <queue>\n'}
+[10.624467] (reference_auto_aim) StderrLine: {'line': b'   27 | \n'}
+[10.656237] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[10.656667] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:110:24: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.656795] (reference_auto_aim) StderrLine: {'line': b'  110 |                 while (ptr_queue.empty() && employee->isalive())\n'}
+[10.656905] (reference_auto_aim) StderrLine: {'line': b'      |                        ^~~~~~~~~\n'}
+[10.657346] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:110:53: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.657529] (reference_auto_aim) StderrLine: {'line': b'  110 |                 while (ptr_queue.empty() && employee->isalive())\n'}
+[10.657640] (reference_auto_aim) StderrLine: {'line': b'      |                                                     ^~\n'}
+[10.657973] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.658112] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[10.658219] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[10.658707] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:114:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.658865] (reference_auto_aim) StderrLine: {'line': b'  114 |                 if (!employee->isalive())\n'}
+[10.658974] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[10.659273] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.659475] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[10.659582] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[10.696008] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:122:24: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.696424] (reference_auto_aim) StderrLine: {'line': b'  122 |                 while (ptr_queue.empty())\n'}
+[10.696556] (reference_auto_aim) StderrLine: {'line': b'      |                        ^~~~~~~~~\n'}
+[10.701332] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:122:24: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.701795] (reference_auto_aim) StderrLine: {'line': b'  122 |                 while (ptr_queue.empty())\n'}
+[10.701917] (reference_auto_aim) StderrLine: {'line': b'      |                        ^~~~~~~~~\n'}
+[10.714350] (-) TimerEvent: {}
+[10.741553] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:128:22: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.742048] (reference_auto_aim) StderrLine: {'line': b'  128 |             auto p = ptr_queue.front();\n'}
+[10.742203] (reference_auto_aim) StderrLine: {'line': b'      |                      ^~~~~~~~~\n'}
+[10.769440] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[10.769923] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:145:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.770087] (reference_auto_aim) StderrLine: {'line': b'  145 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[10.770208] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[10.770318] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:145:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.770423] (reference_auto_aim) StderrLine: {'line': b'  145 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[10.770520] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[10.770613] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.770708] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[10.770804] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[10.770896] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:149:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.771032] (reference_auto_aim) StderrLine: {'line': b'  149 |                 if (!employee->isalive())\n'}
+[10.771124] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[10.771215] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.771310] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[10.771403] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[10.808085] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:156:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.808536] (reference_auto_aim) StderrLine: {'line': b'  156 |                 while (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[10.808694] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[10.818066] (-) TimerEvent: {}
+[10.820089] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:128:22: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.820580] (reference_auto_aim) StderrLine: {'line': b'  128 |             auto p = ptr_queue.front();\n'}
+[10.820729] (reference_auto_aim) StderrLine: {'line': b'      |                      ^~~~~~~~~\n'}
+[10.871416] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:162:34: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.871849] (reference_auto_aim) StderrLine: {'line': b'  162 |             if (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[10.871977] (reference_auto_aim) StderrLine: {'line': b'      |                                  ^~~~~~~~~\n'}
+[10.918598] (-) TimerEvent: {}
+[10.919269] (reference_auto_aim) StderrLine: {'line': b'In file included from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/common.hpp:8,\n'}
+[10.919637] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/entrystage/entryStage_submodule.hpp:9,\n'}
+[10.919763] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/entrystage/entryStage_submodule.cpp:5:\n'}
+[10.919870] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:215:14: error: \xe2\x80\x98queue\xe2\x80\x99 in namespace \xe2\x80\x98std\xe2\x80\x99 does not name a template type\n'}
+[10.919976] (reference_auto_aim) StderrLine: {'line': b'  215 |         std::queue<std::shared_ptr<T> > ptr_queue;\n'}
+[10.920073] (reference_auto_aim) StderrLine: {'line': b'      |              ^~~~~\n'}
+[10.923069] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:27:1: note: \xe2\x80\x98std::queue\xe2\x80\x99 is defined in header \xe2\x80\x98<queue>\xe2\x80\x99; did you forget to \xe2\x80\x98#include <queue>\xe2\x80\x99?\n'}
+[10.923720] (reference_auto_aim) StderrLine: {'line': b'   26 | #include "log/log.hpp"\n'}
+[10.923852] (reference_auto_aim) StderrLine: {'line': b'  +++ |+#include <queue>\n'}
+[10.926033] (reference_auto_aim) StderrLine: {'line': b'   27 | \n'}
+[10.927793] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:167:13: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.928141] (reference_auto_aim) StderrLine: {'line': b'  167 |             ptr_queue.push(std::move(p));\n'}
+[10.928257] (reference_auto_aim) StderrLine: {'line': b'      |             ^~~~~~~~~\n'}
+[10.949648] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[10.951436] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:145:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.951624] (reference_auto_aim) StderrLine: {'line': b'  145 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[10.951760] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[10.951867] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:145:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.952039] (reference_auto_aim) StderrLine: {'line': b'  145 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[10.952167] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[10.952273] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.952375] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[10.952470] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[10.952561] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:149:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.952652] (reference_auto_aim) StderrLine: {'line': b'  149 |                 if (!employee->isalive())\n'}
+[10.952743] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[10.952833] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.952925] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[10.953015] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[10.966157] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[10.967274] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:110:24: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.968590] (reference_auto_aim) StderrLine: {'line': b'  110 |                 while (ptr_queue.empty() && employee->isalive())\n'}
+[10.968799] (reference_auto_aim) StderrLine: {'line': b'      |                        ^~~~~~~~~\n'}
+[10.968914] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:110:53: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.969022] (reference_auto_aim) StderrLine: {'line': b'  110 |                 while (ptr_queue.empty() && employee->isalive())\n'}
+[10.969119] (reference_auto_aim) StderrLine: {'line': b'      |                                                     ^~\n'}
+[10.969266] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.970752] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[10.970895] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[10.971000] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:114:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.971105] (reference_auto_aim) StderrLine: {'line': b'  114 |                 if (!employee->isalive())\n'}
+[10.971263] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[10.971362] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.971462] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[10.972858] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[10.977778] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[10.978945] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:183:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.979096] (reference_auto_aim) StderrLine: {'line': b'  183 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[10.980537] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[10.980985] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:183:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.981127] (reference_auto_aim) StderrLine: {'line': b'  183 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[10.981268] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[10.981508] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.981624] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[10.981727] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[10.981822] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:187:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.981920] (reference_auto_aim) StderrLine: {'line': b'  187 |                 if (!employee->isalive())\n'}
+[10.982014] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[10.982105] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[10.982198] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[10.982289] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[10.999222] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:156:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[10.999732] (reference_auto_aim) StderrLine: {'line': b'  156 |                 while (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[10.999872] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[11.001231] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:122:24: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.001582] (reference_auto_aim) StderrLine: {'line': b'  122 |                 while (ptr_queue.empty())\n'}
+[11.001699] (reference_auto_aim) StderrLine: {'line': b'      |                        ^~~~~~~~~\n'}
+[11.014312] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:194:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.014792] (reference_auto_aim) StderrLine: {'line': b'  194 |                 while (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[11.014920] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[11.019688] (-) TimerEvent: {}
+[11.042431] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:162:34: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.042968] (reference_auto_aim) StderrLine: {'line': b'  162 |             if (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[11.043101] (reference_auto_aim) StderrLine: {'line': b'      |                                  ^~~~~~~~~\n'}
+[11.057399] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:200:34: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.057883] (reference_auto_aim) StderrLine: {'line': b'  200 |             if (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[11.058009] (reference_auto_aim) StderrLine: {'line': b'      |                                  ^~~~~~~~~\n'}
+[11.068618] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:128:22: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.069060] (reference_auto_aim) StderrLine: {'line': b'  128 |             auto p = ptr_queue.front();\n'}
+[11.069184] (reference_auto_aim) StderrLine: {'line': b'      |                      ^~~~~~~~~\n'}
+[11.085896] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:167:13: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.086387] (reference_auto_aim) StderrLine: {'line': b'  167 |             ptr_queue.push(std::move(p));\n'}
+[11.086517] (reference_auto_aim) StderrLine: {'line': b'      |             ^~~~~~~~~\n'}
+[11.095937] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:205:13: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.096438] (reference_auto_aim) StderrLine: {'line': b'  205 |             ptr_queue.push(p);\n'}
+[11.096723] (reference_auto_aim) StderrLine: {'line': b'      |             ^~~~~~~~~\n'}
+[11.096844] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.096956] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:249:47: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.097062] (reference_auto_aim) StderrLine: {'line': b'  249 |                 while (!data_ready && employee->isalive())\n'}
+[11.097161] (reference_auto_aim) StderrLine: {'line': b'      |                                               ^~\n'}
+[11.097299] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.097402] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.097495] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.097585] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:253:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.099019] (reference_auto_aim) StderrLine: {'line': b'  253 |                 if (!employee->isalive())\n'}
+[11.099178] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.099283] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.099384] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.099476] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.099565] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.099679] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:284:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.099775] (reference_auto_aim) StderrLine: {'line': b'  284 |                 while (!ready_to_get && employee->isalive())\n'}
+[11.101134] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[11.102221] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.102355] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.102457] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.102553] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:288:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.102653] (reference_auto_aim) StderrLine: {'line': b'  288 |                 if (!employee->isalive())\n'}
+[11.102750] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.102846] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.102942] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.103034] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.104378] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.104514] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:318:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.104619] (reference_auto_aim) StderrLine: {'line': b'  318 |                 while (!ready_to_get && employee->isalive())\n'}
+[11.104717] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[11.104811] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.104908] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.105004] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.105096] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:322:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.106609] (reference_auto_aim) StderrLine: {'line': b'  322 |                 if (!employee->isalive())\n'}
+[11.106759] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.106904] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.107006] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.107101] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.115203] (reference_auto_aim) StderrLine: {'line': b'In file included from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/common.hpp:8,\n'}
+[11.115664] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/detect/preprocess_submodule.hpp:10,\n'}
+[11.115808] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/detect/preprocess_submodule.cpp:6:\n'}
+[11.115917] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:215:14: error: \xe2\x80\x98queue\xe2\x80\x99 in namespace \xe2\x80\x98std\xe2\x80\x99 does not name a template type\n'}
+[11.116030] (reference_auto_aim) StderrLine: {'line': b'  215 |         std::queue<std::shared_ptr<T> > ptr_queue;\n'}
+[11.116131] (reference_auto_aim) StderrLine: {'line': b'      |              ^~~~~\n'}
+[11.118015] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:27:1: note: \xe2\x80\x98std::queue\xe2\x80\x99 is defined in header \xe2\x80\x98<queue>\xe2\x80\x99; did you forget to \xe2\x80\x98#include <queue>\xe2\x80\x99?\n'}
+[11.119761] (-) TimerEvent: {}
+[11.119827] (reference_auto_aim) StderrLine: {'line': b'   26 | #include "log/log.hpp"\n'}
+[11.119979] (reference_auto_aim) StderrLine: {'line': b'  +++ |+#include <queue>\n'}
+[11.120085] (reference_auto_aim) StderrLine: {'line': b'   27 | \n'}
+[11.130709] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:\n'}
+[11.131196] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:387:22: warning: \xe2\x80\x98virtual void pipeline::BasicTask::operator()()\xe2\x80\x99 was hidden [-Woverloaded-virtual=]\n'}
+[11.131361] (reference_auto_aim) StderrLine: {'line': b'  387 |         virtual void operator()()\n'}
+[11.132447] (reference_auto_aim) StderrLine: {'line': b'      |                      ^~~~~~~~\n'}
+[11.132686] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:606:14: note:   by \xe2\x80\x98pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)\xe2\x80\x99\n'}
+[11.132814] (reference_auto_aim) StderrLine: {'line': b'  606 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)\n'}
+[11.132920] (reference_auto_aim) StderrLine: {'line': b'      |              ^~~~~~~~\n'}
+[11.133016] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.133117] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:145:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.136535] (reference_auto_aim) StderrLine: {'line': b'  145 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[11.136791] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[11.136904] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:145:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.137013] (reference_auto_aim) StderrLine: {'line': b'  145 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[11.138390] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[11.138793] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.138924] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.139026] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.139124] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:149:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.139224] (reference_auto_aim) StderrLine: {'line': b'  149 |                 if (!employee->isalive())\n'}
+[11.139317] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.140766] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.140893] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.140997] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.149834] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.151466] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:183:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.151780] (reference_auto_aim) StderrLine: {'line': b'  183 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[11.151904] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[11.152007] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:183:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.152110] (reference_auto_aim) StderrLine: {'line': b'  183 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[11.152264] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[11.152363] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.153778] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.153951] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.154056] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:187:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.154157] (reference_auto_aim) StderrLine: {'line': b'  187 |                 if (!employee->isalive())\n'}
+[11.154297] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.154392] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.154489] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.154580] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.181258] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.181779] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:110:24: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.181918] (reference_auto_aim) StderrLine: {'line': b'  110 |                 while (ptr_queue.empty() && employee->isalive())\n'}
+[11.183387] (reference_auto_aim) StderrLine: {'line': b'      |                        ^~~~~~~~~\n'}
+[11.183548] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:110:53: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.183663] (reference_auto_aim) StderrLine: {'line': b'  110 |                 while (ptr_queue.empty() && employee->isalive())\n'}
+[11.183764] (reference_auto_aim) StderrLine: {'line': b'      |                                                     ^~\n'}
+[11.183860] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.183958] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.184052] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.184843] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:114:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.185016] (reference_auto_aim) StderrLine: {'line': b'  114 |                 if (!employee->isalive())\n'}
+[11.185119] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.186810] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.186994] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.187101] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.214103] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:194:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.214648] (reference_auto_aim) StderrLine: {'line': b'  194 |                 while (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[11.214797] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[11.220678] (-) TimerEvent: {}
+[11.228290] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:156:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.228855] (reference_auto_aim) StderrLine: {'line': b'  156 |                 while (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[11.229002] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[11.259513] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:122:24: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.259997] (reference_auto_aim) StderrLine: {'line': b'  122 |                 while (ptr_queue.empty())\n'}
+[11.260132] (reference_auto_aim) StderrLine: {'line': b'      |                        ^~~~~~~~~\n'}
+[11.289246] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:200:34: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.289700] (reference_auto_aim) StderrLine: {'line': b'  200 |             if (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[11.289839] (reference_auto_aim) StderrLine: {'line': b'      |                                  ^~~~~~~~~\n'}
+[11.317261] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:128:22: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.317870] (reference_auto_aim) StderrLine: {'line': b'  128 |             auto p = ptr_queue.front();\n'}
+[11.318009] (reference_auto_aim) StderrLine: {'line': b'      |                      ^~~~~~~~~\n'}
+[11.320802] (-) TimerEvent: {}
+[11.340717] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:162:34: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.341188] (reference_auto_aim) StderrLine: {'line': b'  162 |             if (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[11.341365] (reference_auto_aim) StderrLine: {'line': b'      |                                  ^~~~~~~~~\n'}
+[11.365870] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.366385] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:145:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.366534] (reference_auto_aim) StderrLine: {'line': b'  145 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[11.366649] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[11.369635] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:145:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.369862] (reference_auto_aim) StderrLine: {'line': b'  145 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[11.369980] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[11.370084] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.371750] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.371910] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.372018] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:149:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.372123] (reference_auto_aim) StderrLine: {'line': b'  149 |                 if (!employee->isalive())\n'}
+[11.372222] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.373382] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.373646] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.373755] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.373854] (reference_auto_aim) StderrLine: {'line': b'gmake[2]: *** [src/timedserial/CMakeFiles/timedserial.dir/build.make:76: src/timedserial/CMakeFiles/timedserial.dir/timed_serial.cpp.o] Error 1\n'}
+[11.373953] (reference_auto_aim) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:508: src/timedserial/CMakeFiles/timedserial.dir/all] Error 2\n'}
+[11.374051] (reference_auto_aim) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[11.374141] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:205:13: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.374237] (reference_auto_aim) StderrLine: {'line': b'  205 |             ptr_queue.push(p);\n'}
+[11.374329] (reference_auto_aim) StderrLine: {'line': b'      |             ^~~~~~~~~\n'}
+[11.374420] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.376234] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:249:47: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.376387] (reference_auto_aim) StderrLine: {'line': b'  249 |                 while (!data_ready && employee->isalive())\n'}
+[11.376496] (reference_auto_aim) StderrLine: {'line': b'      |                                               ^~\n'}
+[11.376597] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.381069] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.381443] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.381570] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:253:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.381684] (reference_auto_aim) StderrLine: {'line': b'  253 |                 if (!employee->isalive())\n'}
+[11.381799] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.381901] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.382003] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.382099] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.382192] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.382293] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:284:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.382388] (reference_auto_aim) StderrLine: {'line': b'  284 |                 while (!ready_to_get && employee->isalive())\n'}
+[11.382483] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[11.382618] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.382712] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.382804] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.382893] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:288:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.382984] (reference_auto_aim) StderrLine: {'line': b'  288 |                 if (!employee->isalive())\n'}
+[11.383073] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.383161] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.383286] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.383382] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.383473] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.383571] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:318:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.383664] (reference_auto_aim) StderrLine: {'line': b'  318 |                 while (!ready_to_get && employee->isalive())\n'}
+[11.383756] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[11.383847] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.383939] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.384030] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.384118] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:322:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.384210] (reference_auto_aim) StderrLine: {'line': b'  322 |                 if (!employee->isalive())\n'}
+[11.384300] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.384389] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.384480] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.384568] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.389348] (reference_auto_aim) StdoutLine: {'line': b'[ 37%] Building CXX object src/sensor/CMakeFiles/sensor.dir/video/video_wrapper.cpp.o\n'}
+[11.407507] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:\n'}
+[11.407938] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:387:22: warning: \xe2\x80\x98virtual void pipeline::BasicTask::operator()()\xe2\x80\x99 was hidden [-Woverloaded-virtual=]\n'}
+[11.408068] (reference_auto_aim) StderrLine: {'line': b'  387 |         virtual void operator()()\n'}
+[11.408176] (reference_auto_aim) StderrLine: {'line': b'      |                      ^~~~~~~~\n'}
+[11.408308] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:606:14: note:   by \xe2\x80\x98pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)\xe2\x80\x99\n'}
+[11.408412] (reference_auto_aim) StderrLine: {'line': b'  606 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)\n'}
+[11.408686] (reference_auto_aim) StderrLine: {'line': b'      |              ^~~~~~~~\n'}
+[11.416089] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:167:13: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.416562] (reference_auto_aim) StderrLine: {'line': b'  167 |             ptr_queue.push(std::move(p));\n'}
+[11.416690] (reference_auto_aim) StderrLine: {'line': b'      |             ^~~~~~~~~\n'}
+[11.425429] (-) TimerEvent: {}
+[11.426416] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:156:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.426825] (reference_auto_aim) StderrLine: {'line': b'  156 |                 while (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[11.426953] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[11.457037] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.457480] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:183:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.457619] (reference_auto_aim) StderrLine: {'line': b'  183 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[11.457732] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[11.458379] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:183:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.458659] (reference_auto_aim) StderrLine: {'line': b'  183 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[11.458789] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[11.459226] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.459378] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.459482] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.460821] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:187:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.461103] (reference_auto_aim) StderrLine: {'line': b'  187 |                 if (!employee->isalive())\n'}
+[11.461262] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.461380] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.461480] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.461599] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.483737] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:162:34: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.484190] (reference_auto_aim) StderrLine: {'line': b'  162 |             if (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[11.484326] (reference_auto_aim) StderrLine: {'line': b'      |                                  ^~~~~~~~~\n'}
+[11.500772] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:194:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.501296] (reference_auto_aim) StderrLine: {'line': b'  194 |                 while (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[11.501471] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[11.525609] (-) TimerEvent: {}
+[11.541760] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:200:34: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.542195] (reference_auto_aim) StderrLine: {'line': b'  200 |             if (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[11.542341] (reference_auto_aim) StderrLine: {'line': b'      |                                  ^~~~~~~~~\n'}
+[11.542455] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:167:13: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.542568] (reference_auto_aim) StderrLine: {'line': b'  167 |             ptr_queue.push(std::move(p));\n'}
+[11.542665] (reference_auto_aim) StderrLine: {'line': b'      |             ^~~~~~~~~\n'}
+[11.578759] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:205:13: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.579230] (reference_auto_aim) StderrLine: {'line': b'  205 |             ptr_queue.push(p);\n'}
+[11.579366] (reference_auto_aim) StderrLine: {'line': b'      |             ^~~~~~~~~\n'}
+[11.580528] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.580820] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:249:47: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.580941] (reference_auto_aim) StderrLine: {'line': b'  249 |                 while (!data_ready && employee->isalive())\n'}
+[11.581047] (reference_auto_aim) StderrLine: {'line': b'      |                                               ^~\n'}
+[11.581425] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.581690] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.581807] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.584044] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:253:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.584347] (reference_auto_aim) StderrLine: {'line': b'  253 |                 if (!employee->isalive())\n'}
+[11.584467] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.584570] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.584717] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.584815] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.584909] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.585009] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:284:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.585101] (reference_auto_aim) StderrLine: {'line': b'  284 |                 while (!ready_to_get && employee->isalive())\n'}
+[11.585192] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[11.592100] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.594697] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.595568] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.595736] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:288:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.596725] (reference_auto_aim) StderrLine: {'line': b'  288 |                 if (!employee->isalive())\n'}
+[11.597041] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.597162] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.599030] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.599228] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.599342] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.599454] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:318:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.599559] (reference_auto_aim) StderrLine: {'line': b'  318 |                 while (!ready_to_get && employee->isalive())\n'}
+[11.599700] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[11.599797] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.602695] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.603160] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.603313] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:322:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.603431] (reference_auto_aim) StderrLine: {'line': b'  322 |                 if (!employee->isalive())\n'}
+[11.603531] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.603627] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.603764] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.603856] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.603946] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.604041] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:183:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.604134] (reference_auto_aim) StderrLine: {'line': b'  183 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[11.604227] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[11.604319] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:183:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.604410] (reference_auto_aim) StderrLine: {'line': b'  183 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[11.604498] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[11.604586] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.604716] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.604810] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.604902] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:187:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.605035] (reference_auto_aim) StderrLine: {'line': b'  187 |                 if (!employee->isalive())\n'}
+[11.605333] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.605460] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.605561] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.605654] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.628763] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:\n'}
+[11.629264] (-) TimerEvent: {}
+[11.629307] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:387:22: warning: \xe2\x80\x98virtual void pipeline::BasicTask::operator()()\xe2\x80\x99 was hidden [-Woverloaded-virtual=]\n'}
+[11.629461] (reference_auto_aim) StderrLine: {'line': b'  387 |         virtual void operator()()\n'}
+[11.629570] (reference_auto_aim) StderrLine: {'line': b'      |                      ^~~~~~~~\n'}
+[11.629670] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:606:14: note:   by \xe2\x80\x98pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)\xe2\x80\x99\n'}
+[11.629832] (reference_auto_aim) StderrLine: {'line': b'  606 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)\n'}
+[11.629939] (reference_auto_aim) StderrLine: {'line': b'      |              ^~~~~~~~\n'}
+[11.631303] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:194:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.631676] (reference_auto_aim) StderrLine: {'line': b'  194 |                 while (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[11.631834] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[11.679442] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:200:34: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.680677] (reference_auto_aim) StderrLine: {'line': b'  200 |             if (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[11.680853] (reference_auto_aim) StderrLine: {'line': b'      |                                  ^~~~~~~~~\n'}
+[11.729434] (-) TimerEvent: {}
+[11.733794] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:205:13: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.734240] (reference_auto_aim) StderrLine: {'line': b'  205 |             ptr_queue.push(p);\n'}
+[11.734371] (reference_auto_aim) StderrLine: {'line': b'      |             ^~~~~~~~~\n'}
+[11.734476] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.734582] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:249:47: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.734727] (reference_auto_aim) StderrLine: {'line': b'  249 |                 while (!data_ready && employee->isalive())\n'}
+[11.734828] (reference_auto_aim) StderrLine: {'line': b'      |                                               ^~\n'}
+[11.734927] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.735026] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.735120] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.735212] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:253:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.735309] (reference_auto_aim) StderrLine: {'line': b'  253 |                 if (!employee->isalive())\n'}
+[11.735399] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.735494] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.735590] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.738174] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.738314] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.738431] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:284:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.738538] (reference_auto_aim) StderrLine: {'line': b'  284 |                 while (!ready_to_get && employee->isalive())\n'}
+[11.738685] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[11.738782] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.738880] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.738972] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.739062] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:288:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.739154] (reference_auto_aim) StderrLine: {'line': b'  288 |                 if (!employee->isalive())\n'}
+[11.739244] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.739332] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.739456] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.739547] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.739637] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.739735] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:318:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.739846] (reference_auto_aim) StderrLine: {'line': b'  318 |                 while (!ready_to_get && employee->isalive())\n'}
+[11.739942] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[11.740035] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.740127] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.740216] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.740304] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:322:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.740393] (reference_auto_aim) StderrLine: {'line': b'  322 |                 if (!employee->isalive())\n'}
+[11.740481] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.740569] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.745323] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.745506] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.765359] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:\n'}
+[11.765844] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:387:22: warning: \xe2\x80\x98virtual void pipeline::BasicTask::operator()()\xe2\x80\x99 was hidden [-Woverloaded-virtual=]\n'}
+[11.765988] (reference_auto_aim) StderrLine: {'line': b'  387 |         virtual void operator()()\n'}
+[11.766142] (reference_auto_aim) StderrLine: {'line': b'      |                      ^~~~~~~~\n'}
+[11.766242] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:606:14: note:   by \xe2\x80\x98pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)\xe2\x80\x99\n'}
+[11.766348] (reference_auto_aim) StderrLine: {'line': b'  606 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)\n'}
+[11.766446] (reference_auto_aim) StderrLine: {'line': b'      |              ^~~~~~~~\n'}
+[11.829605] (-) TimerEvent: {}
+[11.913477] (reference_auto_aim) StderrLine: {'line': b'In file included from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/common.hpp:8,\n'}
+[11.914219] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/timedserial/serial_interface.hpp:8,\n'}
+[11.914381] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/communication/ros2/ros_topic_driver.hpp:4,\n'}
+[11.914491] (reference_auto_aim) StderrLine: {'line': b'                 from /home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/communication/ros2/ros_topic_driver.cpp:1:\n'}
+[11.914596] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:215:14: error: \xe2\x80\x98queue\xe2\x80\x99 in namespace \xe2\x80\x98std\xe2\x80\x99 does not name a template type\n'}
+[11.914859] (reference_auto_aim) StderrLine: {'line': b'  215 |         std::queue<std::shared_ptr<T> > ptr_queue;\n'}
+[11.914971] (reference_auto_aim) StderrLine: {'line': b'      |              ^~~~~\n'}
+[11.915069] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:27:1: note: \xe2\x80\x98std::queue\xe2\x80\x99 is defined in header \xe2\x80\x98<queue>\xe2\x80\x99; did you forget to \xe2\x80\x98#include <queue>\xe2\x80\x99?\n'}
+[11.915171] (reference_auto_aim) StderrLine: {'line': b'   26 | #include "log/log.hpp"\n'}
+[11.915267] (reference_auto_aim) StderrLine: {'line': b'  +++ |+#include <queue>\n'}
+[11.915362] (reference_auto_aim) StderrLine: {'line': b'   27 | \n'}
+[11.932899] (-) TimerEvent: {}
+[11.968235] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[11.968943] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:110:24: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[11.969146] (reference_auto_aim) StderrLine: {'line': b'  110 |                 while (ptr_queue.empty() && employee->isalive())\n'}
+[11.969301] (reference_auto_aim) StderrLine: {'line': b'      |                        ^~~~~~~~~\n'}
+[11.969414] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:110:53: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.969522] (reference_auto_aim) StderrLine: {'line': b'  110 |                 while (ptr_queue.empty() && employee->isalive())\n'}
+[11.969622] (reference_auto_aim) StderrLine: {'line': b'      |                                                     ^~\n'}
+[11.971009] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.971161] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.971265] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[11.971401] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:114:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.971534] (reference_auto_aim) StderrLine: {'line': b'  114 |                 if (!employee->isalive())\n'}
+[11.971630] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[11.973105] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[11.973341] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[11.973457] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[12.021887] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:122:24: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[12.022352] (reference_auto_aim) StderrLine: {'line': b'  122 |                 while (ptr_queue.empty())\n'}
+[12.022487] (reference_auto_aim) StderrLine: {'line': b'      |                        ^~~~~~~~~\n'}
+[12.024065] (reference_auto_aim) StdoutLine: {'line': b'[ 37%] Built target common\n'}
+[12.037908] (-) TimerEvent: {}
+[12.054041] (reference_auto_aim) StdoutLine: {'line': b'[ 41%] Building CXX object src/planner/tinympc/CMakeFiles/tinympcstatic.dir/tiny_api.cpp.o\n'}
+[12.068281] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:128:22: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[12.068708] (reference_auto_aim) StderrLine: {'line': b'  128 |             auto p = ptr_queue.front();\n'}
+[12.068836] (reference_auto_aim) StderrLine: {'line': b'      |                      ^~~~~~~~~\n'}
+[12.138080] (-) TimerEvent: {}
+[12.160303] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[12.160787] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:145:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[12.160935] (reference_auto_aim) StderrLine: {'line': b'  145 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[12.161054] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[12.161161] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:145:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.161313] (reference_auto_aim) StderrLine: {'line': b'  145 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[12.161418] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[12.161516] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.161717] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[12.161828] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[12.161927] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:149:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.162080] (reference_auto_aim) StderrLine: {'line': b'  149 |                 if (!employee->isalive())\n'}
+[12.162178] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[12.162269] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.162360] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[12.162450] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[12.192725] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:156:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[12.193238] (reference_auto_aim) StderrLine: {'line': b'  156 |                 while (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[12.193419] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[12.227943] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:162:34: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[12.228401] (reference_auto_aim) StderrLine: {'line': b'  162 |             if (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[12.228554] (reference_auto_aim) StderrLine: {'line': b'      |                                  ^~~~~~~~~\n'}
+[12.240721] (-) TimerEvent: {}
+[12.271663] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:167:13: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[12.272162] (reference_auto_aim) StderrLine: {'line': b'  167 |             ptr_queue.push(std::move(p));\n'}
+[12.272305] (reference_auto_aim) StderrLine: {'line': b'      |             ^~~~~~~~~\n'}
+[12.306554] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[12.306979] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:183:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[12.307105] (reference_auto_aim) StderrLine: {'line': b'  183 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[12.307252] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[12.307358] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:183:77: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.307476] (reference_auto_aim) StderrLine: {'line': b'  183 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())\n'}
+[12.307574] (reference_auto_aim) StderrLine: {'line': b'      |                                                                             ^~\n'}
+[12.307669] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.307764] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[12.307857] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[12.307948] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:187:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.308040] (reference_auto_aim) StderrLine: {'line': b'  187 |                 if (!employee->isalive())\n'}
+[12.308146] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[12.308240] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.313536] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[12.313838] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[12.346958] (-) TimerEvent: {}
+[12.347547] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:194:41: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[12.350998] (reference_auto_aim) StderrLine: {'line': b'  194 |                 while (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[12.351221] (reference_auto_aim) StderrLine: {'line': b'      |                                         ^~~~~~~~~\n'}
+[12.378206] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:200:34: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[12.378649] (reference_auto_aim) StderrLine: {'line': b'  200 |             if (static_cast<int>(ptr_queue.size()) >= max)\n'}
+[12.380170] (reference_auto_aim) StderrLine: {'line': b'      |                                  ^~~~~~~~~\n'}
+[12.413726] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:205:13: error: \xe2\x80\x98ptr_queue\xe2\x80\x99 was not declared in this scope\n'}
+[12.414192] (reference_auto_aim) StderrLine: {'line': b'  205 |             ptr_queue.push(p);\n'}
+[12.414321] (reference_auto_aim) StderrLine: {'line': b'      |             ^~~~~~~~~\n'}
+[12.414429] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[12.414537] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:249:47: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.414640] (reference_auto_aim) StderrLine: {'line': b'  249 |                 while (!data_ready && employee->isalive())\n'}
+[12.414737] (reference_auto_aim) StderrLine: {'line': b'      |                                               ^~\n'}
+[12.414831] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.414986] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[12.415082] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[12.415173] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:253:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.415268] (reference_auto_aim) StderrLine: {'line': b'  253 |                 if (!employee->isalive())\n'}
+[12.415364] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[12.415455] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.415551] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[12.415643] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[12.415735] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[12.415870] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:284:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.415965] (reference_auto_aim) StderrLine: {'line': b'  284 |                 while (!ready_to_get && employee->isalive())\n'}
+[12.416059] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[12.416152] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.416265] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[12.416362] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[12.421372] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:288:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.421865] (reference_auto_aim) StderrLine: {'line': b'  288 |                 if (!employee->isalive())\n'}
+[12.422017] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[12.422135] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.422245] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[12.422344] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[12.422442] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function \xe2\x80\x98bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)\xe2\x80\x99:\n'}
+[12.422591] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:318:49: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.422689] (reference_auto_aim) StderrLine: {'line': b'  318 |                 while (!ready_to_get && employee->isalive())\n'}
+[12.422785] (reference_auto_aim) StderrLine: {'line': b'      |                                                 ^~\n'}
+[12.422876] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.422967] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[12.423058] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[12.423150] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:322:30: warning: invalid use of incomplete type \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.423243] (reference_auto_aim) StderrLine: {'line': b'  322 |                 if (!employee->isalive())\n'}
+[12.423336] (reference_auto_aim) StderrLine: {'line': b'      |                              ^~\n'}
+[12.423427] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:83:11: note: forward declaration of \xe2\x80\x98class pipeline::BasicTask\xe2\x80\x99\n'}
+[12.423519] (reference_auto_aim) StderrLine: {'line': b'   83 |     class BasicTask;\n'}
+[12.423608] (reference_auto_aim) StderrLine: {'line': b'      |           ^~~~~~~~~\n'}
+[12.445341] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:\n'}
+[12.445848] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:387:22: warning: \xe2\x80\x98virtual void pipeline::BasicTask::operator()()\xe2\x80\x99 was hidden [-Woverloaded-virtual=]\n'}
+[12.446020] (reference_auto_aim) StderrLine: {'line': b'  387 |         virtual void operator()()\n'}
+[12.446136] (reference_auto_aim) StderrLine: {'line': b'      |                      ^~~~~~~~\n'}
+[12.446245] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:606:14: note:   by \xe2\x80\x98pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)\xe2\x80\x99\n'}
+[12.446355] (reference_auto_aim) StderrLine: {'line': b'  606 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)\n'}
+[12.446456] (reference_auto_aim) StderrLine: {'line': b'      |              ^~~~~~~~\n'}
+[12.449367] (-) TimerEvent: {}
+[12.549735] (-) TimerEvent: {}
+[12.655483] (-) TimerEvent: {}
+[12.755851] (-) TimerEvent: {}
+[12.856280] (-) TimerEvent: {}
+[12.956664] (-) TimerEvent: {}
+[13.057015] (-) TimerEvent: {}
+[13.157360] (-) TimerEvent: {}
+[13.209314] (reference_auto_aim) StdoutLine: {'line': b'[ 44%] Building CXX object src/planner/tinympc/CMakeFiles/tinympcstatic.dir/codegen.cpp.o\n'}
+[13.261415] (-) TimerEvent: {}
+[13.364649] (-) TimerEvent: {}
+[13.465022] (-) TimerEvent: {}
+[13.565528] (-) TimerEvent: {}
+[13.667484] (-) TimerEvent: {}
+[13.767862] (-) TimerEvent: {}
+[13.872735] (-) TimerEvent: {}
+[13.973108] (-) TimerEvent: {}
+[14.073495] (-) TimerEvent: {}
+[14.107527] (reference_auto_aim) StderrLine: {'line': b'gmake[2]: *** [src/sensor/CMakeFiles/sensor.dir/build.make:76: src/sensor/CMakeFiles/sensor.dir/sensor_submodule.cpp.o] Error 1\n'}
+[14.107958] (reference_auto_aim) StderrLine: {'line': b'gmake[2]: *** Waiting for unfinished jobs....\n'}
+[14.156067] (reference_auto_aim) StdoutLine: {'line': b'[ 48%] Building CXX object src/planner/tinympc/CMakeFiles/tinympcstatic.dir/rho_benchmark.cpp.o\n'}
+[14.173678] (-) TimerEvent: {}
+[14.274083] (-) TimerEvent: {}
+[14.347531] (reference_auto_aim) StderrLine: {'line': b'gmake[2]: *** [src/detect/CMakeFiles/detect.dir/build.make:76: src/detect/CMakeFiles/detect.dir/preprocess_submodule.cpp.o] Error 1\n'}
+[14.347948] (reference_auto_aim) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:430: src/detect/CMakeFiles/detect.dir/all] Error 2\n'}
+[14.374478] (-) TimerEvent: {}
+[14.476082] (-) TimerEvent: {}
+[14.577354] (-) TimerEvent: {}
+[14.677731] (-) TimerEvent: {}
+[14.779273] (-) TimerEvent: {}
+[14.879688] (-) TimerEvent: {}
+[14.980144] (-) TimerEvent: {}
+[15.080617] (-) TimerEvent: {}
+[15.181349] (-) TimerEvent: {}
+[15.282958] (-) TimerEvent: {}
+[15.383328] (-) TimerEvent: {}
+[15.483733] (-) TimerEvent: {}
+[15.586952] (-) TimerEvent: {}
+[15.634114] (reference_auto_aim) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:482: src/sensor/CMakeFiles/sensor.dir/all] Error 2\n'}
+[15.687124] (-) TimerEvent: {}
+[15.787514] (-) TimerEvent: {}
+[15.889372] (-) TimerEvent: {}
+[15.989747] (-) TimerEvent: {}
+[16.090149] (-) TimerEvent: {}
+[16.191498] (-) TimerEvent: {}
+[16.302489] (-) TimerEvent: {}
+[16.345852] (reference_auto_aim) StderrLine: {'line': b'gmake[2]: *** [src/entrystage/CMakeFiles/entrystage.dir/build.make:76: src/entrystage/CMakeFiles/entrystage.dir/entryStage_submodule.cpp.o] Error 1\n'}
+[16.346558] (reference_auto_aim) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:404: src/entrystage/CMakeFiles/entrystage.dir/all] Error 2\n'}
+[16.402888] (-) TimerEvent: {}
+[16.503869] (-) TimerEvent: {}
+[16.604420] (-) TimerEvent: {}
+[16.708219] (-) TimerEvent: {}
+[16.808603] (-) TimerEvent: {}
+[16.909154] (-) TimerEvent: {}
+[17.009576] (-) TimerEvent: {}
+[17.109938] (-) TimerEvent: {}
+[17.210315] (-) TimerEvent: {}
+[17.310687] (-) TimerEvent: {}
+[17.333313] (reference_auto_aim) StderrLine: {'line': b'gmake[2]: *** [src/mathutils/CMakeFiles/mathutils.dir/build.make:76: src/mathutils/CMakeFiles/mathutils.dir/CoordTransformer.cpp.o] Error 1\n'}
+[17.333796] (reference_auto_aim) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:612: src/mathutils/CMakeFiles/mathutils.dir/all] Error 2\n'}
+[17.410867] (-) TimerEvent: {}
+[17.511256] (-) TimerEvent: {}
+[17.611638] (-) TimerEvent: {}
+[17.704810] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/communication/ros2/ros_topic_driver.cpp: In member function \xe2\x80\x98virtual bool RosTopicDriver::init()\xe2\x80\x99:\n'}
+[17.705302] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/communication/ros2/ros_topic_driver.cpp:88:40: error: no match for call to \xe2\x80\x98(rclcpp::Context::SharedPtr {aka std::shared_ptr<rclcpp::Context>}) (std::shared_ptr<rclcpp::Context>&)\xe2\x80\x99\n'}
+[17.705464] (reference_auto_aim) StderrLine: {'line': b'   88 |       rclcpp::ExecutorOptions().context(context_));\n'}
+[17.705579] (reference_auto_aim) StderrLine: {'line': b'      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~\n'}
+[17.706084] (reference_auto_aim) StderrLine: {'line': b'/home/amov/workspace/verison_better/version2/src/reference_auto_aim/src/communication/ros2/ros_topic_driver.cpp:90:25: error: \xe2\x80\x98class rclcpp::Logger\xe2\x80\x99 has no member named \xe2\x80\x98info\xe2\x80\x99\n'}
+[17.706266] (reference_auto_aim) StderrLine: {'line': b'   90 |     node_->get_logger().info(\n'}
+[17.706380] (reference_auto_aim) StderrLine: {'line': b'      |                         ^~~~\n'}
+[17.711810] (-) TimerEvent: {}
+[17.812511] (-) TimerEvent: {}
+[17.912916] (-) TimerEvent: {}
+[18.013431] (-) TimerEvent: {}
+[18.113809] (-) TimerEvent: {}
+[18.214214] (-) TimerEvent: {}
+[18.314846] (-) TimerEvent: {}
+[18.415196] (-) TimerEvent: {}
+[18.515580] (-) TimerEvent: {}
+[18.615973] (-) TimerEvent: {}
+[18.716333] (-) TimerEvent: {}
+[18.818673] (-) TimerEvent: {}
+[18.919116] (-) TimerEvent: {}
+[19.022412] (-) TimerEvent: {}
+[19.122849] (-) TimerEvent: {}
+[19.223264] (-) TimerEvent: {}
+[19.327725] (-) TimerEvent: {}
+[19.428079] (-) TimerEvent: {}
+[19.528450] (-) TimerEvent: {}
+[19.628884] (-) TimerEvent: {}
+[19.729286] (-) TimerEvent: {}
+[19.829635] (-) TimerEvent: {}
+[19.930009] (-) TimerEvent: {}
+[20.030482] (-) TimerEvent: {}
+[20.130828] (-) TimerEvent: {}
+[20.231344] (-) TimerEvent: {}
+[20.332252] (-) TimerEvent: {}
+[20.432620] (-) TimerEvent: {}
+[20.532986] (-) TimerEvent: {}
+[20.633352] (-) TimerEvent: {}
+[20.733708] (-) TimerEvent: {}
+[20.835426] (-) TimerEvent: {}
+[20.935923] (-) TimerEvent: {}
+[21.039827] (-) TimerEvent: {}
+[21.140576] (-) TimerEvent: {}
+[21.241918] (-) TimerEvent: {}
+[21.342573] (-) TimerEvent: {}
+[21.443036] (-) TimerEvent: {}
+[21.543368] (-) TimerEvent: {}
+[21.644197] (-) TimerEvent: {}
+[21.744815] (-) TimerEvent: {}
+[21.845166] (-) TimerEvent: {}
+[21.945583] (-) TimerEvent: {}
+[22.045959] (-) TimerEvent: {}
+[22.146293] (-) TimerEvent: {}
+[22.246648] (-) TimerEvent: {}
+[22.346992] (-) TimerEvent: {}
+[22.447331] (-) TimerEvent: {}
+[22.547670] (-) TimerEvent: {}
+[22.648017] (-) TimerEvent: {}
+[22.748369] (-) TimerEvent: {}
+[22.849129] (-) TimerEvent: {}
+[22.952112] (-) TimerEvent: {}
+[23.052477] (-) TimerEvent: {}
+[23.152827] (-) TimerEvent: {}
+[23.253170] (-) TimerEvent: {}
+[23.353546] (-) TimerEvent: {}
+[23.453918] (-) TimerEvent: {}
+[23.554485] (-) TimerEvent: {}
+[23.654838] (-) TimerEvent: {}
+[23.755231] (-) TimerEvent: {}
+[23.855597] (-) TimerEvent: {}
+[23.955983] (-) TimerEvent: {}
+[24.056583] (-) TimerEvent: {}
+[24.156978] (-) TimerEvent: {}
+[24.257347] (-) TimerEvent: {}
+[24.358172] (-) TimerEvent: {}
+[24.458531] (-) TimerEvent: {}
+[24.558888] (-) TimerEvent: {}
+[24.659261] (-) TimerEvent: {}
+[24.759657] (-) TimerEvent: {}
+[24.860018] (-) TimerEvent: {}
+[24.960378] (-) TimerEvent: {}
+[25.060733] (-) TimerEvent: {}
+[25.161087] (-) TimerEvent: {}
+[25.236010] (reference_auto_aim) StderrLine: {'line': b'gmake[2]: *** [src/communication/CMakeFiles/communication.dir/build.make:76: src/communication/CMakeFiles/communication.dir/ros2/ros_topic_driver.cpp.o] Error 1\n'}
+[25.236654] (reference_auto_aim) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:534: src/communication/CMakeFiles/communication.dir/all] Error 2\n'}
+[25.261269] (-) TimerEvent: {}
+[25.361597] (-) TimerEvent: {}
+[25.461954] (-) TimerEvent: {}
+[25.562365] (-) TimerEvent: {}
+[25.662789] (-) TimerEvent: {}
+[25.763177] (-) TimerEvent: {}
+[25.863537] (-) TimerEvent: {}
+[25.963957] (-) TimerEvent: {}
+[26.064319] (-) TimerEvent: {}
+[26.164672] (-) TimerEvent: {}
+[26.265024] (-) TimerEvent: {}
+[26.365354] (-) TimerEvent: {}
+[26.465721] (-) TimerEvent: {}
+[26.566105] (-) TimerEvent: {}
+[26.584585] (reference_auto_aim) StdoutLine: {'line': b'[ 51%] Linking CXX static library libtinympcstatic.a\n'}
+[26.666266] (-) TimerEvent: {}
+[26.766663] (-) TimerEvent: {}
+[26.834737] (reference_auto_aim) StdoutLine: {'line': b'[ 51%] Built target tinympcstatic\n'}
+[26.836558] (reference_auto_aim) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[26.840203] (reference_auto_aim) CommandEnded: {'returncode': 2}
+[26.865102] (reference_auto_aim) JobEnded: {'identifier': 'reference_auto_aim', 'rc': 2}
+[26.866822] (-) TimerEvent: {}
+[26.876359] (-) EventReactorShutdown: {}

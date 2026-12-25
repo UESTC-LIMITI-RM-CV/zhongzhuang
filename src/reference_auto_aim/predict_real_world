@@ -1,0 +1,85 @@
+# `predictor_real_world` 画面说明
+
+该窗口由 `planner/planner_submodule.cpp::show_real_world()` 绘制。它把检测、PnP、跟踪模型和 Planner 的结果叠加在相机原图上，用于调试，不是独立的传感器测量界面。
+
+> 注意：画面上出现数字或圆点，只表示代码执行了投影和绘制。只有目标状态、观测和计划有效时，这些标记才有物理意义；`idle/NONE` 状态下的零值或投影点不能当作有效目标。
+
+## 一、左侧黄色状态量
+
+左侧从上到下共 16 行，对应源码中的 `tracked_state` 和 `tracked_measurement`：
+
+| 行 | 源码数据 | 含义 | 单位 |
+| --- | --- | --- | --- |
+| 1 | `tracked_state(2)` | 整车模型中心 x | m |
+| 2 | `tracked_state(0)` | 整车模型中心 y | m |
+| 3 | `tracked_state(4)` | 整车模型中心 z | m |
+| 4 | `tracked_state(3)` | 整车模型中心 x 方向速度 | m/s |
+| 5 | `tracked_state(1)` | 整车模型中心 y 方向速度 | m/s |
+| 6 | `tracked_state(5)` | 整车模型中心 z 方向速度 | m/s |
+| 7 | `tracked_state(6)`，前缀 `yaw:` | 装甲板/整车模型朝向角 | rad |
+| 8 | `tracked_state(7)`，前缀 `v_yaw:` | 整车模型角速度 | rad/s |
+| 9 | `tracked_state(8)` | 第一组装甲板旋转半径 `r` | m |
+| 10 | `tracked_measurement(1)`，前缀 `measurement:` | PnP 观测位置 x | m |
+| 11 | `tracked_measurement(0)` | PnP 观测位置 y | m |
+| 12 | `tracked_measurement(2)` | PnP 观测位置 z | m |
+| 13 | `tracked_measurement(3)` | PnP 观测的装甲板朝向 | rad |
+| 14 | `tracked_state(8) + tracked_state(9)`，前缀 `another_r:` | 另一组装甲板旋转半径 | m |
+| 15 | `tracked_state(9)`，前缀 `dl:` | 两组旋转半径之差；`another_r = r + dl` | m |
+| 16 | `tracked_state(10)`，前缀 `dh:` | 两组装甲板高度差 | m |
+
+坐标顺序容易看错：状态向量内部按 `[y, vy, x, vx, z, vz, yaw, v_yaw, r, dl, dh]` 排列，但画面为了阅读先显示 x，再显示 y。
+
+## 二、右上角三行状态
+
+### 第1行：跟踪状态
+
+| 显示 | 含义 |
+| --- | --- |
+| `idle` | 当前没有有效跟踪目标 |
+| `detecting` | 已有候选，正在建立稳定跟踪 |
+| `tracking` | 已建立跟踪 |
+| `temp lost` | 当前帧暂时没有匹配观测，仍在短时预测 |
+
+### 第2行：当前更新的运动模型
+
+| 显示 | 含义 |
+| --- | --- |
+| `ARMOR_MODEL` | 当前更新单装甲板运动模型 |
+| `VEHICLE_MODEL` | 当前更新整车旋转模型 |
+| `BOTH` | 两种模型处于共同更新/过渡状态 |
+
+这行说明 Tracker 正在更新什么模型，不等同于 Planner 最终采用哪种瞄准策略。
+
+### 第3行：Planner 的瞄准目标类型
+
+| 显示 | 含义 |
+| --- | --- |
+| `NONE` | 当前没有有效瞄准计划 |
+| `ARMOR_WITH_NO_MODEL` | 不使用运动模型，直接瞄准装甲板 |
+| `ARMOR_WITH_ARMOR_MODEL` | 使用单装甲板模型预测瞄准位置 |
+| `ARMOR_WITH_VEHICLE_MODEL` | 使用整车模型预测某块装甲板的位置 |
+| `VEHICLE_CENTER_WITH_VEHICLE_MODEL` | 使用整车模型瞄准车辆中心 |
+
+## 三、图像上的几何标记
+
+| 标记 | 数据来源 | 含义 |
+| --- | --- | --- |
+| 白色四边形 | `tracked_armor.pts[0..3]` | 当前跟踪装甲板的四个图像角点连线；只在 `tracking` 或 `detecting` 时绘制 |
+| 黄色 `ID:n conf:x.xx` | `tracked_armor.tag_id/confidence` | 当前跟踪装甲板的类别编号和检测置信度 |
+| 绿色圆圈 | `tracked_measurement` | PnP 测得的装甲板三维位置重新投影到图像 |
+| 蓝色圆圈 | `estimated_armor_m` | 整车模型估计的装甲板位置重新投影到图像 |
+| 白色圆圈 | `tracked_state` 中的车辆中心 | 估计的整车旋转中心重新投影到图像 |
+| 红色圆圈 | `plan.aimed_armor_pos` | Planner 计算的预测瞄准位置重新投影到图像 |
+
+`conf` 是神经网络检测置信度，不是 PnP 精度、跟踪可信度或命中概率。判断定位质量还需要结合角点精修状态、重投影误差、跨帧连续性和实测距离。
+
+## 四、读图时的推荐顺序
+
+1. 先看右上角第1行：当前是否已经进入 `tracking`。
+2. 再看第2、3行：Tracker 更新的模型与 Planner 实际采用的策略是否一致。
+3. 比较绿色圆圈与蓝色圆圈：观测位置和模型估计是否明显分离。
+4. 查看红色圆圈：预测瞄准点是否符合目标运动方向。
+5. 查看白色中心圆圈、`r/another_r/dl/dh`：整车模型几何是否稳定。
+6. 最后结合 `ID/conf`、四角点、日志和真值判断问题来自检测、PnP、跟踪还是规划。
+
+该窗口用于定位问题，不能单独证明坐标系、角速度、弹道或实车控制已经标定正确。

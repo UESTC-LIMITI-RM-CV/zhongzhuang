@@ -1,0 +1,22 @@
+%YAML:1.0
+---
+# 哨兵 规划器参数
+
+planner:
+  latency: 15                    # 从电脑端到云台偏航轴动作完成的平均总延迟 (单位：毫秒) # 原注释标了 35 #comm_latency 的赋值
+  single_shoot_latency: 20      # 单发发弹延迟 (单位：毫秒)
+  continue_shoot_latency: 500    # 兼容旧策略的后续位置预测；不用于当前旋转靶开火冷却或云台到位
+  same_trace_threshold: 0.01    # 云台到位误差阈值 (rad)
+  # 云台目标角机械偏置，单位 rad。
+  # pitch_comp: 正数让瞄准方向抬头，负数让瞄准方向低头。
+  pitch_comp: 0.02
+  # yaw_comp: 正数让瞄准方向向右，负数让瞄准方向向左。
+  # 这里描述的是实际云台运动方向；最终 /fire_command 仍按 yaw 左正、
+  # pitch 低头正的对外约定输出。
+  yaw_comp: 0.02
+  consider_air_resistence: 1    # 0=普通重力弹道，1=空气阻力模型
+  armor_face_fire_angle_deg: 8.0  # 预测命中时进入中心开火窗口的最大水平夹角
+  armor_fire_window_exit_hysteresis_deg: 4.0  # 进入窗口后放宽到 12°，避免边界抖动
+  armor_fire_window_confirm_frames: 2  # 进入窗口需连续两帧确认
+  armor_fire_phase_delay_deg: 0.0   # 固定相位偏移；统一时间轴后不再使用 90 度补偿
+  armor_switch_hysteresis_deg: 4.0  # 临界换板滞回，防止板号反复切换

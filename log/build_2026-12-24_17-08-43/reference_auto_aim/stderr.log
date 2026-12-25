@@ -1,0 +1,137 @@
+In file included from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:8,
+                 from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.hpp:18,
+                 from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.cpp:14:
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::BufferedPipeline<T>::get(pipeline::BasicTask*)’:
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:111:53: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+  111 |                 while (ptr_queue.empty() && employee->isalive())
+      |                                                     ^~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+   84 |     class BasicTask;
+      |           ^~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:115:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+  115 |                 if (!employee->isalive())
+      |                              ^~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+   84 |     class BasicTask;
+      |           ^~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:146:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+  146 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+      |                                                                             ^~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+   84 |     class BasicTask;
+      |           ^~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:150:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+  150 |                 if (!employee->isalive())
+      |                              ^~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+   84 |     class BasicTask;
+      |           ^~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::BufferedPipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:184:77: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+  184 |                 while (static_cast<int>(ptr_queue.size()) >= max && employee->isalive())
+      |                                                                             ^~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+   84 |     class BasicTask;
+      |           ^~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:188:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+  188 |                 if (!employee->isalive())
+      |                              ^~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+   84 |     class BasicTask;
+      |           ^~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘std::shared_ptr<_Tp> pipeline::HandshakePipeline<T>::get(pipeline::BasicTask*)’:
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:250:47: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+  250 |                 while (!data_ready && employee->isalive())
+      |                                               ^~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+   84 |     class BasicTask;
+      |           ^~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:254:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+  254 |                 if (!employee->isalive())
+      |                              ^~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+   84 |     class BasicTask;
+      |           ^~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&&, pipeline::BasicTask*)’:
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:285:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+  285 |                 while (!ready_to_get && employee->isalive())
+      |                                                 ^~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+   84 |     class BasicTask;
+      |           ^~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:289:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+  289 |                 if (!employee->isalive())
+      |                              ^~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+   84 |     class BasicTask;
+      |           ^~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: In member function ‘bool pipeline::HandshakePipeline<T>::put(std::shared_ptr<_Tp>&, pipeline::BasicTask*)’:
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:319:49: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+  319 |                 while (!ready_to_get && employee->isalive())
+      |                                                 ^~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+   84 |     class BasicTask;
+      |           ^~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:323:30: warning: invalid use of incomplete type ‘class pipeline::BasicTask’
+  323 |                 if (!employee->isalive())
+      |                              ^~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:84:11: note: forward declaration of ‘class pipeline::BasicTask’
+   84 |     class BasicTask;
+      |           ^~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp: At global scope:
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:388:22: warning: ‘virtual void pipeline::BasicTask::operator()()’ was hidden [-Woverloaded-virtual=]
+  388 |         virtual void operator()()
+      |                      ^~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/pipeline.hpp:607:14: note:   by ‘pipeline::PipelineTask::operator()(InputPipe&, OutputPipe&)’
+  607 |         void operator()(InputPipe &pipebefore, OutputPipe &pipeafter)
+      |              ^~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.hpp: In constructor ‘predict::Planner::Planner(std::string, bool)’:
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.hpp:171:52: warning: ‘predict::Planner::fire_enable_tp’ will be initialized after [-Wreorder]
+  171 |         std::chrono::_V2::system_clock::time_point fire_enable_tp;
+      |                                                    ^~~~~~~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.hpp:162:14: warning:   ‘bool predict::Planner::armor_jump’ [-Wreorder]
+  162 |         bool armor_jump;
+      |              ^~~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.cpp:26:5: warning:   when initialized here [-Wreorder]
+   26 |     Planner::Planner(const std::string planner_param, bool debug_)
+      |     ^~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.hpp:162:14: warning: ‘predict::Planner::armor_jump’ will be initialized after [-Wreorder]
+  162 |         bool armor_jump;
+      |              ^~~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.hpp:146:14: warning:   ‘bool predict::Planner::debug’ [-Wreorder]
+  146 |         bool debug;
+      |              ^~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.cpp:26:5: warning:   when initialized here [-Wreorder]
+   26 |     Planner::Planner(const std::string planner_param, bool debug_)
+      |     ^~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.cpp: In lambda function:
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.cpp:818:51: error: ‘R_world2imu’ was not declared in this scope
+  818 |                 coord_transformer.pw_to_pc(world, R_world2imu);
+      |                                                   ^~~~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.cpp:828:27: error: inconsistent types ‘Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, Eigen::Matrix<double, 2, 1> >’ and ‘Eigen::Matrix<double, 2, 1>’ deduced for lambda return type
+  828 |             return Eigen::Vector2d(
+      |                           ^~~~~~~~~
+  829 |                 homogeneous.x() / homogeneous.z(),
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  830 |                 homogeneous.y() / homogeneous.z());
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/amov/workspace/version_better/version2/src/reference_auto_aim/src/planner/Planner.cpp:830:50: error: no matching function for call to ‘Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, Eigen::Matrix<double, 2, 1> >::CwiseNullaryOp(Eigen::Vector2d)’
+  830 |                 homogeneous.y() / homogeneous.z());
+      |                                                  ^
+In file included from /usr/include/eigen3/Eigen/Core:300,
+                 from /usr/include/eigen3/Eigen/Dense:1,
+                 from /home/amov/workspace/version_better/version2/src/reference_auto_aim/src/common/common.hpp:4:
+/usr/include/eigen3/Eigen/src/Core/CwiseNullaryOp.h:68:5: note: candidate: ‘Eigen::CwiseNullaryOp<NullaryOp, MatrixType>::CwiseNullaryOp(Eigen::Index, Eigen::Index, const NullaryOp&) [with NullaryOp = Eigen::internal::scalar_constant_op<double>; PlainObjectType = Eigen::Matrix<double, 2, 1>; Eigen::Index = long int]’
+   68 |     CwiseNullaryOp(Index rows, Index cols, const NullaryOp& func = NullaryOp())
+      |     ^~~~~~~~~~~~~~
+/usr/include/eigen3/Eigen/src/Core/CwiseNullaryOp.h:68:5: note:   candidate expects 3 arguments, 1 provided
+/usr/include/eigen3/Eigen/src/Core/CwiseNullaryOp.h:60:7: note: candidate: ‘Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, Eigen::Matrix<double, 2, 1> >::CwiseNullaryOp(const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, Eigen::Matrix<double, 2, 1> >&)’
+   60 | class CwiseNullaryOp : public internal::dense_xpr_base< CwiseNullaryOp<NullaryOp, PlainObjectType> >::type, internal::no_assignment_operator
+      |       ^~~~~~~~~~~~~~
+/usr/include/eigen3/Eigen/src/Core/CwiseNullaryOp.h:60:7: note:   no known conversion for argument 1 from ‘Eigen::Vector2d’ {aka ‘Eigen::Matrix<double, 2, 1>’} to ‘const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, Eigen::Matrix<double, 2, 1> >&’
+/usr/include/eigen3/Eigen/src/Core/CwiseNullaryOp.h:60:7: note: candidate: ‘Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, Eigen::Matrix<double, 2, 1> >::CwiseNullaryOp(Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, Eigen::Matrix<double, 2, 1> >&&)’
+/usr/include/eigen3/Eigen/src/Core/CwiseNullaryOp.h:60:7: note:   no known conversion for argument 1 from ‘Eigen::Vector2d’ {aka ‘Eigen::Matrix<double, 2, 1>’} to ‘Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, Eigen::Matrix<double, 2, 1> >&&’
+gmake[2]: *** [src/planner/CMakeFiles/planner.dir/build.make:76: src/planner/CMakeFiles/planner.dir/Planner.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:560: src/planner/CMakeFiles/planner.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
